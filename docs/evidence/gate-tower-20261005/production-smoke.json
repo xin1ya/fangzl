@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "clock": "native RAF; short smoke only, no device/FPS acceptance",
+  "pages": [
+    {
+      "entry": "gate-tower.html",
+      "errors": [],
+      "resources": [
+        "gate-tower.html",
+        "assets/gateTower-CywunLWH.js",
+        "assets/BufferGeometryUtils-A0ALBNFq.js",
+        "assets/asset-report-yEE_zHNp.js",
+        "assets/RoomEnvironment-B4SJlL_6.js",
+        "assets/three.module-hEbjlxqq.js",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf"
+      ],
+      "loaded": "主门阙 v0.3 · GLTF 实际导入完成",
+      "versionSwitch": "PASS"
+    },
+    {
+      "entry": "gate-refined.html",
+      "errors": [],
+      "resources": [
+        "gate-refined.html",
+        "assets/gateRefined-BM5y4pZE.js",
+        "assets/BufferGeometryUtils-A0ALBNFq.js",
+        "assets/asset-report-CNbttiQg.js",
+        "assets/RoomEnvironment-B4SJlL_6.js",
+        "assets/asset-report-yEE_zHNp.js",
+        "assets/three.module-hEbjlxqq.js",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf",
+        "assets/original-gate-ISODlbSp.gltf",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf"
+      ],
+      "loaded": "细化版 · GLTF 实际导入完成",
+      "versionSwitch": "PASS"
+    },
+    {
+      "entry": "gate-sample.html",
+      "errors": [],
+      "resources": [
+        "gate-sample.html",
+        "assets/gate-BetcXHxs.js",
+        "assets/BufferGeometryUtils-A0ALBNFq.js",
+        "assets/asset-report-CNbttiQg.js",
+        "assets/RoomEnvironment-B4SJlL_6.js",
+        "assets/three.module-hEbjlxqq.js",
+        "assets/original-gate-ISODlbSp.gltf"
+      ],
+      "loaded": "GLTF 实际导入完成 · 单位 m / Y向上"
+    },
+    {
+      "entry": "l01.html",
+      "errors": [],
+      "resources": [
+        "l01.html",
+        "assets/l01-Bxx7t1_j.js",
+        "assets/camera-collision-CLl-pHq4.js",
+        "assets/BufferGeometryUtils-A0ALBNFq.js",
+        "assets/three.module-hEbjlxqq.js"
+      ],
+      "before": "0.0, 23.36, -20.0",
+      "after": "-0.4, 23.36, -20.0"
+    },
+    {
+      "entry": "index.html",
+      "errors": [],
+      "resources": [
+        "index.html",
+        "assets/legacy-B3b_9jY_.js",
+        "assets/camera-collision-CLl-pHq4.js",
+        "assets/three.module-hEbjlxqq.js"
+      ]
+    }
+  ]
+}

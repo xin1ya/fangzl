@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "clock": "native RAF; short smoke only, no device/FPS acceptance",
+  "pages": [
+    {
+      "entry": "gate-refined.html",
+      "errors": [],
+      "resources": [
+        "gate-refined.html",
+        "assets/gateRefined-Bkf_KKfq.js",
+        "assets/BufferGeometryUtils-CBJGRTKQ.js",
+        "assets/asset-report-BKnbtYOV.js",
+        "assets/three.module-DisPyH3v.js",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf",
+        "assets/original-gate-ISODlbSp.gltf",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf"
+      ],
+      "loaded": "细化版 · GLTF 实际导入完成",
+      "versionSwitch": "PASS"
+    },
+    {
+      "entry": "gate-sample.html",
+      "errors": [],
+      "resources": [
+        "gate-sample.html",
+        "assets/gate-BtGq1zrY.js",
+        "assets/asset-report-BKnbtYOV.js",
+        "assets/BufferGeometryUtils-CBJGRTKQ.js",
+        "assets/three.module-DisPyH3v.js",
+        "assets/original-gate-ISODlbSp.gltf"
+      ],
+      "loaded": "GLTF 实际导入完成 · 单位 m / Y向上"
+    },
+    {
+      "entry": "l01.html",
+      "errors": [],
+      "resources": [
+        "l01.html",
+        "assets/l01-ufpqtN6-.js",
+        "assets/camera-collision-pxQUZ3dA.js",
+        "assets/BufferGeometryUtils-CBJGRTKQ.js",
+        "assets/three.module-DisPyH3v.js"
+      ],
+      "before": "0.0, 23.36, -20.0",
+      "after": "-0.4, 23.36, -20.0"
+    },
+    {
+      "entry": "index.html",
+      "errors": [],
+      "resources": [
+        "index.html",
+        "assets/camera-collision-pxQUZ3dA.js",
+        "assets/legacy-Brz-lz7O.js",
+        "assets/three.module-DisPyH3v.js"
+      ]
+    }
+  ]
+}

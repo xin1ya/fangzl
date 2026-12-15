@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "check": "Production JS contains no __qingyunDebug string",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 4932,
+      "sha256": "d3b19e50918051c35e6d178ac081e0768b7059b2516ee8979740f2345bdaf8c2"
+    },
+    {
+      "path": "assets/index-B-K9GVRl.js",
+      "bytes": 505900,
+      "sha256": "de04a05d196d466938b8ba5d8625f5c4b0e8fab2f6174b053aa7a5657daaffcd"
+    }
+  ]
+}

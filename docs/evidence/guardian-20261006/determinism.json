@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "same installed Node/Three/meshoptimizer environment",
+  "files": {
+    "part-guardian-01.gltf": "77abafb09cf8dfcf458674d3e95ef241c1cebb972f1eb2b2b4b92055a58593bc",
+    "part-guardian-02.gltf": "c1b514c8dbeffc7ea2c2accb55d9b0ebc485a2dd9c72536b6b2db6afd9830ee2",
+    "part-guardian-03.gltf": "08aca756a1e813c0de231710701e6227417b97c9a5b6cee8f51ad11612a10d27",
+    "part-guardian-04.gltf": "0f593df9c61ae55aa2142d736cd3dca555e9165273316f61cf20f7b13912a78b",
+    "part-guardian-05.gltf": "306b5903b129a17e668bf20c85e0e7c96691258174464ed088f4a89b4df4dc28",
+    "guardian-study.glb": "0c2841e3bbf40b8cdb0b149aa0f280370f70170df21b6362307e0341af9f8e53",
+    "asset-report.json": "0b459634850e94f19be90b29b086a6cb73e2bfe2208592699957fc18c9c462e0"
+  }
+}

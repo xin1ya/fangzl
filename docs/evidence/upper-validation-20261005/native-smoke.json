@@ -1,0 +1,143 @@
+{
+  "clock": "Native requestAnimationFrame; short startup/control smoke only, not a performance benchmark",
+  "errors": [],
+  "pass": true,
+  "afterRight": {
+    "position": {
+      "x": -0.36695999999999995,
+      "y": 23.36,
+      "z": -20
+    },
+    "elapsed": 0.45,
+    "total": 0,
+    "carried": 0,
+    "returned": 0,
+    "trips": 0,
+    "away": false,
+    "lastMessage": "从广场出发，沿东侧主路下山。",
+    "distance": 0.36695999999999995,
+    "herbs": [
+      {
+        "id": "H01",
+        "label": "岸坡灵草一",
+        "x": -30,
+        "z": 114,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      },
+      {
+        "id": "H02",
+        "label": "岸坡灵草二",
+        "x": 58,
+        "z": 118,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      },
+      {
+        "id": "H03",
+        "label": "林缘灵草三",
+        "x": -58,
+        "z": 138,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      }
+    ],
+    "camera": [
+      -0.1382467539668788,
+      26.038462834895753,
+      -24.461406464987473
+    ],
+    "yaw": 0,
+    "pitch": -0.32,
+    "viewDirection": {
+      "x": 0,
+      "y": -0.3145665606161181,
+      "z": 0.9492354180824409
+    },
+    "cameraFailures": 0,
+    "groundFailures": 0,
+    "frames": 26,
+    "metrics": null,
+    "stats": {
+      "buildings": 36,
+      "visualRisers": 288,
+      "bridgeLandings": 2
+    },
+    "drawCalls": 16
+  },
+  "afterLookUp": {
+    "position": {
+      "x": -0.36695999999999995,
+      "y": 23.36,
+      "z": -20
+    },
+    "elapsed": 0.5333,
+    "total": 0,
+    "carried": 0,
+    "returned": 0,
+    "trips": 0,
+    "away": false,
+    "lastMessage": "从广场出发，沿东侧主路下山。",
+    "distance": 0.36695999999999995,
+    "herbs": [
+      {
+        "id": "H01",
+        "label": "岸坡灵草一",
+        "x": -30,
+        "z": 114,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      },
+      {
+        "id": "H02",
+        "label": "岸坡灵草二",
+        "x": 58,
+        "z": 118,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      },
+      {
+        "id": "H03",
+        "label": "林缘灵草三",
+        "x": -58,
+        "z": 138,
+        "y": 8,
+        "kind": "herb",
+        "readyAt": 0,
+        "harvested": false
+      }
+    ],
+    "camera": [
+      -0.2675284947004258,
+      25.619718093220214,
+      -24.528983265584777
+    ],
+    "yaw": 0,
+    "pitch": 0.48000000000000004,
+    "viewDirection": {
+      "x": 0,
+      "y": 0.46177917554148384,
+      "z": 0.8869949227792839
+    },
+    "cameraFailures": 0,
+    "groundFailures": 0,
+    "frames": 28,
+    "metrics": null,
+    "stats": {
+      "buildings": 36,
+      "visualRisers": 288,
+      "bridgeLandings": 2
+    },
+    "drawCalls": 11
+  }
+}

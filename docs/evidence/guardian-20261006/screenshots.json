@@ -1,0 +1,29 @@
+{
+  "location": "Arena single files under /home/user/凡人修仙录-当前工作/evidence/guardian-20261006; actual renders, not reference images; not uploaded or embedded into recovery ZIP",
+  "files": {
+    "hero.png": {
+      "bytes": 204587,
+      "sha256": "66389cbb255b5c7546e9f2681416e9d3d9d3b812aa5da1da894680de6a0386f7"
+    },
+    "head.png": {
+      "bytes": 310689,
+      "sha256": "e0141d53cb7818d20428e9c2cc59bcf21b92c9a1bb30d8521229c3e4c1bb16ee"
+    },
+    "side.png": {
+      "bytes": 191589,
+      "sha256": "7d0357227cb04c9e69ec0ed07b34601295f4eb87e1171ae7e1e4fcbacbc5eb9a"
+    },
+    "front.png": {
+      "bytes": 204649,
+      "sha256": "6c892c6116eaff52a011bc2e206a532524a019b393c2dbff1afc968a604f9a00"
+    },
+    "back.png": {
+      "bytes": 188745,
+      "sha256": "cb6b550d5f5cd373ff6917509cdbe1ef6db92beb0034dd3a56a93574c7869cc7"
+    },
+    "mount.png": {
+      "bytes": 859067,
+      "sha256": "eadf6538fa3aa3aafe72e1dcfb225d6ae0b9c9974779bab3c6b05319dd40abe9"
+    }
+  }
+}

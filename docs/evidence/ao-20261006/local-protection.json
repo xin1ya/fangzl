@@ -1,0 +1,23 @@
+{
+  "method": "Local byte comparison against previous local v0.34; not fresh remote access",
+  "previousLocalRevision": "0.34",
+  "previousLocalManifestSHA256": "7cc2689ab6f0a0ca476ee16591a00946c35cb34a454da682c31a84dc8728cacf",
+  "unchangedLocalFiles": 320,
+  "changedLocalFiles": [
+    "docs/3d-world-master.md",
+    "docs/m4-sample-register.json",
+    "prototypes/3d-world/guardian-study.html",
+    "prototypes/3d-world/package.json",
+    "prototypes/3d-world/assets/qy-guardian-study/asset-report.json",
+    "prototypes/3d-world/assets/qy-guardian-material/guardian-material.glb",
+    "prototypes/3d-world/assets/qy-guardian-material/SOURCE.md",
+    "prototypes/3d-world/assets/qy-guardian-material/material-report.json",
+    "prototypes/3d-world/scripts/build-guardian-study.mjs",
+    "prototypes/3d-world/scripts/build-guardian-material.mjs",
+    "prototypes/3d-world/src/guardian-study.js",
+    "prototypes/3d-world/test/guardian-material.test.js"
+  ],
+  "allGrayModelFilesUnchanged": true,
+  "gateAndNicheConstructionUnchanged": true,
+  "remoteOperations": 0
+}

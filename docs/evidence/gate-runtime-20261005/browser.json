@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "environment": "Arena Chromium SwiftShader; native RAF; no hardware/FPS acceptance",
+  "levels": {
+    "L0": {
+      "triangles": 95064,
+      "vertices": 103215,
+      "materials": 6,
+      "textureImages": 12,
+      "meshes": 33,
+      "invalid": 0,
+      "degenerate": 0,
+      "missingTangents": 0,
+      "maxNormalError": 0.000024575075425747883,
+      "maxTangentError": 0.000024912381366815062,
+      "maxNTDot": 0.00003855817663494122,
+      "bounds": [
+        -10.484375,
+        0,
+        -6.0234375,
+        10.484375,
+        19.740234375,
+        6.0234375
+      ],
+      "camera": {
+        "position": [
+          27.999999999999993,
+          16.999999999999996,
+          41
+        ],
+        "target": [
+          0,
+          9.7,
+          0
+        ]
+      },
+      "lighting": {
+        "exposure": 1.2,
+        "sun": 4,
+        "hemi": 2,
+        "environment": 0.38
+      },
+      "rays": {
+        "clear": 798,
+        "blocked": [],
+        "pier": 3,
+        "lintel": 6
+      }
+    },
+    "L1": {
+      "triangles": 66337,
+      "vertices": 84883,
+      "materials": 6,
+      "textureImages": 12,
+      "meshes": 33,
+      "invalid": 0,
+      "degenerate": 0,
+      "missingTangents": 0,
+      "maxNormalError": 0.000024575075425747883,
+      "maxTangentError": 0.000023981335460110387,
+      "maxNTDot": 0.0000378624362075454,
+      "bounds": [
+        -10.484375,
+        0,
+        -6.0234375,
+        10.484375,
+        19.740234375,
+        6.0234375
+      ],
+      "camera": {
+        "position": [
+          27.999999999999993,
+          16.999999999999996,
+          41
+        ],
+        "target": [
+          0,
+          9.7,
+          0
+        ]
+      },
+      "lighting": {
+        "exposure": 1.2,
+        "sun": 4,
+        "hemi": 2,
+        "environment": 0.38
+      },
+      "rays": {
+        "clear": 798,
+        "blocked": [],
+        "pier": 3,
+        "lintel": 6
+      }
+    },
+    "L2": {
+      "triangles": 50766,
+      "vertices": 73579,
+      "materials": 6,
+      "textureImages": 12,
+      "meshes": 33,
+      "invalid": 0,
+      "degenerate": 0,
+      "missingTangents": 0,
+      "maxNormalError": 0.000024575075425747883,
+      "maxTangentError": 0.000022360307138979962,
+      "maxNTDot": 0.0000378624362075454,
+      "bounds": [
+        -10.484375,
+        0,
+        -6.0234375,
+        10.484375,
+        19.740234375,
+        6.0234375
+      ],
+      "camera": {
+        "position": [
+          27.999999999999993,
+          16.999999999999996,
+          41
+        ],
+        "target": [
+          0,
+          9.7,
+          0
+        ]
+      },
+      "lighting": {
+        "exposure": 1.2,
+        "sun": 4,
+        "hemi": 2,
+        "environment": 0.38
+      },
+      "rays": {
+        "clear": 798,
+        "blocked": [],
+        "pier": 3,
+        "lintel": 6
+      }
+    }
+  },
+  "probe": {
+    "x": 5.2,
+    "z": 5.350200000000001,
+    "status": "blocked",
+    "hit": "pier-east",
+    "position": [
+      5.2,
+      0.89,
+      5.350200000000001
+    ]
+  },
+  "auto": [
+    {
+      "distance": 90,
+      "level": "L2"
+    },
+    {
+      "distance": 70,
+      "level": "L2"
+    },
+    {
+      "distance": 60,
+      "level": "L1"
+    },
+    {
+      "distance": 36,
+      "level": "L1"
+    },
+    {
+      "distance": 25,
+      "level": "L0"
+    },
+    {
+      "distance": 36,
+      "level": "L0"
+    },
+    {
+      "distance": 45,
+      "level": "L1"
+    }
+  ],
+  "errors": []
+}

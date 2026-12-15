@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "sha256": "bc6e96af4a38678192a84f13636ba686694c2eee7f515d09b967f5411feb6d9e",
+  "scope": "Two complete UV/noise/AO/material builds produce identical GLB",
+  "rays": 2221376
+}

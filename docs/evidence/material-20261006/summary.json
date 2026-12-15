@@ -1,0 +1,23 @@
+{
+  "revision": "0.34",
+  "status": "LOCAL_CHECKPOINT_NOT_REMOTE_SYNCED",
+  "unitTests": {
+    "passed": 102,
+    "failed": 0
+  },
+  "formatFiles": 10,
+  "formatErrors": 0,
+  "formatWarnings": 0,
+  "formatInfos": 2,
+  "formatInfoReason": "NPOT images 1399x1650",
+  "buildEntries": 8,
+  "productionEntriesRetested": [
+    "guardian-study.html",
+    "guardian-assembly.html"
+  ],
+  "stoneToggleProductionSmoke": "PASS",
+  "reproducibleModelAssets": 10,
+  "remoteOperations": 0,
+  "deviceAcceptance": "DEFERRED",
+  "finalArtAcceptance": false
+}

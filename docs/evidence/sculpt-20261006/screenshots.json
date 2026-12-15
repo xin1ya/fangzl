@@ -1,0 +1,49 @@
+{
+  "location": "Arena current-work/evidence/sculpt-20261006 and assembly subfolder; actual current renders, not concept references; not embedded in recovery or copied to host",
+  "files": {
+    "hero.png": {
+      "bytes": 210493,
+      "sha256": "ac037d5e08b940888716f37b144380cbf2f41fee9dbfac005006b82760aef046"
+    },
+    "head.png": {
+      "bytes": 327663,
+      "sha256": "ca96b0ed0f853c697916991ed1cceda8606648539c5b481affadedee04f84f96"
+    },
+    "side.png": {
+      "bytes": 197616,
+      "sha256": "9db0fc7a3d409d066976bb22bb55ea8358cd7f429b497517024def325e43e21a"
+    },
+    "front.png": {
+      "bytes": 210685,
+      "sha256": "3c89d047ccdb0887702653a53d601f5825601d42c8cdf17c2f91b498b06dc121"
+    },
+    "back.png": {
+      "bytes": 186837,
+      "sha256": "407d7b286cebb1dfd110ef079d0bc7ae23565888e23c3e2e0b5355bb072c9624"
+    },
+    "mount.png": {
+      "bytes": 864065,
+      "sha256": "c1c0aad4973fba2c79b7ae3a0a583ad521b9cd019751e492dca483b6c36968fa"
+    },
+    "assembly/east.png": {
+      "bytes": 900868,
+      "sha256": "cf5eeac84c01d334f00d0893daf197a13627f87e28d83dc09400b94620f5e1de"
+    },
+    "assembly/west.png": {
+      "bytes": 872372,
+      "sha256": "32c046b70feb46d5fb92130d6798eb981505bb6fe9d3e94459b6d3610044d4d9"
+    },
+    "assembly/pair.png": {
+      "bytes": 650170,
+      "sha256": "cf92f02e0b236fb485db753325977ecebc316b3c6476ad355365a14039b548f7"
+    },
+    "assembly/whole.png": {
+      "bytes": 550128,
+      "sha256": "36e27364ef3bffffdd36d5bdda7911a8c17b8194069a0fdc410be10d2e248fc2"
+    },
+    "assembly/original-east.png": {
+      "bytes": 887086,
+      "sha256": "8644fce0562f4282966f77b838123d8d4b6c7966d826060f196b051b75f995dd"
+    }
+  }
+}

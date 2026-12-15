@@ -1,0 +1,15 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 build
+> vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/l01.html                               4.15 kB │ gzip:   2.26 kB
+dist/index.html                             5.11 kB │ gzip:   2.14 kB
+dist/assets/legacy-BURSquJx.js             17.28 kB │ gzip:   8.05 kB
+dist/assets/l01-DcHNxdSA.js                29.97 kB │ gzip:  11.11 kB
+dist/assets/camera-collision-B2m-KXct.js  499.39 kB │ gzip: 126.59 kB
+✓ built in 1.96s

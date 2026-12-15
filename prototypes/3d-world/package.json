@@ -1,0 +1,46 @@
+{
+  "name": "fanren-xiuxian-3d-spike",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test",
+    "test:map": "node scripts/map-connectivity-smoke.cjs",
+    "test:route": "node scripts/keyboard-herb-smoke.cjs",
+    "test:l01": "node scripts/l01-segment-smoke.cjs",
+    "assets:gate": "python scripts/generate-gate-textures.py && node scripts/build-gate-asset.mjs",
+    "test:gate": "node scripts/gate-sample-smoke.cjs",
+    "assets:gate-refined": "python scripts/generate-gate-refined-textures.py && node scripts/build-gate-refined-asset.mjs",
+    "test:gate-refined": "node scripts/gate-refined-smoke.cjs",
+    "test:gate-refined:format": "node scripts/validate-gate-refined.cjs",
+    "assets:gate-tower": "python scripts/generate-gate-tower-textures.py && node scripts/build-gate-tower-asset.mjs",
+    "test:gate-tower": "node scripts/gate-tower-smoke.cjs",
+    "test:gate-tower:format": "node scripts/validate-gate-tower.cjs",
+    "assets:gate-runtime": "node scripts/build-gate-runtime.mjs",
+    "test:gate-runtime": "node scripts/gate-runtime-smoke.cjs",
+    "test:gate-runtime:format": "node scripts/validate-gate-runtime.cjs",
+    "assets:guardian-study": "node scripts/build-guardian-study.mjs",
+    "test:guardian-study": "node scripts/guardian-study-smoke.cjs",
+    "test:guardian-study:format": "node scripts/validate-guardian-study.cjs",
+    "assets:guardian-niche": "node scripts/build-guardian-niche.mjs",
+    "test:guardian-assembly": "node scripts/guardian-assembly-smoke.cjs",
+    "test:guardian-niche:format": "node scripts/validate-guardian-niche.cjs",
+    "assets:guardian-material": "node scripts/build-guardian-material.mjs",
+    "test:guardian-intersections": "node scripts/check-guardian-intersections.mjs",
+    "test:guardian-material": "node scripts/guardian-material-smoke.cjs",
+    "test:guardian-ao": "node scripts/guardian-ao-smoke.cjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "^0.25.0",
+    "pngjs": "7.0.0",
+    "three-mesh-bvh": "0.9.7",
+    "vite": "^6.3.5",
+    "xatlasjs": "0.2.0"
+  }
+}

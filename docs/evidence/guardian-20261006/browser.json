@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Arena Chromium/SwiftShader, not device or cinematic art acceptance",
+  "formats": {
+    "components": {
+      "ready": true,
+      "format": "components",
+      "triangles": 64704,
+      "vertices": 35582,
+      "invalid": 0,
+      "degenerate": 0,
+      "maxNormalError": 4.443282630717249e-8,
+      "bounds": [
+        -0.4576863646507263,
+        -2.3841858265427618e-8,
+        -0.49999135732650757,
+        0.5286232829093933,
+        1.6865556240081787,
+        0.5591576099395752
+      ],
+      "referenceHeight": 1.7799999974668026,
+      "assemblyStatus": "BLOCKED_at_original_reserved_seats",
+      "views": 6,
+      "contextConflictDisplayed": true,
+      "errors": []
+    },
+    "glb": {
+      "ready": true,
+      "format": "glb",
+      "triangles": 64704,
+      "vertices": 35582,
+      "invalid": 0,
+      "degenerate": 0,
+      "maxNormalError": 4.443282630717249e-8,
+      "bounds": [
+        -0.4576863646507263,
+        -2.3841858265427618e-8,
+        -0.49999135732650757,
+        0.5286232829093933,
+        1.6865556240081787,
+        0.5591576099395752
+      ],
+      "referenceHeight": 1.7799999974668026,
+      "assemblyStatus": "BLOCKED_at_original_reserved_seats",
+      "errors": []
+    }
+  }
+}

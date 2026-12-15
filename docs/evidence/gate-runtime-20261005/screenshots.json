@@ -1,0 +1,33 @@
+{
+  "location": "Arena only: /home/user/mcp-connect/gate-runtime/evidence; actual new browser captures, not reference images or new concept art; not copied to host/ZIP",
+  "files": {
+    "L0-hero.png": {
+      "sha256": "1c91b29e311dee64d5a1bf2b0dfb7805c3856ea9ca75218147a7f7a9e9d3cfcb",
+      "bytes": 411372
+    },
+    "L1-hero.png": {
+      "sha256": "4c01794ae4f103c82b658551b7454683cf7e1263e57954abb627a8eb70669803",
+      "bytes": 411237
+    },
+    "L2-hero.png": {
+      "sha256": "6cb576c7a1830abda3b7ad9068ac6d0ae9aa369b86d35de26fabacbb035925e0",
+      "bytes": 409388
+    },
+    "proxy-front.png": {
+      "sha256": "4f179321aba6cbdbf809030291e9659ef1e2cd2a9926fc4ad4d174fe909dcc44",
+      "bytes": 339871
+    },
+    "L0-mask.png": {
+      "sha256": "72533d00e4f76f5efcae13f57ea33b37b83fca35e972e4ecf55e2393acdca35b",
+      "bytes": 13280
+    },
+    "L1-mask.png": {
+      "sha256": "484ccbb97b1dd32c8de790797719fa0504478a345bc286c724428c125b2ece09",
+      "bytes": 13311
+    },
+    "L2-mask.png": {
+      "sha256": "52b6b4ad373a9b15a3fb860a8bfd4f8e35a980aadf2243fa7f7bce5a52627956",
+      "bytes": 13426
+    }
+  }
+}

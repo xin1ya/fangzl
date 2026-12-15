@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "simulation": "Arena tree without optional guardian GLB to match remote text-only sync scope",
+  "unitTests": {
+    "passed": 85,
+    "skipped": 1,
+    "failed": 0
+  },
+  "build": "seven entries PASS",
+  "GLB_restored_same_sha256": "0c2841e3bbf40b8cdb0b149aa0f280370f70170df21b6362307e0341af9f8e53",
+  "hostExecuted": false
+}

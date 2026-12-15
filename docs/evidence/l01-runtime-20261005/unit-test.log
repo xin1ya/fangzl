@@ -1,0 +1,148 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 test
+> node --test
+
+TAP version 13
+# Subtest: 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+ok 1 - 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+  ---
+  duration_ms: 1.423692
+  ...
+# Subtest: 60Hz, genuine foreground stalls and resets retain honest raw timing
+ok 2 - 60Hz, genuine foreground stalls and resets retain honest raw timing
+  ---
+  duration_ms: 0.329776
+  ...
+# Subtest: nonfinite or nonpositive frame intervals do not contaminate samples
+ok 3 - nonfinite or nonpositive frame intervals do not contaminate samples
+  ---
+  duration_ms: 0.166934
+  ...
+# Subtest: unobstructed camera boom preserves desired position and inputs
+ok 4 - unobstructed camera boom preserves desired position and inputs
+  ---
+  duration_ms: 0.856187
+  ...
+# Subtest: camera clips before expanded wall even if desired camera is inside it
+ok 5 - camera clips before expanded wall even if desired camera is inside it
+  ---
+  duration_ms: 1.164986
+  ...
+# Subtest: smoothing through a wall is clamped again at the resulting candidate
+ok 6 - smoothing through a wall is clamped again at the resulting candidate
+  ---
+  duration_ms: 1.042748
+  ...
+# Subtest: gate opening remains open between columns and under the lintel
+ok 7 - gate opening remains open between columns and under the lintel
+  ---
+  duration_ms: 0.249107
+  ...
+# Subtest: terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+ok 8 - terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+  ---
+  duration_ms: 0.228568
+  ...
+# Subtest: obstacle collection ignores marked terrain and dynamic actor roots
+ok 9 - obstacle collection ignores marked terrain and dynamic actor roots
+  ---
+  duration_ms: 2.109178
+  ...
+# Subtest: open ground supports diagonal movement and keeps the player inside bounds
+ok 10 - open ground supports diagonal movement and keeps the player inside bounds
+  ---
+  duration_ms: 1.781659
+  ...
+# Subtest: building boxes stop movement and allow sliding along the footprint
+ok 11 - building boxes stop movement and allow sliding along the footprint
+  ---
+  duration_ms: 0.232419
+  ...
+# Subtest: tree and rock circles keep a player-sized clearance
+ok 12 - tree and rock circles keep a player-sized clearance
+  ---
+  duration_ms: 0.167162
+  ...
+# Subtest: the stream is impassable except within the bridge corridor
+ok 13 - the stream is impassable except within the bridge corridor
+  ---
+  duration_ms: 0.321247
+  ...
+# Subtest: accepted data creates 25 nodes, 24 edges, 36 placeholders; no mutation
+ok 14 - accepted data creates 25 nodes, 24 edges, 36 placeholders; no mutation
+  ---
+  duration_ms: 2.003892
+  ...
+# Subtest: all stair flight/landing profiles honor designed endpoints, risers and minimum landing length
+ok 15 - all stair flight/landing profiles honor designed endpoints, risers and minimum landing length
+  ---
+  duration_ms: 1.297317
+  ...
+# Subtest: water, closed courts and building interiors blocked; portal/bridgeheads open
+ok 16 - water, closed courts and building interiors blocked; portal/bridgeheads open
+  ---
+  duration_ms: 4.591051
+  ...
+# Subtest: movement substeps cannot tunnel from walkable land across unbridged water
+ok 17 - movement substeps cannot tunnel from walkable land across unbridged water
+  ---
+  duration_ms: 92.801066
+  ...
+# Subtest: H01: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 18 - H01: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 310.33666
+  ...
+# {"id":"H01","distance":412.28427124746815,"simulationSeconds":57.84999999999885,"returned":1}
+# Subtest: H02: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 19 - H02: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 259.115414
+  ...
+# {"id":"H02","distance":409.8569967862924,"simulationSeconds":57.54999999999887,"returned":1}
+# Subtest: H03: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 20 - H03: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 309.408086
+  ...
+# {"id":"H03","distance":486.040626905812,"simulationSeconds":68.14999999999827,"returned":1}
+# Subtest: upper hall is reachable optional branch, not required for harvest or plaza return
+ok 21 - upper hall is reachable optional branch, not required for harvest or plaza return
+  ---
+  duration_ms: 233.471065
+  ...
+# Subtest: real merged Three geometry finite, 36 building masses, 288 visual risers, two landing platforms
+ok 22 - real merged Three geometry finite, 36 building masses, 288 visual risers, two landing platforms
+  ---
+  duration_ms: 111.210434
+  ...
+# Subtest: camera near-plane clearance at every node and all 24 yaw samples, using built scene proxies
+ok 23 - camera near-plane clearance at every node and all 24 yaw samples, using built scene proxies
+  ---
+  duration_ms: 110.844225
+  ...
+# Subtest: real scene has 130 valid path meshes; every static mesh matrix is finite
+ok 24 - real scene has 130 valid path meshes; every static mesh matrix is finite
+  ---
+  duration_ms: 187.531886
+  ...
+# Subtest: spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+ok 25 - spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+  ---
+  duration_ms: 137.699129
+  ...
+# {"playerXZ":[-11,-63],"camera":[-11,2.9358970599177514,-66.25739291195745],"blocked":false}
+# Subtest: main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+ok 26 - main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+  ---
+  duration_ms: 69.804487
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2210.576419

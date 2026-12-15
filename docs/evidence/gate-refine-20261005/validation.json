@@ -1,0 +1,173 @@
+{
+  "date": "2026-10-05",
+  "remote_sync": "NOT CONNECTED / NOT WRITTEN; local work only",
+  "source_baseline": "last verified v0.24 snapshot, NOT a fresh remote read",
+  "environment": "Arena isolated Linux; Node20.20.2, Three0.180.0, Vite6.4.3, Playwright1.63.0/Chromium/SwiftShader, Python3.13.14/Pillow12.3.0/NumPy2.3.5",
+  "unit": {
+    "pass": 50,
+    "fail": 0,
+    "skip": 0
+  },
+  "format_validator": {
+    "package": "gltf-validator@2.0.0-dev.3.10",
+    "files": 7,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0
+  },
+  "import_modes": [
+    "five-component glTF assembly",
+    "combined glTF",
+    "GLB"
+  ],
+  "clear_portal_rays_per_mode": 798,
+  "same_camera_light_comparisons": [
+    "hero",
+    "timber",
+    "eaves"
+  ],
+  "production_smoke": "PASS four entries, comparison switches, no game debug probes, no gate asset requests from legacy/l01",
+  "unchanged_local_inputs": {
+    "prototypes/3d-world/src/main.js": "7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597",
+    "prototypes/3d-world/src/l01-main.js": "acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180",
+    "prototypes/3d-world/src/l01-model.js": "2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/l01-scene.js": "1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/camera-controls.js": "e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab",
+    "prototypes/3d-world/src/camera-collision.js": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/frame-metrics.js": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/index.html": "c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348",
+    "prototypes/3d-world/l01.html": "75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb",
+    "prototypes/3d-world/package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703",
+    "docs/m1-layout/layout.json": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00",
+    "prototypes/3d-world/gate-sample.html": "e51360f3687926f46711017450e845b3de09fbebab7d958dc721bea58fae675d",
+    "prototypes/3d-world/src/gate-sample.js": "fa3f2952a221a4ad319a9db28fa2fbffad5663118e193a068867bc080750c274",
+    "prototypes/3d-world/scripts/generate-gate-textures.py": "d2e0fa1530efbd4ec03e62c1a6bf66710b059cc014358512b2aeeca6f7691abd",
+    "prototypes/3d-world/scripts/build-gate-asset.mjs": "dc2b709b506876d6fb1698cbd331c9dd2a5fb27ea57e494aa7566353e7287c70",
+    "prototypes/3d-world/scripts/gate-sample-smoke.cjs": "4f014bd0183f95d0300989e2b22cadcba85a170ccd9a98bed4e750ce029f544a",
+    "prototypes/3d-world/scripts/validate-gate.cjs": "91adbb17e2116ae6d07833b6b7e799fdc225088ae58b6add7233f641fb22f5f4",
+    "prototypes/3d-world/test/gate-asset.test.js": "9c5e7d4541fa1a3e120760de4e0524b167ff52db5451510a47785bb30a30f220",
+    "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b",
+    "prototypes/3d-world/assets/qy-gate-v01/asset-report.json": "55f40af7bf11eb491de9320b58b8b31a8a1c240931e5e37d632ef3e4872596b6",
+    "prototypes/3d-world/assets/qy-gate-v01/SOURCE.md": "067d87ebf882c6bb525ece5a83499ec545f73da1f1be43e615579780ddf0dd57"
+  },
+  "deterministic_rebuild": true,
+  "geometry": {
+    "revision": "original-gate-v0.2",
+    "status": "original_study_not_final_visual_acceptance",
+    "provenance": "Original equations/geometry and seeded procedural maps; no external model/photo/reference texture downloaded",
+    "triangles": 37196,
+    "primitives": 20,
+    "materials": 5,
+    "textureImages": 12,
+    "tangentBasis": "explicit MikkTSpace, signed normalized SHORT",
+    "quantization": {
+      "extension": "KHR_mesh_quantization",
+      "positionStepM": 0.00048828125,
+      "maxPositionRoundingErrorM": 0.0004228639666916204
+    },
+    "degenerateUvTriangles": 0,
+    "bounds": [
+      -10.60498046875,
+      0,
+      -5.6298828125,
+      10.60498046875,
+      8.97021484375,
+      5.6298828125
+    ],
+    "designFootprint": [
+      20,
+      10
+    ],
+    "portal": [
+      8,
+      5
+    ],
+    "portalIntrusions": [],
+    "parts": 2527,
+    "assembly": [
+      "part-stone.gltf",
+      "part-wood.gltf",
+      "part-roof.gltf",
+      "part-metal.gltf",
+      "part-endgrain.gltf"
+    ],
+    "files": {
+      "original-gate.gltf": {
+        "bytes": 3151082,
+        "sha256": "c7b5f61f0849241fd2c55d11a2c7d43a345ac4d37d4bf6abcf54d6ecff30f882"
+      },
+      "original-gate.glb": {
+        "bytes": 2351320,
+        "sha256": "3556ac2239fb34e4da550e152550ab2cca8a8589c6a455f5e47fff8a690c7e44"
+      },
+      "part-stone.gltf": {
+        "bytes": 729078,
+        "sha256": "ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3"
+      },
+      "part-wood.gltf": {
+        "bytes": 703017,
+        "sha256": "28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e"
+      },
+      "part-roof.gltf": {
+        "bytes": 1453007,
+        "sha256": "a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0"
+      },
+      "part-metal.gltf": {
+        "bytes": 12056,
+        "sha256": "dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f"
+      },
+      "part-endgrain.gltf": {
+        "bytes": 258024,
+        "sha256": "101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d"
+      }
+    }
+  },
+  "limits": [
+    "No fresh MCP read, write, host execution or remote readback this round",
+    "Not art acceptance or main-map integration",
+    "No target-device performance/heat/memory acceptance",
+    "No full browser journeys rerun this round",
+    "Higher vertex/file cost; primitive reduction is not a performance claim",
+    "KHR_mesh_quantization only; no LOD/Draco/KTX2 completion"
+  ],
+  "production_artifacts": {
+    "index.html": "18635144b105cd824177b85b6431c737488f11728274db32ad345ef640fe7e04",
+    "l01.html": "50648f8684c54d29c638d4faa015f58cd35b0e9f9b8cb2c9b5ae759a135e8595",
+    "gate-sample.html": "de25c52384e148f2d4181b5d9325cbf8ac380cfe60dd75463c7811acc61f9b5b",
+    "gate-refined.html": "e614ecf3e00d0d331335849cade06f3b01333573c4162f28f8350efe9180121b",
+    "assets/original-gate-ISODlbSp.gltf": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b",
+    "assets/part-stone-UgNw85ua.gltf": "ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3",
+    "assets/part-wood-a-n3Zh2g.gltf": "28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e",
+    "assets/part-roof-CXK_opgx.gltf": "a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0",
+    "assets/part-metal-Vw1a4yKP.gltf": "dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f",
+    "assets/part-endgrain-CxXhSRQc.gltf": "101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d",
+    "assets/gateRefined-Bkf_KKfq.js": "15e7e700efafeb78e6026ba633cad3ff7ddea9f247872fbe0f753034fa255310",
+    "assets/gate-BtGq1zrY.js": "0f3fdee30c22aa1d96692cf0ab72880a33d256a9c2053579bb4fda1347824daa",
+    "assets/asset-report-BKnbtYOV.js": "e47aaf756631cb5dbcb43428586efe3d74b42b19db29d053c2d55f4203b8c279",
+    "assets/legacy-Brz-lz7O.js": "63e8f0f2b688cfb83dbec47c067506ce73bb8e98a18d054987f26b92c0267002",
+    "assets/l01-ufpqtN6-.js": "8f4fed19cbe439ffb7fd4d9aee263efb7cbe0e3c28088b6f401d901adf7fa2cf",
+    "assets/BufferGeometryUtils-CBJGRTKQ.js": "868b9c7c3b509639964ffbc6b4007135761fc8e536b3fb014c1ba74d4cb6fb0b",
+    "assets/camera-collision-pxQUZ3dA.js": "1314e6449c64b608b7d483583a7ae35e75ec57e219a4ff6fbf8550eccc3dfd4d",
+    "assets/three.module-DisPyH3v.js": "7b8defc897882669c3f21f9899379bdbdf91aecb9780ceb72ee31750eaf6fda6"
+  },
+  "source_and_asset_sha256": {
+    "prototypes/3d-world/gate-refined.html": "b5e2ae7648ba472c37e12a8d9f4c20ed3e7e29da6563ab6c19327720a74dd181",
+    "prototypes/3d-world/vite.config.js": "280e982013b06d76157b9a75eb5cdfb0d3b3db9b3a5e93dd4226a3d34e3c7bb3",
+    "prototypes/3d-world/package.json": "087c3fcedd5d7996a73783a86c39139e422dbcf01c188734784f5014b4d45d6a",
+    "prototypes/3d-world/README.md": "3881aedcb399b7991bec03f3d9f86b6334525831fe3d4c8efcde53bc20fe6f03",
+    "prototypes/3d-world/scripts/generate-gate-refined-textures.py": "55d608ecda0425a053c2da1f0e996249208e7f94f67bb0b6ac5ca0b6ed5e4508",
+    "prototypes/3d-world/scripts/build-gate-refined-asset.mjs": "081219cf58c7d9414ee4032ddcbfb7d4898d25fecd21bc65ca81040beb5e0eac",
+    "prototypes/3d-world/scripts/gate-refined-smoke.cjs": "0a3ecde0e9af4e1e35cae331d89a2c19681cfde9a53dd2a355482ad0ba46bf02",
+    "prototypes/3d-world/scripts/validate-gate-refined.cjs": "019231b50c5231188de37ce0972e0de431586a01f87d11dee2685309aca0195c",
+    "prototypes/3d-world/src/gate-refined.js": "def3e02db4d294fddc7d9757c61365cf83b9b6418d6e707df544da8775c1068f",
+    "prototypes/3d-world/test/gate-refined.test.js": "a3ce6491b56310eef1a874ec02d3ff6219e095c566607f722ebe6d38c5bbc7eb",
+    "prototypes/3d-world/assets/qy-gate-v02/SOURCE.md": "9b354710361b74a5a9fc6d3f6e00fa39bfd03c81894e0a684035f7cd36cd7f12",
+    "prototypes/3d-world/assets/qy-gate-v02/asset-report.json": "522e9c848a17f70465126fa351b09920550f96b46640e69740198f6ef20fb34a",
+    "prototypes/3d-world/assets/qy-gate-v02/part-stone.gltf": "ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3",
+    "prototypes/3d-world/assets/qy-gate-v02/part-wood.gltf": "28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e",
+    "prototypes/3d-world/assets/qy-gate-v02/part-roof.gltf": "a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0",
+    "prototypes/3d-world/assets/qy-gate-v02/part-metal.gltf": "dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f",
+    "prototypes/3d-world/assets/qy-gate-v02/part-endgrain.gltf": "101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d"
+  }
+}

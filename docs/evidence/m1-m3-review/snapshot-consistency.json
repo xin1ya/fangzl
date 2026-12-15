@@ -1,0 +1,17 @@
+{
+  "docs/3d-world-master.md": true,
+  "docs/3d-world-m3-smoke.md": true,
+  "docs/3d-world-scene-breakdown.md": true,
+  "prototypes/3d-world/package.json": true,
+  "package.json": true,
+  "docs/3d-world-design.md": true,
+  "docs/upgrade-roadmap.md": true,
+  "prototypes/3d-world/README.md": true,
+  "prototypes/3d-world/src/main.js": true,
+  "prototypes/3d-world/src/collision.js": true,
+  "prototypes/3d-world/test/collision.test.js": true,
+  "prototypes/3d-world/scripts/map-connectivity-smoke.cjs": true,
+  "prototypes/3d-world/scripts/keyboard-herb-smoke.cjs": true,
+  "prototypes/3d-world/index.html": true,
+  "prototypes/3d-world/package-lock.json": true
+}

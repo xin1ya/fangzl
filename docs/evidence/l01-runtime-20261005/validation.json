@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-05",
+  "implementation_revision": "G0.1",
+  "design_revision": "L0.1",
+  "status": "core_greybox_implemented_not_milestone_accepted",
+  "environment": "Arena isolated Linux / Node 20.20.2 / Three 0.180.0 / Vite 6.4.3 / Playwright 1.63.0 / Chromium 153.0.8010.12 SwiftShader",
+  "design_sha256": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00",
+  "source_sha256": {
+    "prototypes/3d-world/l01.html": "2ae63724252a31811801dfb0f5a16dae9613ef5228610330cdfcc9c981992345",
+    "prototypes/3d-world/vite.config.js": "ec1b2c3ae2bd8c35b2dbdcf0f78441d1f2dcfe13c30a872b160ca5301ce7558b",
+    "prototypes/3d-world/index.html": "20ed924d8becdfefdae9082a584d0265bec45fce0327a6bf4688e72e59872f6e",
+    "prototypes/3d-world/src/l01-model.js": "2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/l01-scene.js": "1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/l01-main.js": "d42c4322931d10d2637c1c927970646d833bb4ef77afda6a342cf398a34358cb",
+    "prototypes/3d-world/test/l01.test.js": "bc758550537487f56a24612b49dcdc1b405ba28be875c5c576790a16a6cffcc5"
+  },
+  "results": {
+    "unit": {
+      "pass": 26,
+      "fail": 0,
+      "skip": 0
+    },
+    "build_exit": 0,
+    "browser_completed_routes": [
+      "H01",
+      "H02",
+      "H03"
+    ],
+    "browser_full_run": "PARTIAL_CORE_ROUTES_PASS; timed out, no successful full exit",
+    "browser_upper_hall": "not_completed_not_passed",
+    "production_smoke": "PASS",
+    "device_tests": "deferred_not_passed_D017",
+    "legacy_game_tests": "not_run"
+  },
+  "clock_limit": "browser route uses controlled clock, not real-time performance or player journey duration",
+  "source_unchanged": [
+    {
+      "path": "docs/m1-layout/layout.json",
+      "sha256": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00"
+    },
+    {
+      "path": "docs/m1-layout/approval.json",
+      "sha256": "d3b5e1233d137410b31ea0b02b90c80ec1be71f362910f0cba92253fbbd0c7e3"
+    },
+    {
+      "path": "prototypes/3d-world/src/main.js",
+      "sha256": "6a96b19028cf914e06605a3e869905dd3d2f0547993a8b41b1792c15fec15914"
+    },
+    {
+      "path": "prototypes/3d-world/src/collision.js",
+      "sha256": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970"
+    },
+    {
+      "path": "prototypes/3d-world/src/camera-collision.js",
+      "sha256": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3"
+    },
+    {
+      "path": "prototypes/3d-world/src/frame-metrics.js",
+      "sha256": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6"
+    },
+    {
+      "path": "prototypes/3d-world/package.json",
+      "sha256": "f40a9f9f5e35d6db6a90aa6871ed57feab0e92048e99e3b45696744ec136240f"
+    },
+    {
+      "path": "prototypes/3d-world/package-lock.json",
+      "sha256": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703"
+    }
+  ],
+  "screenshots_Arena_only": [
+    {
+      "path": "startup.png",
+      "sha256": "b24f88af3a985072bae88b01b087594d509910b8ef95c4b68d737b0decc0f102"
+    },
+    {
+      "path": "narrow.png",
+      "sha256": "d0cc45ff184521baff0ea99813d2688f5b37712640e219176d13735f80914834"
+    }
+  ],
+  "production_artifacts": [
+    {
+      "path": "index.html",
+      "bytes": 5096,
+      "sha256": "b5959337e7edf6b45f2e54e8ce70e942a347145f3b61dd0cfe4012cc8189b582"
+    },
+    {
+      "path": "l01.html",
+      "bytes": 4020,
+      "sha256": "c45af62a44d36a0f6afe210f11cecf6dcc6e4f68b5153c8e1f170c75b371810a"
+    },
+    {
+      "path": "assets/legacy-Eeyg8BFT.js",
+      "bytes": 17138,
+      "sha256": "e5e6baf14c970532c5526e8bec0e824051a3a78f710bb1aea34bd16f4b587e1e"
+    },
+    {
+      "path": "assets/l01-u_miJY_Q.js",
+      "bytes": 29932,
+      "sha256": "2da8448741ec92ebb1f89f4069ba71b7aa2583cf1aa3817e602b6e6442004431"
+    },
+    {
+      "path": "assets/camera-collision-X6RkUpOV.js",
+      "bytes": 498566,
+      "sha256": "0d5def6dbc87a2fbc2f94957a86abbb9ae227fb98c4409e7074786b4e2872e34"
+    }
+  ],
+  "production_debug_strings_absent": true
+}

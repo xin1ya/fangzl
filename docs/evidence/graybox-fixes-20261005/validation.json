@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-05",
+  "scope": "old-greybox-defect-fixes-not-L0.1-implementation",
+  "environment": {
+    "location": "Arena isolated replica, not user host",
+    "node": "v20.20.2",
+    "npm": "10.8.2",
+    "three": "0.180.0",
+    "vite": "6.4.3",
+    "playwright": "1.63.0",
+    "browser": "Chromium 153.0.8010.12 / SwiftShader"
+  },
+  "results": {
+    "npm_ci_exit": 0,
+    "unit_tests": {
+      "pass": 16,
+      "fail": 0,
+      "skip": 0
+    },
+    "build_exit": 0,
+    "build_warning": "minified JS chunk >500kB",
+    "browser_smoke_pass": true,
+    "normal_runtime_exceptions": 0,
+    "expected_WebGL_disabled_error": 1,
+    "production_debug_hook_absent": true,
+    "user_device_tests": "deferred_not_passed",
+    "new_layout_runtime_tests": "not_implemented_not_run",
+    "full_harvest_route_retest": "not_run"
+  },
+  "source_sha256": {
+    "prototypes/3d-world/src/main.js": "6a96b19028cf914e06605a3e869905dd3d2f0547993a8b41b1792c15fec15914",
+    "prototypes/3d-world/src/camera-collision.js": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/frame-metrics.js": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/test/camera-metrics.test.js": "1726acc9236ad36aa88c3350d48f0d88ed0838d74aeaa1ceeac598272202cd99",
+    "prototypes/3d-world/test/scene-regression.test.js": "8a229980577b33c94b0e417fb0e0e8148474b5c08c2477c2a99697e732a4cc75",
+    "prototypes/3d-world/test/collision.test.js": "8701f96930c9b097693033d9b4739987514d80e52ace8b7285b826faf5d62c21",
+    "prototypes/3d-world/index.html": "281e7c42413977ef7497fdf1d2d1710b3ccc5565d13e6efac6764598e6a0613e",
+    "prototypes/3d-world/package.json": "f40a9f9f5e35d6db6a90aa6871ed57feab0e92048e99e3b45696744ec136240f",
+    "prototypes/3d-world/package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703"
+  },
+  "unchanged_inputs": {
+    "src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "test/collision.test.js": "8701f96930c9b097693033d9b4739987514d80e52ace8b7285b826faf5d62c21",
+    "index.html": "281e7c42413977ef7497fdf1d2d1710b3ccc5565d13e6efac6764598e6a0613e",
+    "package.json": "f40a9f9f5e35d6db6a90aa6871ed57feab0e92048e99e3b45696744ec136240f",
+    "package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703"
+  },
+  "screenshots_Arena_only": [
+    {
+      "filename": "desktop-smoke.png",
+      "bytes": 251317,
+      "sha256": "ae008d48892ec0ab2317944bf4da0a3af8f0254234537beb61d0a8940e60f30e"
+    },
+    {
+      "filename": "narrow-smoke.png",
+      "bytes": 114822,
+      "sha256": "390d22ce51fb319fe454c30dd429c8ed678e4d12780558d7449d2ee5ace40180"
+    }
+  ],
+  "limitations": [
+    "Node scene integration tests stub DOM/renderer, but use real Three objects",
+    "Headless browser uses software renderer, is not physical device performance",
+    "Camera proxies conservative/static; arbitrary enclosed target can lack safe fallback",
+    "Old game and saves untouched; old prototype simulation dt clamp retained"
+  ]
+}

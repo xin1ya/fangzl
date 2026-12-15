@@ -1,0 +1,25 @@
+{
+  "location": "Arena current work/evidence/niche-20261006; actual current render screenshots, not concept references; not copied to host or recovery package",
+  "files": {
+    "east.png": {
+      "bytes": 900430,
+      "sha256": "0dea417fee24a736ba354c91c16ad9495b8b5aca7b7f349bb09c5c467e66b56e"
+    },
+    "west.png": {
+      "bytes": 870581,
+      "sha256": "64f2f0d1a0d9131184f76361c2a607e798c2f14e6dd439faf4f9032adfea8ef2"
+    },
+    "pair.png": {
+      "bytes": 649643,
+      "sha256": "6f0d06a7d20415e0d069e59d3902f9da32171ffcdb154ed8ddd22c8ce6c8c261"
+    },
+    "whole.png": {
+      "bytes": 549728,
+      "sha256": "1ea9be3365136d41f56f45d16a6805c275f53dc5e02aca73a041652704f17db5"
+    },
+    "original-east.png": {
+      "bytes": 885144,
+      "sha256": "55af946e5b0377037a7ed70814554c09e1099753c7736fffe6028a2a843a1b32"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "guardian-nonadjacent-intersection-screen-v1",
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "date": "2026-10-06",
+  "sourceHashes": {
+    "part-guardian-01.gltf": "4098b8dd10cecc9140838199d7a7eeff0b332abba4f45f039f4ef29e86dd8929",
+    "part-guardian-02.gltf": "a1aa5deae766be07b9d338f458601eaa6cad07630c8907daa00dbf7ffe0f5a89",
+    "part-guardian-03.gltf": "f291c9b642a880b859c1f99bc61ba27ab301e6fdb11e7b85dcdbff97b338948f",
+    "part-guardian-04.gltf": "e0f038e41dde8e80a473e4b504a3478a1be0d8fce7dff3526a650905c9336cdd",
+    "part-guardian-05.gltf": "ec3849c64a1b125b5e13dfeb8bd1d8f70d3fc90894ea18313533a31b5fff612c"
+  },
+  "triangles": 69414,
+  "pairs": 994180,
+  "adjacentSkipped": 453449,
+  "nonAdjacentTested": 540731,
+  "hits": [],
+  "positiveAndNegativePredicateFixtures": true,
+  "method": "three-mesh-bvh 0.9.7 BVH broadphase and ExtendedTriangle triangle/triangle predicate. Callback storage indices explicitly resolved with resolveTriangleIndex for this pinned implementation. Each pair tested once. Every pair sharing a welded vertex is excluded.",
+  "limits": [
+    "Only non-vertex-adjacent triangle intersections screened; adjacent-face foldovers are not certified.",
+    "Floating-point screening, not exact arithmetic. No wall-thickness, printability or physical structural certification.",
+    "No claim of complete self-intersection certification."
+  ]
+}

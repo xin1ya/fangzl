@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "docs/3d-world-gate-runtime.md",
+      "version": "sha256:521bd9154722ac4a1d7b099b961585d3ea69ede7ec52babd9afecc05f6737c6a"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/browser.json",
+      "version": "sha256:6cbea5915d45e30afcdad9a74c368b48a3178301a5f5f2db18a87f8794eb97f7"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/build.log",
+      "version": "sha256:aa155f8cc24d4ad4e64c525068b7e79f5166dfead6e1baa68f85a551ca87bdf1"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/determinism.json",
+      "version": "sha256:c338c3fc6a7fd9a52a0d61f5cb38b0b099b13c36ec9f77173b305d9cd0e5bf2e"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/production.json",
+      "version": "sha256:1cde8d1e7537b7a86d65406521468c4a9f2a0efcf80cd00161ca1d0be9a3da4e"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/screenshots.json",
+      "version": "sha256:82206ad0d1821a735f9f9396089fa34e513fdec7b97c772d590e7ad0030da945"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/silhouette.json",
+      "version": "sha256:f8172d5ded19590c43ff9052d90967bdc1f32fc9af21af8a36fa6fe9bb923a9a"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/tests.log",
+      "version": "sha256:07d02d4c6577e1f07a649e726355529ec71935fb5e173c3077f4e5198765bd3c"
+    },
+    {
+      "path": "docs/evidence/gate-runtime-20261005/validator.json",
+      "version": "sha256:43b93e93d49dd99ea02f267f0804b103e4f2e279c1f1c44d97ebc7495a890a40"
+    },
+    {
+      "path": "prototypes/3d-world/README.md",
+      "version": "sha256:2eee9701dc38b103cccc4a80de5a0204638050d6234a83e4bab1eb059cab503e"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/SOURCE.md",
+      "version": "sha256:ef55c5a147a053174c80e89356a51e5e5032f49827a7cd91c53e1d837b41b385"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-endgrain-01.gltf",
+      "version": "sha256:e8166215f3fd14691cd799be17300484b9dd77efd35c9c6b57d20820c15bd613"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-jade-01.gltf",
+      "version": "sha256:c9445939f7c2fedfb093595e6c4baf8c7c37d6e3a1553c6e00f23bc1148c60cf"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-metal-01.gltf",
+      "version": "sha256:69319c6c31024713be4b7cc1fce05b8ead698d60d7dcd0694be1d6593401e2be"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-metal-02.gltf",
+      "version": "sha256:51a320292cc1eb1d1ae03e023cccdb4bb67ba4b6f8c7da172b55aa31732a844f"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-roof-01.gltf",
+      "version": "sha256:b60cffbf1fec27452d4628a1fd14a11168b50b2ab15566915ee818cffe875790"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-roof-02.gltf",
+      "version": "sha256:a76b90511007d6238c2c7d9f8eb9941deb8b1601d893d08f80edbe35dc01f706"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-roof-03.gltf",
+      "version": "sha256:5163ed6595194ab69f1b8e4f39815c2788843d4d7f0531315e4e4042cc947071"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-roof-04.gltf",
+      "version": "sha256:5bbaf9ae5ce1bd83e8b67e0d9e0b05a8e07468b5146ffc0a2b6ce64606d1578e"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-roof-05.gltf",
+      "version": "sha256:dab2985cae698847a11033fedf2deb768987c39b9a4680788a8038db52eb465a"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-stone-01.gltf",
+      "version": "sha256:1a4eb73a1e8dba9a346f7edf6274b9732c65a268bbd5fe1a480f81e42a289481"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-stone-02.gltf",
+      "version": "sha256:312d9f66facac985860ea58c90e09aecfe3c9505ffcaa77d0d8840bf72d82a88"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-wood-01.gltf",
+      "version": "sha256:1512c11a1a148c696e05e4f73cbdda055d017140abbdefac3aefe4fb43fe525c"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-wood-02.gltf",
+      "version": "sha256:ffca6432d9c993e67c5d06f0b54eff5c111db91aab063e7d3d53cfe9b57d301c"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l1-part-wood-03.gltf",
+      "version": "sha256:19988e7cf3fa13a303f92699195db7efbcd481efa00fe008762b7e6e9d3fa58a"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-endgrain-01.gltf",
+      "version": "sha256:0d3ed205bb29bb3281351d28d13fc810f88668bc1c59c82fe28ac328eb66c505"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-jade-01.gltf",
+      "version": "sha256:8f2dc60366a6453cc84bbe5226190e03ecd5209d4d3c0876836ca93881ed6ac1"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-metal-01.gltf",
+      "version": "sha256:05aac3866668354fd9c721413b5cd4699684bf20003c16292d681e5cdbb84a50"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-metal-02.gltf",
+      "version": "sha256:2c2f5a5c97b1ea576cc022039f93f232e0dfcccd72bfe6c504fae881f614a152"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-roof-01.gltf",
+      "version": "sha256:a9e33cca4158cb05d87cfcbad642dfbe56155a0e86069c4906cec6800b8073dc"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-roof-02.gltf",
+      "version": "sha256:d5ec35ee29750f8de11fd6e7c2e7a6ab92395df19c3f2db54e6e4eeaa5a5f3c4"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-roof-03.gltf",
+      "version": "sha256:e1f7e8e96af5b81bdcaa94d606c175a7b5485db262bcb058c6cd2eccb03a8823"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-roof-04.gltf",
+      "version": "sha256:5d4123aa1ce03aac7f8e9a67fbf7f3d438b72f6193b687e38b979485067cb1e6"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-roof-05.gltf",
+      "version": "sha256:7ea65faabe9c8366f97c7f639789be31e921ba58e2bced6af7c3ea88185b0a97"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-stone-01.gltf",
+      "version": "sha256:f86a593943ee4b5026d556b6fc90f132f8a124c00ed9302540b2c12fd7481273"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-stone-02.gltf",
+      "version": "sha256:b4ff404390a8c89cde2164fd82d0d1866da51449fcee2f946c19299a0799f835"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-wood-01.gltf",
+      "version": "sha256:09335dfe4190c008191cc7853027fdada5c6b1176a81e6156be40a9540dfb288"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-wood-02.gltf",
+      "version": "sha256:55e36b55fd45fe1b5e52547230517c9d041f4197dc19b20e22ce7cecfa665171"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/l2-part-wood-03.gltf",
+      "version": "sha256:2cf401156ced26139b91e35436a8ae205126feb9224637ff01aa32591ce2e24f"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/player-proxy.json",
+      "version": "sha256:1a30f6034bcf35d439ff4b3dc1abb94f600e83dd9a5f0488b48ce8b68dcb69be"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-runtime/runtime-report.json",
+      "version": "sha256:feae34a0240c23f1aebd099839c154429effafeea05c45eca48a8dc068ee5a53"
+    },
+    {
+      "path": "prototypes/3d-world/gate-runtime.html",
+      "version": "sha256:85ec7cccc8cbbf00d145e00c0716491ab94ea0a4654336c9cb9484f1bb5b387a"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/build-gate-runtime.mjs",
+      "version": "sha256:275dff930723155ec42e8045635a903d026a2e64ebbfbd82fc58232ff471cfc2"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/gate-runtime-smoke.cjs",
+      "version": "sha256:3557e9f2e5c426a2257ab1514f71423a809a82360e86f3e1fc3938d25b272bdb"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/validate-gate-runtime.cjs",
+      "version": "sha256:e3dde2f687c8e47587e1ba00105de215d897137203d0592b013e5712e5858883"
+    },
+    {
+      "path": "prototypes/3d-world/src/gate-runtime-policy.js",
+      "version": "sha256:da72a63332431eb7f8bee23e0feb7d34534cfa3ae88c115da77d0f005c42bfc4"
+    },
+    {
+      "path": "prototypes/3d-world/src/gate-runtime.js",
+      "version": "sha256:655a5f56220d3673d9bb533434ae0a566bba958155e987a2381a1ab04b56319e"
+    },
+    {
+      "path": "prototypes/3d-world/test/gate-runtime-geometry.test.js",
+      "version": "sha256:99d9d1eed5fd975cd18d1a547864f32d63b8472f5584e50c2ecabb2312f225ff"
+    },
+    {
+      "path": "prototypes/3d-world/test/gate-runtime-policy.test.js",
+      "version": "sha256:0e5c7a626dc85deaf07399e6cdcea8b7d51f62d63df412ebd84d193339569cf7"
+    },
+    {
+      "path": "prototypes/3d-world/package.json",
+      "version": "sha256:779fa5f989f13b1a7b9df8110f4db6a5c20d1538467d4025b3042515ae0d26d8"
+    },
+    {
+      "path": "prototypes/3d-world/package-lock.json",
+      "version": "sha256:fc4fd71cbb00ef4b05fc5e368a2f7397b522002474d8b9d96b7be5fa00c4cfde"
+    },
+    {
+      "path": "prototypes/3d-world/vite.config.js",
+      "version": "sha256:c930d74d24483c314645bd8d36a444aeb5ae4820b492b54d8d3f8e3f513a29ad"
+    },
+    {
+      "path": "docs/m4-sample-register.json",
+      "version": "sha256:f49c06c86cbde8e93859fd838cf38a12974ad5932c897781e667d416aec5af24"
+    },
+    {
+      "path": "docs/3d-world-master.md",
+      "version": "sha256:30f6ebd065951b2928f0fc352d4378ccd7b530297038d73d48a4b62c8523f030"
+    }
+  ],
+  "count": 54,
+  "protectedCount": 64,
+  "protectedVersions": {
+    "prototypes/3d-world/gate-sample.html": "sha256:e51360f3687926f46711017450e845b3de09fbebab7d958dc721bea58fae675d",
+    "prototypes/3d-world/gate-refined.html": "sha256:b5e2ae7648ba472c37e12a8d9f4c20ed3e7e29da6563ab6c19327720a74dd181",
+    "prototypes/3d-world/gate-tower.html": "sha256:77ff61ca534296aca3bd3f281bc4fee63dbee9f1c26d31514190724861b73638",
+    "prototypes/3d-world/index.html": "sha256:c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348",
+    "prototypes/3d-world/l01.html": "sha256:75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb",
+    "prototypes/3d-world/scripts/build-gate-asset.mjs": "sha256:dc2b709b506876d6fb1698cbd331c9dd2a5fb27ea57e494aa7566353e7287c70",
+    "prototypes/3d-world/scripts/validate-gate.cjs": "sha256:91adbb17e2116ae6d07833b6b7e799fdc225088ae58b6add7233f641fb22f5f4",
+    "prototypes/3d-world/scripts/gate-sample-smoke.cjs": "sha256:4f014bd0183f95d0300989e2b22cadcba85a170ccd9a98bed4e750ce029f544a",
+    "prototypes/3d-world/scripts/generate-gate-textures.py": "sha256:d2e0fa1530efbd4ec03e62c1a6bf66710b059cc014358512b2aeeca6f7691abd",
+    "prototypes/3d-world/scripts/generate-gate-refined-textures.py": "sha256:55d608ecda0425a053c2da1f0e996249208e7f94f67bb0b6ac5ca0b6ed5e4508",
+    "prototypes/3d-world/scripts/build-gate-refined-asset.mjs": "sha256:081219cf58c7d9414ee4032ddcbfb7d4898d25fecd21bc65ca81040beb5e0eac",
+    "prototypes/3d-world/scripts/gate-refined-smoke.cjs": "sha256:0a3ecde0e9af4e1e35cae331d89a2c19681cfde9a53dd2a355482ad0ba46bf02",
+    "prototypes/3d-world/scripts/validate-gate-refined.cjs": "sha256:019231b50c5231188de37ce0972e0de431586a01f87d11dee2685309aca0195c",
+    "prototypes/3d-world/scripts/build-gate-tower-asset.mjs": "sha256:fe90219d489cf5a761834b6af33aa20fec91ece6cfb4455e68913a37ffc7765e",
+    "prototypes/3d-world/scripts/gate-tower-smoke.cjs": "sha256:873ef76adb2a46a4a10d2ac9a6997469fd7981add68ea9b93db592f6a268bd7e",
+    "prototypes/3d-world/scripts/generate-gate-tower-textures.py": "sha256:89dc899d710bfd3e1110577f3ddfeff71544ab6e83e830cc61bba6462c8e30de",
+    "prototypes/3d-world/scripts/validate-gate-tower.cjs": "sha256:482b358449f54e4c7aa409547f51cd2c1215bcab4811a601997f0fafcb3e8de9",
+    "prototypes/3d-world/src/gate-sample.js": "sha256:fa3f2952a221a4ad319a9db28fa2fbffad5663118e193a068867bc080750c274",
+    "prototypes/3d-world/src/gate-refined.js": "sha256:def3e02db4d294fddc7d9757c61365cf83b9b6418d6e707df544da8775c1068f",
+    "prototypes/3d-world/src/gate-tower.js": "sha256:0ff3fd7059aa845f5130b1d23b8844c07b871bec38811f327dfa312ba255d9cf",
+    "prototypes/3d-world/src/l01-model.js": "sha256:2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/l01-scene.js": "sha256:1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/main.js": "sha256:7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597",
+    "prototypes/3d-world/src/camera-collision.js": "sha256:0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/camera-controls.js": "sha256:e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab",
+    "prototypes/3d-world/src/collision.js": "sha256:c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/src/frame-metrics.js": "sha256:87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/src/l01-main.js": "sha256:acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180",
+    "prototypes/3d-world/test/gate-asset.test.js": "sha256:9c5e7d4541fa1a3e120760de4e0524b167ff52db5451510a47785bb30a30f220",
+    "prototypes/3d-world/test/gate-refined.test.js": "sha256:a3ce6491b56310eef1a874ec02d3ff6219e095c566607f722ebe6d38c5bbc7eb",
+    "prototypes/3d-world/test/l01-continuous.test.js": "sha256:21b1aefa7641e5aa8c59ecec1b84957dcef73b3965263c29a741fc48e58a30bf",
+    "prototypes/3d-world/test/gate-tower.test.js": "sha256:3c32ddeccabd6e27f0ac168c694fe756f6de0d5d8b50d6d189f1266519099477",
+    "prototypes/3d-world/test/camera-controls.test.js": "sha256:472cd2114ab225c136180f9bca20f4cf27785edf0b473eea8cb9278e8dc5639c",
+    "prototypes/3d-world/test/camera-metrics.test.js": "sha256:1726acc9236ad36aa88c3350d48f0d88ed0838d74aeaa1ceeac598272202cd99",
+    "prototypes/3d-world/test/collision.test.js": "sha256:8701f96930c9b097693033d9b4739987514d80e52ace8b7285b826faf5d62c21",
+    "prototypes/3d-world/test/l01.test.js": "sha256:39648206d7c2bf44c4109e51200528bf3cd13f26aff1d5557fa5cc8234241b54",
+    "prototypes/3d-world/test/scene-regression.test.js": "sha256:46f137a2ceddcc34dcbe45933dcc5caa9cfa3f62c938e31d8d92e5649b2a9150",
+    "prototypes/3d-world/assets/qy-gate-v01/SOURCE.md": "sha256:067d87ebf882c6bb525ece5a83499ec545f73da1f1be43e615579780ddf0dd57",
+    "prototypes/3d-world/assets/qy-gate-v01/asset-report.json": "sha256:55f40af7bf11eb491de9320b58b8b31a8a1c240931e5e37d632ef3e4872596b6",
+    "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf": "sha256:71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b",
+    "prototypes/3d-world/assets/qy-gate-v02/SOURCE.md": "sha256:9b354710361b74a5a9fc6d3f6e00fa39bfd03c81894e0a684035f7cd36cd7f12",
+    "prototypes/3d-world/assets/qy-gate-v02/asset-report.json": "sha256:522e9c848a17f70465126fa351b09920550f96b46640e69740198f6ef20fb34a",
+    "prototypes/3d-world/assets/qy-gate-v02/part-stone.gltf": "sha256:ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3",
+    "prototypes/3d-world/assets/qy-gate-v02/part-wood.gltf": "sha256:28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e",
+    "prototypes/3d-world/assets/qy-gate-v02/part-roof.gltf": "sha256:a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0",
+    "prototypes/3d-world/assets/qy-gate-v02/part-metal.gltf": "sha256:dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f",
+    "prototypes/3d-world/assets/qy-gate-v02/part-endgrain.gltf": "sha256:101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d",
+    "prototypes/3d-world/assets/qy-gate-v03/SOURCE.md": "sha256:7a642516c3f69af059e64fe3f29176eed890fda428d2ba6865f60b9b6e413128",
+    "prototypes/3d-world/assets/qy-gate-v03/asset-report.json": "sha256:feee7e7a649c4c523bf5f945fee039acc9256e54eb5475cb980d269c95fc1d13",
+    "prototypes/3d-world/assets/qy-gate-v03/part-endgrain-01.gltf": "sha256:df4cd96e4945ce71eb7df704d8be32a68eb576ec2974913b76c83a2e5f47d8e2",
+    "prototypes/3d-world/assets/qy-gate-v03/part-jade-01.gltf": "sha256:36771f3fda8c32a65a00342e9ae9aea0b5675a005405ec879f5aa3c72af73d21",
+    "prototypes/3d-world/assets/qy-gate-v03/part-metal-01.gltf": "sha256:8ac98316706583f64d3ec3ce8aa09f8ee926f952bdb1c6e3fa489ee469f31a61",
+    "prototypes/3d-world/assets/qy-gate-v03/part-metal-02.gltf": "sha256:b6a5eb430df4e3e42aa526725a563d1f05e969b70e526ff5c330281161045b1f",
+    "prototypes/3d-world/assets/qy-gate-v03/part-roof-01.gltf": "sha256:c7ae3c6c1d63d7c25ecb920d52b2e2bf791c7437ac19d1616896e475844e8a0d",
+    "prototypes/3d-world/assets/qy-gate-v03/part-roof-02.gltf": "sha256:3085c63549be080cf22754e321eabd2e51539d4f074518d21ebb9f7d97908cb6",
+    "prototypes/3d-world/assets/qy-gate-v03/part-roof-03.gltf": "sha256:dd56aae7086dbab9e74d7cd5aeba30f75d38dbab43234310a3e6859f4dc65e65",
+    "prototypes/3d-world/assets/qy-gate-v03/part-roof-04.gltf": "sha256:42cce01aaba3b30a1f58d7e2127aa8536e6a97458c3b5ec3c37fb49e465b0334",
+    "prototypes/3d-world/assets/qy-gate-v03/part-roof-05.gltf": "sha256:320acdfcbf4441f1639e9bea5663f2112eee32ac679dca378f3b86ef26fefc67",
+    "prototypes/3d-world/assets/qy-gate-v03/part-stone-01.gltf": "sha256:3a86ae35a132d2aa9b5d5de414b14bde43454b85f780522f247ae9d6e251d60a",
+    "prototypes/3d-world/assets/qy-gate-v03/part-stone-02.gltf": "sha256:bf08d2a646fd6f0e8b4ad4f3e7cd706bddcba0168a60a5a7c5adfca7687bf13f",
+    "prototypes/3d-world/assets/qy-gate-v03/part-wood-01.gltf": "sha256:fb41a06ebe84d70df18d71001919c4addac87db95c4d7766442e397ec9ae4572",
+    "prototypes/3d-world/assets/qy-gate-v03/part-wood-02.gltf": "sha256:777812d3afd493db32acaafe9bac4fc175ce99bf6cd4e86d35d0814b1f3263e0",
+    "prototypes/3d-world/assets/qy-gate-v03/part-wood-03.gltf": "sha256:537394627f763bbe9a623e5f7e36558ddec9da6e312bab99b77ec7e9a5927339",
+    "docs/m1-layout/layout.json": "sha256:899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00"
+  },
+  "referenceImageWrites": 0,
+  "remoteCommands": 0,
+  "note": "stage 1 before documentation closure; tested in Arena only",
+  "snapshot": "first 54-file readback before final documentation closure; final closure documents have newer hashes"
+}

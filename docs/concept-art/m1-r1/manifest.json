@@ -1,0 +1,52 @@
+{
+  "revision": "M1-R1-0.3",
+  "date": "2026-10-05",
+  "remote_sync": "all_three_originals_archived_sha256_verified",
+  "milestone": "M1_in_progress_not_accepted",
+  "images": [
+    {
+      "id": "main-visual",
+      "file": "main-visual.png",
+      "type": "AI-generated concept, not gameplay screenshot",
+      "selection": "user_selected_option_2_of_2",
+      "sha256": "f27047d8565b6955f04d167402e6e724977a07eda46240a9b4653aeb20356446",
+      "bytes": 2266659,
+      "archive_path": "docs/concept-art/m1-r1/main-visual.png",
+      "verification": "SHA-256 checked after binary write; read_image not used because original exceeds 2 MiB"
+    },
+    {
+      "id": "topdown",
+      "file": "topdown.png",
+      "selection": "user_selected_option_1_of_2",
+      "type": "AI-generated concept, not gameplay screenshot or measured plan",
+      "selection_round": "second_derived_round",
+      "reference": "main-visual.png",
+      "sha256": "2541760c3e1a336647a278fe9921c8b466e9faa42e749770b2a9e49e76ee50b0",
+      "bytes": 9856052,
+      "dimensions": [
+        2720,
+        1536
+      ],
+      "archive_path": "docs/concept-art/m1-r1/topdown.png",
+      "verification": "SHA-256 checked after binary write; original exceeds read_image 2 MiB limit"
+    },
+    {
+      "id": "player-view",
+      "file": "player-view.png",
+      "selection": "user_selected_option_2_of_2",
+      "type": "AI-generated concept, not gameplay screenshot or measured plan",
+      "selection_round": "second_derived_round",
+      "reference": "main-visual.png",
+      "sha256": "e359512d2afed56a6688967616763e6b632f5ac53661b388cbfd746255421df8",
+      "bytes": 9613583,
+      "dimensions": [
+        2720,
+        1536
+      ],
+      "archive_path": "docs/concept-art/m1-r1/player-view.png",
+      "verification": "SHA-256 checked after binary write; original exceeds read_image 2 MiB limit"
+    }
+  ],
+  "consistency_review": "docs/3d-world-m1-visual-review.md",
+  "layout_acceptance": "pending_measured_plan_route_nodes_and_whole_M1_confirmation"
+}

@@ -1,0 +1,243 @@
+{
+  "environment": "Arena isolated Linux / headless Chromium / SwiftShader; NOT user device acceptance",
+  "checks": [
+    "WebGL scene starts and exposes a real raw-frame report",
+    "W key moves player >3m on old spawn lane (not complete harvest route)",
+    "Pointer camera drag yields finite camera coordinates",
+    "390x844 viewport shows joystick and interaction controls (not physical touch acceptance)",
+    "WebGL-disabled branch shows readable fallback and no canvas; renderer creation error is expected"
+  ],
+  "errors": [],
+  "warnings": [],
+  "browserVersion": "153.0.8010.12",
+  "initial": {
+    "player": {
+      "x": 0,
+      "z": -56
+    },
+    "journey": "沿石阶出门",
+    "herbsTotal": 0,
+    "herbsThisTrip": 0,
+    "elapsed": 0.5333000000000001,
+    "camera": {
+      "x": 0,
+      "y": 6.536685920353472,
+      "z": -64.5
+    },
+    "frameMetrics": {
+      "fps": 23.721614297714627,
+      "meanMs": 42.15564705882353,
+      "p95Ms": 233.346,
+      "maxMs": 233.346,
+      "longFrames": 3,
+      "frames": 17,
+      "seconds": 0.7166460000000001
+    },
+    "herbs": [
+      {
+        "id": "herb-1",
+        "x": -14,
+        "z": 28,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-2",
+        "x": 16,
+        "z": 39,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-3",
+        "x": 27,
+        "z": 23,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-4",
+        "x": -25,
+        "z": 49,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-5",
+        "x": 7,
+        "z": 55,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-6",
+        "x": -36,
+        "z": 17,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      }
+    ]
+  },
+  "afterKeyboard": {
+    "player": {
+      "x": 0,
+      "z": -52.99348000000002
+    },
+    "journey": "沿石阶出门",
+    "herbsTotal": 0,
+    "herbsThisTrip": 0,
+    "elapsed": 1.2166,
+    "camera": {
+      "x": 0,
+      "y": 6.534446366660617,
+      "z": -62.11324296352352
+    },
+    "frameMetrics": {
+      "fps": 0.8275747920718333,
+      "meanMs": 1208.3500000000004,
+      "p95Ms": 1800,
+      "maxMs": 1800,
+      "longFrames": 2,
+      "frames": 2,
+      "seconds": 2.4167000000000005
+    },
+    "herbs": [
+      {
+        "id": "herb-1",
+        "x": -14,
+        "z": 28,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-2",
+        "x": 16,
+        "z": 39,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-3",
+        "x": 27,
+        "z": 23,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-4",
+        "x": -25,
+        "z": 49,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-5",
+        "x": 7,
+        "z": 55,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-6",
+        "x": -36,
+        "z": 17,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      }
+    ]
+  },
+  "afterCameraDrag": {
+    "player": {
+      "x": 0,
+      "z": -52.99348000000002
+    },
+    "journey": "沿石阶出门",
+    "herbsTotal": 0,
+    "herbsThisTrip": 0,
+    "elapsed": 1.8334000000000015,
+    "camera": {
+      "x": 2.948519075777119,
+      "y": 6.530765883502333,
+      "z": -60.91377700897594
+    },
+    "frameMetrics": {
+      "fps": 1.3954786491766704,
+      "meanMs": 716.5999999999985,
+      "p95Ms": 716.5999999999985,
+      "maxMs": 716.5999999999985,
+      "longFrames": 1,
+      "frames": 1,
+      "seconds": 0.7165999999999986
+    },
+    "herbs": [
+      {
+        "id": "herb-1",
+        "x": -14,
+        "z": 28,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-2",
+        "x": 16,
+        "z": 39,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-3",
+        "x": 27,
+        "z": 23,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-4",
+        "x": -25,
+        "z": 49,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-5",
+        "x": 7,
+        "z": 55,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-6",
+        "x": -36,
+        "z": 17,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      }
+    ]
+  },
+  "pass": true,
+  "webglFallback": {
+    "visible": true,
+    "canvas": 0,
+    "expectedErrors": [
+      "Error: Error creating WebGL context."
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "headless production entry/link/fallback smoke; NOT device performance",
+  "errors": [],
+  "entries": [
+    {
+      "entry": "l01.html",
+      "status": 200,
+      "canvas": 1,
+      "debugHooksAbsent": true
+    },
+    {
+      "entry": "index.html",
+      "status": 200,
+      "canvas": 1,
+      "debugHooksAbsent": true
+    }
+  ],
+  "legacyLinkWorks": true,
+  "fallback": {
+    "visible": true,
+    "canvas": 0,
+    "expectedErrors": [
+      "Error: Error creating WebGL context."
+    ]
+  },
+  "pass": true
+}

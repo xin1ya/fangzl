@@ -1,0 +1,24 @@
+{
+  "method": "Local byte comparison with saved v0.33 baseline, NOT fresh remote verification",
+  "baselineRevision": "0.33",
+  "unchangedBaselineFiles": 295,
+  "changedBaselineFiles": [
+    "docs/3d-world-master.md",
+    "docs/m4-sample-register.json",
+    "prototypes/3d-world/assets/qy-guardian-niche/assembly-report.json",
+    "prototypes/3d-world/assets/qy-guardian-study/SOURCE.md",
+    "prototypes/3d-world/assets/qy-guardian-study/asset-report.json",
+    "prototypes/3d-world/assets/qy-guardian-study/part-guardian-04.gltf",
+    "prototypes/3d-world/assets/qy-guardian-study/part-guardian-05.gltf",
+    "prototypes/3d-world/guardian-study.html",
+    "prototypes/3d-world/package-lock.json",
+    "prototypes/3d-world/package.json",
+    "prototypes/3d-world/scripts/build-guardian-study.mjs",
+    "prototypes/3d-world/src/guardian-study.js",
+    "prototypes/3d-world/test/guardian-study.test.js",
+    "prototypes/3d-world/assets/qy-guardian-study/guardian-study.glb"
+  ],
+  "referencesEachOneCanonicalCopy": true,
+  "nicheConstructionGLTFUnchanged": true,
+  "remoteOperations": 0
+}

@@ -1,0 +1,8 @@
+{
+  "status": "not_connected",
+  "remoteReads": 0,
+  "remoteWrites": 0,
+  "remoteCommands": 0,
+  "lastVerifiedRemoteVersion": "v0.24; not a claim remote is unchanged",
+  "syncRequires": "fresh endpoint + reads + diff + expected SHA; incremental dependencies v0.25/v0.26 must be reviewed"
+}

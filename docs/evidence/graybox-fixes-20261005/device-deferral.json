@@ -1,0 +1,27 @@
+{
+  "decision_id": "D-017",
+  "date": "2026-10-05",
+  "user_statement": "继续，先跳过我的实机测试",
+  "decision": "Defer current tests requiring user participation on desktop/phone; continue scoped automated old-greybox repairs and L0.1 reuse preparation",
+  "status": "deferred_not_passed_not_waived",
+  "scope": [
+    "user-participation desktop tests",
+    "physical-phone control/performance tests"
+  ],
+  "allowed_now": [
+    "isolated automated regression/build/browser smoke",
+    "approved-scope code repairs and reuse planning"
+  ],
+  "retained_gates": [
+    "target-device selection",
+    "real controls and sustained frame times/thermal stability before corresponding release acceptance",
+    "M2/M3 unresolved exits remain unpassed"
+  ],
+  "does_not_authorize": [
+    "arbitrary unsandboxed host commands",
+    "asset procurement budget",
+    "all interiors open",
+    "waiver of release device requirements"
+  ],
+  "revisit": "Before corresponding device/release acceptance; if still deferred, retain pending status or record a new explicit release-scope decision"
+}

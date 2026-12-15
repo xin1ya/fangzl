@@ -1,0 +1,135 @@
+{
+  "environment": "headless Chromium/SwiftShader, native RAF; not hardware/performance acceptance",
+  "formats": {
+    "gltf": {
+      "ready": true,
+      "format": "gltf",
+      "triangles": 34324,
+      "vertices": 32831,
+      "meshes": 24,
+      "materials": 4,
+      "textureImages": 9,
+      "invalid": 0,
+      "maxNormalError": 3.8553203518532086e-8,
+      "degenerate": 0,
+      "bounds": [
+        -10.604999542236328,
+        -2.9802322831784522e-9,
+        -5.630000114440918,
+        10.604999542236328,
+        8.970000267028809,
+        5.630000114440918
+      ],
+      "report": {
+        "revision": "original-gate-v0.1",
+        "status": "original_study_not_final_visual_acceptance",
+        "provenance": "Original equations/geometry and seeded procedural maps; no external model/photo/reference texture downloaded",
+        "triangles": 34324,
+        "primitives": 24,
+        "materials": 4,
+        "textureImages": 9,
+        "bounds": [
+          -10.604999542236328,
+          -2.9802322831784522e-9,
+          -5.630000114440918,
+          10.604999542236328,
+          8.970000267028809,
+          5.630000114440918
+        ],
+        "designFootprint": [
+          20,
+          10
+        ],
+        "portal": [
+          8,
+          5
+        ],
+        "portalIntrusions": [],
+        "parts": 1833,
+        "files": {
+          "original-gate.gltf": {
+            "bytes": 1970045,
+            "sha256": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b"
+          },
+          "original-gate.glb": {
+            "bytes": 1465000,
+            "sha256": "4c87dfd8be1d742b725f7b9403681859e482f82bb2b411876bc24f469ac25c34"
+          }
+        }
+      },
+      "orbitInput": "PASS",
+      "rays": {
+        "clear": 798,
+        "blocked": [],
+        "flankHits": 2,
+        "lintelHits": 3
+      },
+      "errors": []
+    },
+    "glb": {
+      "ready": true,
+      "format": "glb",
+      "triangles": 34324,
+      "vertices": 32831,
+      "meshes": 24,
+      "materials": 4,
+      "textureImages": 9,
+      "invalid": 0,
+      "maxNormalError": 3.8553203518532086e-8,
+      "degenerate": 0,
+      "bounds": [
+        -10.604999542236328,
+        -2.9802322831784522e-9,
+        -5.630000114440918,
+        10.604999542236328,
+        8.970000267028809,
+        5.630000114440918
+      ],
+      "report": {
+        "revision": "original-gate-v0.1",
+        "status": "original_study_not_final_visual_acceptance",
+        "provenance": "Original equations/geometry and seeded procedural maps; no external model/photo/reference texture downloaded",
+        "triangles": 34324,
+        "primitives": 24,
+        "materials": 4,
+        "textureImages": 9,
+        "bounds": [
+          -10.604999542236328,
+          -2.9802322831784522e-9,
+          -5.630000114440918,
+          10.604999542236328,
+          8.970000267028809,
+          5.630000114440918
+        ],
+        "designFootprint": [
+          20,
+          10
+        ],
+        "portal": [
+          8,
+          5
+        ],
+        "portalIntrusions": [],
+        "parts": 1833,
+        "files": {
+          "original-gate.gltf": {
+            "bytes": 1970045,
+            "sha256": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b"
+          },
+          "original-gate.glb": {
+            "bytes": 1465000,
+            "sha256": "4c87dfd8be1d742b725f7b9403681859e482f82bb2b411876bc24f469ac25c34"
+          }
+        }
+      },
+      "rays": {
+        "clear": 798,
+        "blocked": [],
+        "flankHits": 2,
+        "lintelHits": 3
+      },
+      "errors": []
+    }
+  },
+  "status": "PASS"
+}

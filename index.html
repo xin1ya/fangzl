@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>凡人修仙录 · 放置修仙</title>
+<link rel="icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="bg"></div>
+<div id="bgMask"></div>
+<div id="floatLayer"></div>
+<div id="toastBox"></div>
+
+<!-- ============ 创建角色 ============ -->
+<div id="createScreen" class="screen">
+  <div class="create-box">
+    <div class="create-title">凡 人 修 仙 录</div>
+    <div class="create-sub">一介凡人，亦可问道长生</div>
+
+    <!-- 阶段一：赐道号 -->
+    <section class="cr-stage" id="crStageName">
+      <div class="cr-step">第一步 · 赐下道号</div>
+      <div class="create-row">
+        <label>道号</label>
+        <input id="inName" maxlength="8" placeholder="请输入道号" />
+        <button id="btnRerollName" class="btn small">随机</button>
+      </div>
+      <div class="create-btns">
+        <button id="btnBeginTest" class="btn primary big">开 始 测 灵</button>
+        <button id="btnContinue" class="btn big" style="display:none">继 续 上 次 修 行</button>
+      </div>
+      <div class="create-tip">提示：全自动挂机修炼，离线也会继续积累修为与灵石。</div>
+    </section>
+
+    <!-- 阶段二：测灵（灵根 / 体质 / 出身 依次开牌） -->
+    <section class="cr-stage" id="crStageGacha" style="display:none">
+      <div class="cr-step">第二步 · 引气测灵</div>
+      <div class="gacha-stage">
+        <div class="gacha-slot" id="slotRoot"></div>
+        <div class="gacha-slot" id="slotBody"></div>
+        <div class="gacha-slot" id="slotBg"></div>
+      </div>
+      <div class="narration" id="crNarration">灵光未显…</div>
+    </section>
+
+    <!-- 阶段三：定结果 -->
+    <section class="cr-stage" id="crStageResult" style="display:none">
+      <div class="cr-step">第三步 · 天命已定</div>
+      <div class="cr-result" id="crResultCards"></div>
+      <div class="narration" id="crNarration2">灵根与体质可单独更换，也可整体重抽。</div>
+      <div class="create-btns">
+        <button id="btnConfirmCreate" class="btn primary big">开 启 仙 途</button>
+        <button id="btnRerollAll" class="btn big">整 体 重 抽</button>
+      </div>
+    </section>
+  </div>
+  <!-- 高稀有度揭示时的满屏闪光层 -->
+  <div id="crFlash"></div>
+</div>
+
+<!-- ============ 主界面 ============ -->
+<div id="app" style="display:none">
+  <header id="topbar">
+    <div class="tb-left">
+      <div class="hero-avatar"><img src="assets/hero.png" alt="" /></div>
+      <div class="tb-info">
+        <div class="tb-line1">
+          <span id="tbName">—</span>
+          <span id="tbRealm" class="realm-tag">炼气初期</span>
+          <span id="tbTitle" class="title-tag">初入仙途</span>
+        </div>
+        <div class="bar hp"><div id="barHp" class="bar-fill"></div><span id="txtHp">0/0</span></div>
+        <div class="bar mp"><div id="barMp" class="bar-fill"></div><span id="txtMp">0/0</span></div>
+        <div class="bar exp"><div id="barExp" class="bar-fill"></div><span id="txtExp">0/0</span></div>
+      </div>
+    </div>
+    <div class="tb-right">
+      <div class="res"><img class="ico" src="assets/ic_res_stone.png" alt="灵石" data-k="res_stone" data-e="&#x1F4A0;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbStone">0</span><i>灵石</i></div>
+      <div class="res"><img class="ico" src="assets/ic_res_power.png" alt="战力" data-k="res_power" data-e="&#x2694;&#xFE0F;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbPower">0</span><i>战力</i></div>
+      <div class="res"><img class="ico" src="assets/ic_res_qi.png" alt="修为每秒" data-k="res_qi" data-e="&#x1F52E;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbRate">0</span><i>修为/秒</i></div>
+      <div class="res"><img class="ico" src="assets/ic_res_contrib.png" alt="贡献" data-k="res_contrib" data-e="&#x1F4DC;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbContrib">0</span><i>贡献</i></div>
+      <div class="res"><img class="ico" src="assets/ic_res_fate.png" alt="天命" data-k="res_fate" data-e="&#x262F;&#xFE0F;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbFate">0</span><i>天命</i></div>
+      <div class="res"><img class="ico" src="assets/ic_res_time.png" alt="在线" data-k="res_time" data-e="&#x23F1;" onerror="window.G && G.icons ? G.icons.fail(this) : 0" /><span id="tbTime">00:00</span><i>在线</i></div>
+    </div>
+  </header>
+
+  <div id="bodyWrap">
+    <main id="main">
+      <nav id="tabs"></nav>
+      <div id="panel"></div>
+    </main>
+  </div>
+
+  <footer id="logwrap">
+    <div class="log-head">
+      <span class="log-title">日志</span>
+      <button id="btnLogFold" class="btn tiny" data-a="logfold">收起</button>
+      <span id="logLast" class="log-last"></span>
+      <div id="logFilter" class="log-filter">
+        <button class="btn tiny" data-a="logfilter" data-v="">全部</button>
+        <button class="btn tiny" data-a="logfilter" data-v="kill">战斗</button>
+        <button class="btn tiny" data-a="logfilter" data-v="good">突破</button>
+        <button class="btn tiny" data-a="logfilter" data-v="item">物品</button>
+        <button class="btn tiny" data-a="logfilter" data-v="gold">机缘</button>
+      </div>
+      <button id="btnClearLog" class="btn tiny">清空日志</button>
+    </div>
+    <div id="logBox"></div>
+  </footer>
+</div>
+
+<div id="modalWrap" style="display:none">
+  <div id="modalBox"></div>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/core.js"></script>
+<script src="js/items.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/world.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/ui_panels.js"></script>
+<script src="js/ui_create.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

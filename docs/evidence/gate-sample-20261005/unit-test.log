@@ -1,0 +1,248 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 test
+> node --test
+
+TAP version 13
+# Subtest: upward drag crosses the horizon; downward drag looks down
+ok 1 - upward drag crosses the horizon; downward drag looks down
+  ---
+  duration_ms: 1.318934
+  ...
+# Subtest: pitch limits allow 75 degrees up and 70 down without flipping
+ok 2 - pitch limits allow 75 degrees up and 70 down without flipping
+  ---
+  duration_ms: 0.20423
+  ...
+# Subtest: upward view does not put follow camera underground or force it against player
+ok 3 - upward view does not put follow camera underground or force it against player
+  ---
+  duration_ms: 2.948724
+  ...
+# Subtest: A/D are screen-left/right against actual Three camera axes at 24 headings and 5 pitches
+ok 4 - A/D are screen-left/right against actual Three camera axes at 24 headings and 5 pitches
+  ---
+  duration_ms: 7.419547
+  ...
+# Subtest: forward stays on the horizontal camera heading at all rotations
+ok 5 - forward stays on the horizontal camera heading at all rotations
+  ---
+  duration_ms: 0.525709
+  ...
+# Subtest: diagonal movement is normalized and analog stick magnitude retained
+ok 6 - diagonal movement is normalized and analog stick magnitude retained
+  ---
+  duration_ms: 0.152704
+  ...
+# Subtest: horizontal dragging turns toward that screen side
+ok 7 - horizontal dragging turns toward that screen side
+  ---
+  duration_ms: 0.230321
+  ...
+# Subtest: invalid controls are rejected rather than poisoning camera matrices
+ok 8 - invalid controls are rejected rather than poisoning camera matrices
+  ---
+  duration_ms: 0.288249
+  ...
+# Subtest: 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+ok 9 - 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+  ---
+  duration_ms: 1.373772
+  ...
+# Subtest: 60Hz, genuine foreground stalls and resets retain honest raw timing
+ok 10 - 60Hz, genuine foreground stalls and resets retain honest raw timing
+  ---
+  duration_ms: 0.275404
+  ...
+# Subtest: nonfinite or nonpositive frame intervals do not contaminate samples
+ok 11 - nonfinite or nonpositive frame intervals do not contaminate samples
+  ---
+  duration_ms: 0.179986
+  ...
+# Subtest: unobstructed camera boom preserves desired position and inputs
+ok 12 - unobstructed camera boom preserves desired position and inputs
+  ---
+  duration_ms: 0.879449
+  ...
+# Subtest: camera clips before expanded wall even if desired camera is inside it
+ok 13 - camera clips before expanded wall even if desired camera is inside it
+  ---
+  duration_ms: 0.456162
+  ...
+# Subtest: smoothing through a wall is clamped again at the resulting candidate
+ok 14 - smoothing through a wall is clamped again at the resulting candidate
+  ---
+  duration_ms: 1.007678
+  ...
+# Subtest: gate opening remains open between columns and under the lintel
+ok 15 - gate opening remains open between columns and under the lintel
+  ---
+  duration_ms: 0.217409
+  ...
+# Subtest: terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+ok 16 - terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+  ---
+  duration_ms: 0.220956
+  ...
+# Subtest: obstacle collection ignores marked terrain and dynamic actor roots
+ok 17 - obstacle collection ignores marked terrain and dynamic actor roots
+  ---
+  duration_ms: 2.172313
+  ...
+# Subtest: open ground supports diagonal movement and keeps the player inside bounds
+ok 18 - open ground supports diagonal movement and keeps the player inside bounds
+  ---
+  duration_ms: 1.825561
+  ...
+# Subtest: building boxes stop movement and allow sliding along the footprint
+ok 19 - building boxes stop movement and allow sliding along the footprint
+  ---
+  duration_ms: 0.228653
+  ...
+# Subtest: tree and rock circles keep a player-sized clearance
+ok 20 - tree and rock circles keep a player-sized clearance
+  ---
+  duration_ms: 0.226192
+  ...
+# Subtest: the stream is impassable except within the bridge corridor
+ok 21 - the stream is impassable except within the bridge corridor
+  ---
+  duration_ms: 0.253123
+  ...
+# Subtest: original gate is self-contained glTF 2.0, with matching immutable file digest
+ok 22 - original gate is self-contained glTF 2.0, with matching immutable file digest
+  ---
+  duration_ms: 7.187024
+  ...
+# Subtest: original gate attributes, indexed triangles and normals are finite and in range
+ok 23 - original gate attributes, indexed triangles and normals are finite and in range
+  ---
+  duration_ms: 30.951941
+  ...
+# Subtest: original gate nominal portal has no intruding triangle AABB under five metres
+ok 24 - original gate nominal portal has no intruding triangle AABB under five metres
+  ---
+  duration_ms: 64.319529
+  ...
+# Subtest: original gate has embedded PNG PBR maps and no missing texture references
+ok 25 - original gate has embedded PNG PBR maps and no missing texture references
+  ---
+  duration_ms: 0.512189
+  ...
+# Subtest: N17: continuous walking, rotating/pitching smoothed camera, out and back
+ok 26 - N17: continuous walking, rotating/pitching smoothed camera, out and back
+  ---
+  duration_ms: 331.536419
+  ...
+# {"destination":"N17","frames":962,"distance":344.00000000000296,"maxHeightChange":0.19200000000015294}
+# Subtest: H01: continuous walking, rotating/pitching smoothed camera, out and back
+ok 27 - H01: continuous walking, rotating/pitching smoothed camera, out and back
+  ---
+  duration_ms: 363.882427
+  ...
+# {"destination":"H01","frames":1156,"distance":412.28427124746815,"maxHeightChange":0.19200000000015294}
+# Subtest: H02: continuous walking, rotating/pitching smoothed camera, out and back
+ok 28 - H02: continuous walking, rotating/pitching smoothed camera, out and back
+  ---
+  duration_ms: 371.252985
+  ...
+# {"destination":"H02","frames":1150,"distance":409.8569967862924,"maxHeightChange":0.19200000000015294}
+# Subtest: H03: continuous walking, rotating/pitching smoothed camera, out and back
+ok 29 - H03: continuous walking, rotating/pitching smoothed camera, out and back
+  ---
+  duration_ms: 427.995199
+  ...
+# {"destination":"H03","frames":1362,"distance":486.040626905812,"maxHeightChange":0.19200000000015294}
+# Subtest: edge-side attempts remain on supported space and cannot cut through closed buildings
+ok 30 - edge-side attempts remain on supported space and cannot cut through closed buildings
+  ---
+  duration_ms: 3701.959349
+  ...
+# {"sideAttemptSamples":462,"bridgeWaterAssertions":18,"closedBuildingAssertions":16170}
+# Subtest: both bridgeheads and stair joins can be crossed bidirectionally with small lateral offsets
+ok 31 - both bridgeheads and stair joins can be crossed bidirectionally with small lateral offsets
+  ---
+  duration_ms: 452.081812
+  ...
+# Subtest: accepted data creates 25 nodes, 24 edges, 36 placeholders; no mutation
+ok 32 - accepted data creates 25 nodes, 24 edges, 36 placeholders; no mutation
+  ---
+  duration_ms: 2.146737
+  ...
+# Subtest: all stair flight/landing profiles honor designed endpoints, risers and minimum landing length
+ok 33 - all stair flight/landing profiles honor designed endpoints, risers and minimum landing length
+  ---
+  duration_ms: 1.291059
+  ...
+# Subtest: water, closed courts and building interiors blocked; portal/bridgeheads open
+ok 34 - water, closed courts and building interiors blocked; portal/bridgeheads open
+  ---
+  duration_ms: 4.95261
+  ...
+# Subtest: movement substeps cannot tunnel from walkable land across unbridged water
+ok 35 - movement substeps cannot tunnel from walkable land across unbridged water
+  ---
+  duration_ms: 97.977848
+  ...
+# Subtest: H01: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 36 - H01: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 288.790347
+  ...
+# {"id":"H01","distance":412.28427124746815,"simulationSeconds":57.84999999999885,"returned":1}
+# Subtest: H02: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 37 - H02: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 282.197257
+  ...
+# {"id":"H02","distance":409.8569967862924,"simulationSeconds":57.54999999999887,"returned":1}
+# Subtest: H03: actual model walking, harvesting, return, no duplicate reward, regeneration
+ok 38 - H03: actual model walking, harvesting, return, no duplicate reward, regeneration
+  ---
+  duration_ms: 334.718358
+  ...
+# {"id":"H03","distance":486.040626905812,"simulationSeconds":68.14999999999827,"returned":1}
+# Subtest: upper hall is reachable optional branch, not required for harvest or plaza return
+ok 39 - upper hall is reachable optional branch, not required for harvest or plaza return
+  ---
+  duration_ms: 253.637145
+  ...
+# Subtest: real merged Three geometry finite, 36 building masses, 288 visual risers, two landing platforms
+ok 40 - real merged Three geometry finite, 36 building masses, 288 visual risers, two landing platforms
+  ---
+  duration_ms: 119.717684
+  ...
+# Subtest: camera near-plane clearance at every node and 24 yaw × 5 pitch samples, using built scene proxies
+ok 41 - camera near-plane clearance at every node and 24 yaw × 5 pitch samples, using built scene proxies
+  ---
+  duration_ms: 296.242063
+  ...
+# Subtest: real scene has 130 valid path meshes; every static mesh matrix is finite
+ok 42 - real scene has 130 valid path meshes; every static mesh matrix is finite
+  ---
+  duration_ms: 188.060076
+  ...
+# Subtest: spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+ok 43 - spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+  ---
+  duration_ms: 153.827582
+  ...
+# {"playerXZ":[-11,-63],"camera":[-11,2.9325873732143735,-66.25737367852959],"blocked":false}
+# Subtest: main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+ok 44 - main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+  ---
+  duration_ms: 90.851457
+  ...
+# Subtest: legacy keyboard D/A project to screen right/left at spawn
+ok 45 - legacy keyboard D/A project to screen right/left at spawn
+  ---
+  duration_ms: 62.22129
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8807.919757

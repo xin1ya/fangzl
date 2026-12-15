@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820"><style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",Arial,sans-serif}.s{font-size:12px;fill:#355347}</style><rect width="1200" height="820" fill="#f4f1e8"/><text x="48" y="45" font-size="26" fill="#173e33">主通路标高剖面 · L0.1 已确认设计</text><text x="48" y="75" class="s">沿 N01 → N17 的水平累计里程展开；水平 3px/m，竖向 7px/m，竖向放大约 2.33 倍</text>
+<line x1="68" y1="620" x2="1120" y2="620" stroke="#d6d9ca"/><text x="58" y="624" text-anchor="end" class="s">0m</text>
+<line x1="68" y1="550" x2="1120" y2="550" stroke="#d6d9ca"/><text x="58" y="554" text-anchor="end" class="s">10m</text>
+<line x1="68" y1="480" x2="1120" y2="480" stroke="#d6d9ca"/><text x="58" y="484" text-anchor="end" class="s">20m</text>
+<line x1="68" y1="410" x2="1120" y2="410" stroke="#d6d9ca"/><text x="58" y="414" text-anchor="end" class="s">30m</text>
+<line x1="68" y1="340" x2="1120" y2="340" stroke="#d6d9ca"/><text x="58" y="344" text-anchor="end" class="s">40m</text>
+<line x1="68" y1="270" x2="1120" y2="270" stroke="#d6d9ca"/><text x="58" y="274" text-anchor="end" class="s">50m</text>
+<line x1="68" y1="200" x2="1120" y2="200" stroke="#d6d9ca"/><text x="58" y="204" text-anchor="end" class="s">60m</text>
+<line x1="68" y1="620" x2="68" y2="200" stroke="#e0e2d7"/><text x="68" y="647" text-anchor="middle" class="s">0</text>
+<line x1="143" y1="620" x2="143" y2="200" stroke="#e0e2d7"/><text x="143" y="647" text-anchor="middle" class="s">25</text>
+<line x1="218" y1="620" x2="218" y2="200" stroke="#e0e2d7"/><text x="218" y="647" text-anchor="middle" class="s">50</text>
+<line x1="293" y1="620" x2="293" y2="200" stroke="#e0e2d7"/><text x="293" y="647" text-anchor="middle" class="s">75</text>
+<line x1="368" y1="620" x2="368" y2="200" stroke="#e0e2d7"/><text x="368" y="647" text-anchor="middle" class="s">100</text>
+<line x1="443" y1="620" x2="443" y2="200" stroke="#e0e2d7"/><text x="443" y="647" text-anchor="middle" class="s">125</text>
+<line x1="518" y1="620" x2="518" y2="200" stroke="#e0e2d7"/><text x="518" y="647" text-anchor="middle" class="s">150</text>
+<line x1="593" y1="620" x2="593" y2="200" stroke="#e0e2d7"/><text x="593" y="647" text-anchor="middle" class="s">175</text>
+<line x1="668" y1="620" x2="668" y2="200" stroke="#e0e2d7"/><text x="668" y="647" text-anchor="middle" class="s">200</text>
+<line x1="743" y1="620" x2="743" y2="200" stroke="#e0e2d7"/><text x="743" y="647" text-anchor="middle" class="s">225</text>
+<line x1="818" y1="620" x2="818" y2="200" stroke="#e0e2d7"/><text x="818" y="647" text-anchor="middle" class="s">250</text>
+<line x1="893" y1="620" x2="893" y2="200" stroke="#e0e2d7"/><text x="893" y="647" text-anchor="middle" class="s">275</text>
+<line x1="968" y1="620" x2="968" y2="200" stroke="#e0e2d7"/><text x="968" y="647" text-anchor="middle" class="s">300</text>
+<line x1="1043" y1="620" x2="1043" y2="200" stroke="#e0e2d7"/><text x="1043" y="647" text-anchor="middle" class="s">325</text>
+<line x1="68" y1="564" x2="134.0" y2="564" stroke="#337d71" stroke-width="4"/>
+<line x1="134.0" y1="564" x2="176.0" y2="564" stroke="#337d71" stroke-width="4"/>
+<line x1="176.0" y1="564" x2="248.0" y2="564" stroke="#337d71" stroke-width="4"/>
+<line x1="248.0" y1="564" x2="272.0" y2="564" stroke="#337d71" stroke-width="4"/>
+<line x1="272.0" y1="564" x2="350.0" y2="492.32" stroke="#c58236" stroke-width="4"/>
+<text x="311.0" y="463.15999999999997" text-anchor="middle" class="s">64 级 / 4 跑</text>
+<line x1="350.0" y1="492.32" x2="380.0" y2="492.32" stroke="#337d71" stroke-width="4"/>
+<line x1="380.0" y1="492.32" x2="410.0" y2="492.32" stroke="#337d71" stroke-width="4"/>
+<line x1="410.0" y1="492.32" x2="446.0" y2="456.48" stroke="#c58236" stroke-width="4"/>
+<text x="428.0" y="409.40000000000003" text-anchor="middle" class="s">32 级 / 2 跑</text>
+<line x1="446.0" y1="456.48" x2="506.0" y2="456.48" stroke="#337d71" stroke-width="4"/>
+<line x1="506.0" y1="456.48" x2="578.0" y2="456.48" stroke="#337d71" stroke-width="4"/>
+<line x1="578.0" y1="456.48" x2="635.0" y2="456.48" stroke="#337d71" stroke-width="4"/>
+<line x1="635.0" y1="456.48" x2="713.0" y2="384.79999999999995" stroke="#c58236" stroke-width="4"/>
+<text x="674.0" y="355.64" text-anchor="middle" class="s">64 级 / 4 跑</text>
+<line x1="713.0" y1="384.79999999999995" x2="785.0" y2="384.79999999999995" stroke="#337d71" stroke-width="4"/>
+<line x1="785.0" y1="384.79999999999995" x2="866.0" y2="384.79999999999995" stroke="#337d71" stroke-width="4"/>
+<line x1="866.0" y1="384.79999999999995" x2="944.0" y2="313.12" stroke="#c58236" stroke-width="4"/>
+<text x="905.0" y="283.96000000000004" text-anchor="middle" class="s">64 级 / 4 跑</text>
+<line x1="944.0" y1="313.12" x2="1016.0" y2="313.12" stroke="#337d71" stroke-width="4"/>
+<line x1="1016.0" y1="313.12" x2="1094.0" y2="241.44" stroke="#c58236" stroke-width="4"/>
+<text x="1055.0" y="212.27999999999997" text-anchor="middle" class="s">64 级 / 4 跑</text>
+<circle cx="68" cy="564" r="4" fill="#254f3e"/><text x="68" y="582" text-anchor="middle" class="s">N01</text>
+<circle cx="134.0" cy="564" r="4" fill="#254f3e"/><text x="134.0" y="598" text-anchor="middle" class="s">N02</text>
+<circle cx="176.0" cy="564" r="4" fill="#254f3e"/><text x="176.0" y="582" text-anchor="middle" class="s">N03</text>
+<circle cx="248.0" cy="564" r="4" fill="#254f3e"/><text x="248.0" y="598" text-anchor="middle" class="s">N04</text>
+<circle cx="272.0" cy="564" r="4" fill="#254f3e"/><text x="272.0" y="582" text-anchor="middle" class="s">B04</text>
+<circle cx="350.0" cy="492.32" r="4" fill="#254f3e"/><text x="350.0" y="526.3199999999999" text-anchor="middle" class="s">N05</text>
+<circle cx="380.0" cy="492.32" r="4" fill="#254f3e"/><text x="380.0" y="510.32" text-anchor="middle" class="s">N06</text>
+<circle cx="410.0" cy="492.32" r="4" fill="#254f3e"/><text x="410.0" y="526.3199999999999" text-anchor="middle" class="s">N07</text>
+<circle cx="446.0" cy="456.48" r="4" fill="#254f3e"/><text x="446.0" y="474.48" text-anchor="middle" class="s">N08</text>
+<circle cx="506.0" cy="456.48" r="4" fill="#254f3e"/><text x="506.0" y="490.48" text-anchor="middle" class="s">N09</text>
+<circle cx="578.0" cy="456.48" r="4" fill="#254f3e"/><text x="578.0" y="474.48" text-anchor="middle" class="s">N10</text>
+<circle cx="635.0" cy="456.48" r="4" fill="#254f3e"/><text x="635.0" y="490.48" text-anchor="middle" class="s">N11</text>
+<circle cx="713.0" cy="384.79999999999995" r="4" fill="#254f3e"/><text x="713.0" y="402.79999999999995" text-anchor="middle" class="s">N12</text>
+<circle cx="785.0" cy="384.79999999999995" r="4" fill="#254f3e"/><text x="785.0" y="418.79999999999995" text-anchor="middle" class="s">N13</text>
+<circle cx="866.0" cy="384.79999999999995" r="4" fill="#254f3e"/><text x="866.0" y="402.79999999999995" text-anchor="middle" class="s">N14</text>
+<circle cx="944.0" cy="313.12" r="4" fill="#254f3e"/><text x="944.0" y="347.12" text-anchor="middle" class="s">N15</text>
+<circle cx="1016.0" cy="313.12" r="4" fill="#254f3e"/><text x="1016.0" y="331.12" text-anchor="middle" class="s">N16</text>
+<circle cx="1094.0" cy="241.44" r="4" fill="#254f3e"/><text x="1094.0" y="275.44" text-anchor="middle" class="s">N17</text>
+<text x="106" y="554" text-anchor="middle" class="s">Y 8.00</text>
+<text x="350.0" y="482.32" text-anchor="middle" class="s">Y 18.24</text>
+<text x="446.0" y="446.48" text-anchor="middle" class="s">Y 23.36</text>
+<text x="713.0" y="374.79999999999995" text-anchor="middle" class="s">Y 33.60</text>
+<text x="944.0" y="303.12" text-anchor="middle" class="s">Y 43.84</text>
+<text x="1094.0" y="231.44" text-anchor="middle" class="s">Y 54.08</text>
+<text x="68" y="692" class="s">水平主路累计：342.0 m；桥面至主殿平台高差：46.08 m。不是步行实测时长。</text><text x="68" y="724" class="s">阶梯建议：高 0.16m / 踏面 0.32m；每跑16级；中间休息平台至少2m。</text><text x="68" y="751" class="s">单段64级需25.2m最小水平长度，本案预留26m；32级需11.6m，本案预留12m。</text><text x="68" y="783" class="s">剖面按折线展开，不是三维坡度测量。碰撞代理、脚底贴地、镜头避墙待 M2/M3 验证。</text></svg>

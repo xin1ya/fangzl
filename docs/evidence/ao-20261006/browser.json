@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "Arena Chromium/SwiftShader AO-on/off rendering, not device acceptance",
+  "loadedAO": {
+    "map": true,
+    "intensity": 0.7,
+    "channel": 0,
+    "colorSpace": ""
+  },
+  "pixelComparison": {
+    "roi": [
+      500,
+      270,
+      1050,
+      700
+    ],
+    "changed": 124167,
+    "darkened": 124167,
+    "lighter": 0
+  },
+  "errors": [],
+  "resources": [
+    "http://127.0.0.1:5175/assets/qy-guardian-material/guardian-material.glb"
+  ]
+}

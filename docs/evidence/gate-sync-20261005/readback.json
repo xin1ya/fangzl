@@ -1,0 +1,372 @@
+{
+  "status": "PASS",
+  "syncedAndReadbackFiles": [
+    {
+      "path": "docs/3d-world-master.md",
+      "version": "sha256:f4f23ac14695342393cabe9e8d0b7f332a46c4005dbccb8fa906eaab4bcaa4ae"
+    },
+    {
+      "path": "docs/3d-world-gate-sync.md",
+      "version": "sha256:72b577d1d040b839185f8e02d5a6704a75d7585906571c4684911848db5a609b"
+    },
+    {
+      "path": "docs/mcp-workflow.md",
+      "version": "sha256:1539a36f7785c4973ed0f2d2f0605224e81631e87480a671bda9a712525f868f"
+    },
+    {
+      "path": "docs/reference-image-registry.json",
+      "version": "sha256:89cf7bc539c8d2c14913a438d52cd79d6610a7363eb3365b3e26865e77e84aa8"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/SOURCE.md",
+      "version": "sha256:9b354710361b74a5a9fc6d3f6e00fa39bfd03c81894e0a684035f7cd36cd7f12"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/asset-report.json",
+      "version": "sha256:522e9c848a17f70465126fa351b09920550f96b46640e69740198f6ef20fb34a"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/part-endgrain.gltf",
+      "version": "sha256:101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/part-metal.gltf",
+      "version": "sha256:dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/part-roof.gltf",
+      "version": "sha256:a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/part-stone.gltf",
+      "version": "sha256:ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v02/part-wood.gltf",
+      "version": "sha256:28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/SOURCE.md",
+      "version": "sha256:7a642516c3f69af059e64fe3f29176eed890fda428d2ba6865f60b9b6e413128"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/asset-report.json",
+      "version": "sha256:feee7e7a649c4c523bf5f945fee039acc9256e54eb5475cb980d269c95fc1d13"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-endgrain-01.gltf",
+      "version": "sha256:df4cd96e4945ce71eb7df704d8be32a68eb576ec2974913b76c83a2e5f47d8e2"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-jade-01.gltf",
+      "version": "sha256:36771f3fda8c32a65a00342e9ae9aea0b5675a005405ec879f5aa3c72af73d21"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-metal-01.gltf",
+      "version": "sha256:8ac98316706583f64d3ec3ce8aa09f8ee926f952bdb1c6e3fa489ee469f31a61"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-metal-02.gltf",
+      "version": "sha256:b6a5eb430df4e3e42aa526725a563d1f05e969b70e526ff5c330281161045b1f"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-roof-01.gltf",
+      "version": "sha256:c7ae3c6c1d63d7c25ecb920d52b2e2bf791c7437ac19d1616896e475844e8a0d"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-roof-02.gltf",
+      "version": "sha256:3085c63549be080cf22754e321eabd2e51539d4f074518d21ebb9f7d97908cb6"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-roof-03.gltf",
+      "version": "sha256:dd56aae7086dbab9e74d7cd5aeba30f75d38dbab43234310a3e6859f4dc65e65"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-roof-04.gltf",
+      "version": "sha256:42cce01aaba3b30a1f58d7e2127aa8536e6a97458c3b5ec3c37fb49e465b0334"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-roof-05.gltf",
+      "version": "sha256:320acdfcbf4441f1639e9bea5663f2112eee32ac679dca378f3b86ef26fefc67"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-stone-01.gltf",
+      "version": "sha256:3a86ae35a132d2aa9b5d5de414b14bde43454b85f780522f247ae9d6e251d60a"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-stone-02.gltf",
+      "version": "sha256:bf08d2a646fd6f0e8b4ad4f3e7cd706bddcba0168a60a5a7c5adfca7687bf13f"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-wood-01.gltf",
+      "version": "sha256:fb41a06ebe84d70df18d71001919c4addac87db95c4d7766442e397ec9ae4572"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-wood-02.gltf",
+      "version": "sha256:777812d3afd493db32acaafe9bac4fc175ce99bf6cd4e86d35d0814b1f3263e0"
+    },
+    {
+      "path": "prototypes/3d-world/assets/qy-gate-v03/part-wood-03.gltf",
+      "version": "sha256:537394627f763bbe9a623e5f7e36558ddec9da6e312bab99b77ec7e9a5927339"
+    },
+    {
+      "path": "docs/3d-world-gate-redesign.md",
+      "version": "sha256:d6f763316820deb68c39e8c1c3eeedfe2c2d99bba2a84bfbf3ec2205b19d327d"
+    },
+    {
+      "path": "docs/3d-world-gate-refinement.md",
+      "version": "sha256:89ec38f737d8919a825dc06e773e9038e081e7aaf01f1abd75e9dee4de392e57"
+    },
+    {
+      "path": "docs/3d-world-gate-tower.md",
+      "version": "sha256:7ca32f2438a9521b475d312e3c97920e4e2029a9b53857983ba7ae6553f318cd"
+    },
+    {
+      "path": "docs/concept-art/gate-redesign-r1/selection.json",
+      "version": "sha256:db442d9ea3e5f79495b2c43eed570d31d8e576e2d425c113062e73a5f39b758f"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/browser-import.json",
+      "version": "sha256:dc98599f1b764c42684799337cf96919d38b7690477d84c356dca66764a333a1"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/build.log",
+      "version": "sha256:ca09f4afbfbb3e48bc7d8ebef7971c9f0cca3d83f390486df8b946cabcbec3c4"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/connection-status.json",
+      "version": "sha256:034a3ed760f35ecfc9c21cd0cfe6abbefd0d2ffeeeac69319c1f69daa48cf1d0"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/production-smoke.cjs",
+      "version": "sha256:5f76c86c59c9611f46c8461032426a954d74da0d87d24f02ce61697be7095974"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/production-smoke.json",
+      "version": "sha256:2b4defe1843d2e6f54b4121c727880806c2d51e3f7b8a6bb57cbec88e4e48c1c"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/repeat-after.sha",
+      "version": "sha256:279608c9f4b6f32821ef4c7bb58c8371ce0dc70320efd4d1868cb186d5ace602"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/repeat-before.sha",
+      "version": "sha256:279608c9f4b6f32821ef4c7bb58c8371ce0dc70320efd4d1868cb186d5ace602"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/screenshots-manifest.json",
+      "version": "sha256:8d7aa7ede2873b5af0d34c08fd3e4ded1194da4fce2d35a766710b628ec42002"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/unit-test.log",
+      "version": "sha256:febe9a8e1d28ab988367d140e4a815bb5a95e80fc06898b27c363c32f887fdd4"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/validation.json",
+      "version": "sha256:fdd73083edef6edbbd48d406dc7c423b0e0f40c5d9ffbaef5e400100fa291194"
+    },
+    {
+      "path": "docs/evidence/gate-refine-20261005/validator-all.json",
+      "version": "sha256:afd7fcad29db7cb87c5b696f987095ca1f99781f8189ce2c0c879cc5b9af9fa2"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/browser-import.json",
+      "version": "sha256:17284ddf4ee82a84052f93ff73fcb66fdd48c18e62468d10ba7069c6d0ffa795"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/build.log",
+      "version": "sha256:dd20131ea8e41490f559af25c37ab4155bbc20d9df4684bb82c17fe08c9322d9"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/connection-status.json",
+      "version": "sha256:283af97d137539bf69f9c446fd1b43d2b7b1cfa0ff63f532c10e202972ac3896"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/determinism.json",
+      "version": "sha256:a82db9b108bf3904abfffdb4b928546e887876e38a3baa4f5bb468646322c2cc"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/preservation.json",
+      "version": "sha256:ca1756bb5d6d068af48be4b513571cf12ccf9535622ecabe3f9d51fb514fb303"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/production-smoke.json",
+      "version": "sha256:42b8a0490129a1c32207163056e6582fc9b3d340ed2deb2d20d85534e2186917"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/screenshots-manifest.json",
+      "version": "sha256:9ad03e4758d273ba200b7605bf25ce42b345a2256ef2d494f2d7b45320e3904f"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/tests.log",
+      "version": "sha256:44134eb877b327680a6607757e2176094f807610e58150b0faf9125c6f53c512"
+    },
+    {
+      "path": "docs/evidence/gate-tower-20261005/validator-all.json",
+      "version": "sha256:0b3e2b949ea3e247541e89bc150313cb891cb541dc2982be336f2377ade5e3ca"
+    },
+    {
+      "path": "docs/m4-sample-register.json",
+      "version": "sha256:015ddc210675574e1ad6d5a3115aada32bf3f48a61a2b8304ad104320b45da19"
+    },
+    {
+      "path": "prototypes/3d-world/README.md",
+      "version": "sha256:1463515de63777c87f3b50bf1ffe7f4c9a21f6ed1c01ebe1feb22672f2a08398"
+    },
+    {
+      "path": "prototypes/3d-world/gate-refined.html",
+      "version": "sha256:b5e2ae7648ba472c37e12a8d9f4c20ed3e7e29da6563ab6c19327720a74dd181"
+    },
+    {
+      "path": "prototypes/3d-world/gate-tower.html",
+      "version": "sha256:77ff61ca534296aca3bd3f281bc4fee63dbee9f1c26d31514190724861b73638"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/build-gate-refined-asset.mjs",
+      "version": "sha256:081219cf58c7d9414ee4032ddcbfb7d4898d25fecd21bc65ca81040beb5e0eac"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/build-gate-tower-asset.mjs",
+      "version": "sha256:fe90219d489cf5a761834b6af33aa20fec91ece6cfb4455e68913a37ffc7765e"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/gate-refined-smoke.cjs",
+      "version": "sha256:0a3ecde0e9af4e1e35cae331d89a2c19681cfde9a53dd2a355482ad0ba46bf02"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/gate-tower-smoke.cjs",
+      "version": "sha256:873ef76adb2a46a4a10d2ac9a6997469fd7981add68ea9b93db592f6a268bd7e"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/generate-gate-refined-textures.py",
+      "version": "sha256:55d608ecda0425a053c2da1f0e996249208e7f94f67bb0b6ac5ca0b6ed5e4508"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/generate-gate-tower-textures.py",
+      "version": "sha256:89dc899d710bfd3e1110577f3ddfeff71544ab6e83e830cc61bba6462c8e30de"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/validate-gate-refined.cjs",
+      "version": "sha256:019231b50c5231188de37ce0972e0de431586a01f87d11dee2685309aca0195c"
+    },
+    {
+      "path": "prototypes/3d-world/scripts/validate-gate-tower.cjs",
+      "version": "sha256:482b358449f54e4c7aa409547f51cd2c1215bcab4811a601997f0fafcb3e8de9"
+    },
+    {
+      "path": "prototypes/3d-world/src/gate-refined.js",
+      "version": "sha256:def3e02db4d294fddc7d9757c61365cf83b9b6418d6e707df544da8775c1068f"
+    },
+    {
+      "path": "prototypes/3d-world/src/gate-tower.js",
+      "version": "sha256:0ff3fd7059aa845f5130b1d23b8844c07b871bec38811f327dfa312ba255d9cf"
+    },
+    {
+      "path": "prototypes/3d-world/test/gate-refined.test.js",
+      "version": "sha256:a3ce6491b56310eef1a874ec02d3ff6219e095c566607f722ebe6d38c5bbc7eb"
+    },
+    {
+      "path": "prototypes/3d-world/test/gate-tower.test.js",
+      "version": "sha256:3c32ddeccabd6e27f0ac168c694fe756f6de0d5d8b50d6d189f1266519099477"
+    },
+    {
+      "path": "prototypes/3d-world/package.json",
+      "version": "sha256:9250236d061f0c44d5e224325d25265e932110e4fcbfdc27f9abf10d42240d94"
+    },
+    {
+      "path": "prototypes/3d-world/vite.config.js",
+      "version": "sha256:4617141a80b04d8e0899cc999131d8445e8c81f79acefc357e7a590e7dbc8340"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "index.html",
+      "version": "sha256:56a7e1b0a6da43593aaf0368e90749173e389a99d42eee960102b73111248544"
+    },
+    {
+      "path": "package.json",
+      "version": "sha256:0506f1000f8faaa9cecc1cb141dfe5e0a2bd38dc7e6269bd35fedb9732558a3d"
+    },
+    {
+      "path": "js/state.js",
+      "version": "sha256:e50d72fd8f5f0155ded4f8548c17c47389f4750e57c964f658cdad446453c143"
+    },
+    {
+      "path": "js/battle.js",
+      "version": "sha256:3bbcdcc7ff47ad2b4e843af8c35ab7617dc319178c15769ffdf86962388e6423"
+    },
+    {
+      "path": "prototypes/3d-world/index.html",
+      "version": "sha256:c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348"
+    },
+    {
+      "path": "prototypes/3d-world/l01.html",
+      "version": "sha256:75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb"
+    },
+    {
+      "path": "prototypes/3d-world/src/main.js",
+      "version": "sha256:7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597"
+    },
+    {
+      "path": "prototypes/3d-world/src/l01-main.js",
+      "version": "sha256:acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180"
+    },
+    {
+      "path": "prototypes/3d-world/src/l01-model.js",
+      "version": "sha256:2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7"
+    },
+    {
+      "path": "prototypes/3d-world/src/l01-scene.js",
+      "version": "sha256:1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa"
+    },
+    {
+      "path": "prototypes/3d-world/src/camera-controls.js",
+      "version": "sha256:e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab"
+    },
+    {
+      "path": "prototypes/3d-world/src/camera-collision.js",
+      "version": "sha256:0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3"
+    },
+    {
+      "path": "prototypes/3d-world/src/collision.js",
+      "version": "sha256:c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970"
+    },
+    {
+      "path": "prototypes/3d-world/package-lock.json",
+      "version": "sha256:6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703"
+    },
+    {
+      "path": "docs/m1-layout/layout.json",
+      "version": "sha256:899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00"
+    },
+    {
+      "path": "docs/concept-art/m1-r1/manifest.json",
+      "version": "sha256:633465247b487ad25b341605b64141ca0b6252caa3a2474ae85758d03bf12bfa"
+    }
+  ],
+  "protectedCount": 16,
+  "referenceImagesInventoryUnchanged": {
+    "files": [
+      {
+        "path": "docs/evidence/3d-world-m3-startup-headless.png"
+      },
+      {
+        "path": "docs/concept-art/m1-r1/main-visual.png"
+      },
+      {
+        "path": "docs/concept-art/m1-r1/player-view.png"
+      },
+      {
+        "path": "docs/concept-art/m1-r1/topdown.png"
+      }
+    ],
+    "truncated": false
+  },
+  "referenceImageWrites": 0,
+  "remoteCommands": 0,
+  "remoteBuildTests": "not run",
+  "notes": "whole-file SHA from read_files, not browser acceptance; historical evidence remains historical",
+  "snapshot": "69-file initial sync verification before v0.28 documentation closure; changed closure docs have newer SHA",
+  "current_local_tests": "58/58 PASS",
+  "current_local_build": "five-entry PASS, shared chunk warning retained"
+}

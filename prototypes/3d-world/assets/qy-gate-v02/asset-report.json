@@ -1,0 +1,71 @@
+{
+  "revision": "original-gate-v0.2",
+  "status": "original_study_not_final_visual_acceptance",
+  "provenance": "Original equations/geometry and seeded procedural maps; no external model/photo/reference texture downloaded",
+  "triangles": 37196,
+  "primitives": 20,
+  "materials": 5,
+  "textureImages": 12,
+  "tangentBasis": "explicit MikkTSpace, signed normalized SHORT",
+  "quantization": {
+    "extension": "KHR_mesh_quantization",
+    "positionStepM": 0.00048828125,
+    "maxPositionRoundingErrorM": 0.0004228639666916204
+  },
+  "degenerateUvTriangles": 0,
+  "bounds": [
+    -10.60498046875,
+    0,
+    -5.6298828125,
+    10.60498046875,
+    8.97021484375,
+    5.6298828125
+  ],
+  "designFootprint": [
+    20,
+    10
+  ],
+  "portal": [
+    8,
+    5
+  ],
+  "portalIntrusions": [],
+  "parts": 2527,
+  "assembly": [
+    "part-stone.gltf",
+    "part-wood.gltf",
+    "part-roof.gltf",
+    "part-metal.gltf",
+    "part-endgrain.gltf"
+  ],
+  "files": {
+    "original-gate.gltf": {
+      "bytes": 3151082,
+      "sha256": "c7b5f61f0849241fd2c55d11a2c7d43a345ac4d37d4bf6abcf54d6ecff30f882"
+    },
+    "original-gate.glb": {
+      "bytes": 2351320,
+      "sha256": "3556ac2239fb34e4da550e152550ab2cca8a8589c6a455f5e47fff8a690c7e44"
+    },
+    "part-stone.gltf": {
+      "bytes": 729078,
+      "sha256": "ae0a774825a3df69e912a20ca894e4a429c52ee9b68a5a2835b1f0ad934ad2d3"
+    },
+    "part-wood.gltf": {
+      "bytes": 703017,
+      "sha256": "28afbc3309350f323b322548ce7c714355213aa28d970b8bfcac2b8a0fb7ac5e"
+    },
+    "part-roof.gltf": {
+      "bytes": 1453007,
+      "sha256": "a52ae4718f26abe52925cdfa4d940bc7121646afebf866d741e53b8523197de0"
+    },
+    "part-metal.gltf": {
+      "bytes": 12056,
+      "sha256": "dea29823b4776fe270fb89ebdfb7d8063fae2f703ff26a5dbc28dbde81e7e84f"
+    },
+    "part-endgrain.gltf": {
+      "bytes": 258024,
+      "sha256": "101eb0bf211978a9b0b58bee6b75dc182df06ad7cd0b4946bcc6989e89d2a17d"
+    }
+  }
+}

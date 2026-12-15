@@ -1,0 +1,95 @@
+{
+  "schema": "gate-player-proxy-v1",
+  "units": "meters",
+  "coordinateSpace": "asset local; Y up; no world placement applied",
+  "scope": "Ground-level upright capsule locomotion study only. Not camera/flying/upper-gallery/interior collision. Roof and upper story intentionally omitted; not an integration-ready complete collision asset.",
+  "protectedPortal": {
+    "width": 8,
+    "height": 5
+  },
+  "agentProposal": {
+    "radius": 0.45,
+    "height": 1.78
+  },
+  "conservative": true,
+  "boxes": [
+    {
+      "id": "pier-west",
+      "min": [
+        -6.5,
+        0,
+        -4.9
+      ],
+      "max": [
+        -4.04,
+        8.85,
+        4.9
+      ]
+    },
+    {
+      "id": "side-turret-west",
+      "min": [
+        -9.94,
+        0,
+        -4.7
+      ],
+      "max": [
+        -6.5,
+        8.1,
+        4.7
+      ]
+    },
+    {
+      "id": "pier-east",
+      "min": [
+        4.04,
+        0,
+        -4.9
+      ],
+      "max": [
+        6.5,
+        8.85,
+        4.9
+      ]
+    },
+    {
+      "id": "side-turret-east",
+      "min": [
+        6.5,
+        0,
+        -4.7
+      ],
+      "max": [
+        9.94,
+        8.1,
+        4.7
+      ]
+    },
+    {
+      "id": "lintel--1",
+      "min": [
+        -6.1,
+        8.05,
+        -4.56
+      ],
+      "max": [
+        6.1,
+        8.65,
+        -3.8
+      ]
+    },
+    {
+      "id": "lintel-1",
+      "min": [
+        -6.1,
+        8.05,
+        3.8
+      ],
+      "max": [
+        6.1,
+        8.65,
+        4.56
+      ]
+    }
+  ]
+}

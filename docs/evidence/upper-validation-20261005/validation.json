@@ -1,0 +1,167 @@
+{
+  "date": "2026-10-05",
+  "status": "automated_fixed_route_subchecks_pass_not_milestone_acceptance",
+  "environment": "Arena isolated Linux, Node20.20.2, Three0.180.0, Vite6.4.3, Playwright1.63.0, headless Chromium/SwiftShader",
+  "unit_tests": {
+    "pass": 41,
+    "fail": 0,
+    "skip": 0
+  },
+  "browser_routes": {
+    "upper": {
+      "status": "PASS",
+      "checkpoints": 20,
+      "route": {
+        "id": "N17",
+        "pass": true,
+        "start": {
+          "x": 0,
+          "y": 23.36,
+          "z": -20
+        },
+        "end": {
+          "x": -1.2643720229217512e-07,
+          "y": 23.36,
+          "z": -20.06012730027661
+        },
+        "distance": 353.39333343658905,
+        "simulationSeconds": 54.449999999999044,
+        "frames": 1089,
+        "returned": 0,
+        "cameraFailures": 0,
+        "groundFailures": 0
+      }
+    },
+    "H01": {
+      "status": "PASS",
+      "checkpoints": 24,
+      "route": {
+        "id": "H01",
+        "pass": true,
+        "start": {
+          "x": 0,
+          "y": 23.36,
+          "z": -20
+        },
+        "end": {
+          "x": 0.02000834334007201,
+          "y": 23.36,
+          "z": -20.000016547554395
+        },
+        "distance": 412.1000000000055,
+        "simulationSeconds": 61.04999999999867,
+        "frames": 1221,
+        "returned": 1,
+        "cameraFailures": 0,
+        "groundFailures": 0
+      }
+    },
+    "H02": {
+      "status": "PASS",
+      "checkpoints": 24,
+      "route": {
+        "id": "H02",
+        "pass": true,
+        "start": {
+          "x": 0,
+          "y": 23.36,
+          "z": -20
+        },
+        "end": {
+          "x": 0.020174854251639868,
+          "y": 23.36,
+          "z": -19.999922874063163
+        },
+        "distance": 409.26000000001267,
+        "simulationSeconds": 60.399999999998705,
+        "frames": 1208,
+        "returned": 1,
+        "cameraFailures": 0,
+        "groundFailures": 0
+      }
+    },
+    "H03": {
+      "status": "PASS",
+      "checkpoints": 26,
+      "route": {
+        "id": "H03",
+        "pass": true,
+        "start": {
+          "x": 0,
+          "y": 23.36,
+          "z": -20
+        },
+        "end": {
+          "x": 0.02000738313059361,
+          "y": 23.36,
+          "z": -20.00001578172391
+        },
+        "distance": 485.40000000000845,
+        "simulationSeconds": 71.59999999999808,
+        "frames": 1432,
+        "returned": 1,
+        "cameraFailures": 0,
+        "groundFailures": 0
+      }
+    }
+  },
+  "browser_checkpoints": 94,
+  "controlled_frames": 4950,
+  "native_raf_smoke": true,
+  "model_continuous_camera_frames": 4630,
+  "model_side_attempts": 462,
+  "unchanged_runtime_inputs": {
+    "prototypes/3d-world/src/l01-main.js": "acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180",
+    "prototypes/3d-world/src/l01-model.js": "2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/main.js": "7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597",
+    "prototypes/3d-world/src/l01-scene.js": "1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/camera-controls.js": "e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab",
+    "prototypes/3d-world/src/camera-collision.js": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/frame-metrics.js": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/index.html": "c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348",
+    "prototypes/3d-world/l01.html": "75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb",
+    "prototypes/3d-world/vite.config.js": "ec1b2c3ae2bd8c35b2dbdcf0f78441d1f2dcfe13c30a872b160ca5301ce7558b",
+    "prototypes/3d-world/package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703",
+    "docs/m1-layout/layout.json": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00"
+  },
+  "test_source_sha256": {
+    "prototypes/3d-world/package.json": "283603a1d9f4de8996e61687e71fd9bc72cede144e8de3aa514cda629145a47b",
+    "prototypes/3d-world/test/l01-continuous.test.js": "1d7c028d1cdc36ceb30b92090e96bac6309f86da83570f3f1150d8eb229138eb",
+    "prototypes/3d-world/scripts/l01-segment-smoke.cjs": "d87e474838749ad3bdc718e1cf098fb84418ceb7c6eb41692eeb52832cfd3ae2"
+  },
+  "production_artifacts": [
+    {
+      "path": "index.html",
+      "sha256": "7c76057f51cc53c282a36db2031fc45bc5a590935670b184c6ac32ac75769adb",
+      "identical_to_v022": true
+    },
+    {
+      "path": "l01.html",
+      "sha256": "204cedc5a6a15a485e0ee33610549d829445996fbefedec92a6cfd71279a608b",
+      "identical_to_v022": true
+    },
+    {
+      "path": "assets/legacy-BURSquJx.js",
+      "sha256": "8fd64026aa7ab7071d5a927548d937da3a7a4b85a41631bda1441a2e097ca149",
+      "identical_to_v022": true
+    },
+    {
+      "path": "assets/l01-DcHNxdSA.js",
+      "sha256": "bcfa8756c066650fd894e185c558baed019cb71f60a9745279351c7df7224481",
+      "identical_to_v022": true
+    },
+    {
+      "path": "assets/camera-collision-B2m-KXct.js",
+      "sha256": "10413d89ce98c0c66a0747fdf6caa05fccb5362664c526ff0907dbe37913e03e",
+      "identical_to_v022": true
+    }
+  ],
+  "limits": [
+    "Browser route RAF is a 50ms synthetic scheduler, not real FPS/time acceptance",
+    "Native RAF only has a short control smoke, not full routes",
+    "Fixed routes/defined proxies do not prove arbitrary views or final assets",
+    "User device tests remain deferred under D017",
+    "No host commands, purchases, model downloads or old game/save modifications"
+  ]
+}

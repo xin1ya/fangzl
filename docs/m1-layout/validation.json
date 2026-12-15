@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "scope": "static proposed layout data only, not game or user acceptance",
+  "layout_sha256": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00",
+  "checks": {
+    "node_ids_unique": true,
+    "building_ids_unique": true,
+    "edge_ids_unique": true,
+    "footprint_bounds": true,
+    "graph_connected_from_spawn": true,
+    "H01_reachable_in_design_graph": true,
+    "H01_uses_bridge": true,
+    "H01_on_south_bank": true,
+    "H02_reachable_in_design_graph": true,
+    "H02_uses_bridge": true,
+    "H02_on_south_bank": true,
+    "H03_reachable_in_design_graph": true,
+    "H03_uses_bridge": true,
+    "H03_on_south_bank": true,
+    "landing_dimensions_and_elevation": true,
+    "landings_outside_water": true,
+    "geometry_and_stair_constraints": true
+  },
+  "issues": [],
+  "counts": {
+    "nodes": 25,
+    "edges": 24,
+    "buildings": 36
+  },
+  "resource_routes": [
+    {
+      "target": "H01",
+      "one_way_horizontal_m": 206.14,
+      "roundtrip_horizontal_m": 412.28,
+      "roundtrip_stair_risers": 192,
+      "nodes": [
+        "N10",
+        "N09",
+        "N08",
+        "N07",
+        "N06",
+        "N05",
+        "B04",
+        "N04",
+        "N03",
+        "N02",
+        "H00",
+        "H01"
+      ]
+    },
+    {
+      "target": "H02",
+      "one_way_horizontal_m": 204.93,
+      "roundtrip_horizontal_m": 409.86,
+      "roundtrip_stair_risers": 192,
+      "nodes": [
+        "N10",
+        "N09",
+        "N08",
+        "N07",
+        "N06",
+        "N05",
+        "B04",
+        "N04",
+        "N03",
+        "N02",
+        "N01",
+        "H02"
+      ]
+    },
+    {
+      "target": "H03",
+      "one_way_horizontal_m": 243.02,
+      "roundtrip_horizontal_m": 486.04,
+      "roundtrip_stair_risers": 192,
+      "nodes": [
+        "N10",
+        "N09",
+        "N08",
+        "N07",
+        "N06",
+        "N05",
+        "B04",
+        "N04",
+        "N03",
+        "N02",
+        "H00",
+        "H01",
+        "H03"
+      ]
+    }
+  ],
+  "limitations": [
+    "no actual terrain, trees, NPC colliders or NavMesh",
+    "no stair traversal or camera sweep",
+    "no user approval, performance, device or gameplay timing evidence"
+  ]
+}

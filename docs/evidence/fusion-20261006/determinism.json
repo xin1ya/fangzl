@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "same installed Node/Three/meshoptimizer environment",
+  "files": {
+    "assets/qy-guardian-study/part-guardian-01.gltf": "4098b8dd10cecc9140838199d7a7eeff0b332abba4f45f039f4ef29e86dd8929",
+    "assets/qy-guardian-study/part-guardian-02.gltf": "a1aa5deae766be07b9d338f458601eaa6cad07630c8907daa00dbf7ffe0f5a89",
+    "assets/qy-guardian-study/part-guardian-03.gltf": "f291c9b642a880b859c1f99bc61ba27ab301e6fdb11e7b85dcdbff97b338948f",
+    "assets/qy-guardian-study/part-guardian-04.gltf": "d7eaf1da4245051cdc46bab671a1daf5fb927967393409008e9193915e64c264",
+    "assets/qy-guardian-study/part-guardian-05.gltf": "28d7c233ba41395663896cb625e5ac9592b6db844b32e5272e7b3084e03f1157",
+    "assets/qy-guardian-study/guardian-study.glb": "4fd268fca68a23a150f062cb8aa7fe0b0b29d589b1d5cfb20ee895a4db6e4db2",
+    "assets/qy-guardian-study/asset-report.json": "235ca4091fb4d79ebec4563aa5d1fd8a8fe9b5d4396c87f8129101c7726d41a1",
+    "assets/qy-guardian-niche/recess-part-stone-01.gltf": "3f0a01bb1c9722864ea9622d7e46c7bcdf03f68e4ae58e57de3f314fe752625f",
+    "assets/qy-guardian-niche/recess-part-stone-02.gltf": "57d7ddd84d6119cec56fa6f2212f11560d06a985f35282e569c56efc6492bcc5",
+    "assets/qy-guardian-niche/niche-construction.gltf": "c30b6118d5252d528d0468a6c6ead39d0ec69b6e94b39fdf5b3afa0f57d6acee",
+    "assets/qy-guardian-niche/assembly-report.json": "8d0920e743afb64d238b02e02cbb4130d665edda228ea9c80180c14de02517fa"
+  }
+}

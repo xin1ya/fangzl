@@ -1,0 +1,95 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 build
+> vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 96 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/guardian-study.html                            3.65 kB │ gzip:   1.99 kB
+dist/guardian-assembly.html                         3.80 kB │ gzip:   2.10 kB
+dist/gate-sample.html                               3.83 kB │ gzip:   2.05 kB
+dist/gate-refined.html                              4.24 kB │ gzip:   2.18 kB
+dist/l01.html                                       4.32 kB │ gzip:   2.31 kB
+dist/gate-tower.html                                4.42 kB │ gzip:   2.28 kB
+dist/gate-runtime.html                              4.66 kB │ gzip:   2.38 kB
+dist/index.html                                     5.20 kB │ gzip:   2.17 kB
+dist/assets/l2-part-jade-01-BgKdxboG.gltf           8.21 kB
+dist/assets/l1-part-jade-01-Dvg6URRW.gltf           8.97 kB
+dist/assets/part-jade-01-BVIwLjsy.gltf             11.09 kB
+dist/assets/part-metal-Vw1a4yKP.gltf               12.06 kB
+dist/assets/part-guardian-05-D2Lq88v5.gltf         40.71 kB
+dist/assets/l2-part-metal-02-C1enxPU9.gltf         82.91 kB
+dist/assets/recess-part-stone-02-DKQiS5gC.gltf    121.67 kB
+dist/assets/part-stone-02-CLv4TC7L.gltf           121.92 kB
+dist/assets/l1-part-stone-02-Y32__Vpa.gltf        121.99 kB
+dist/assets/l2-part-stone-02-BVGlGl9H.gltf        121.99 kB
+dist/assets/l2-part-endgrain-01-CjewSKg4.gltf     124.06 kB
+dist/assets/l1-part-endgrain-01-B3WNG7sz.gltf     132.55 kB
+dist/assets/part-endgrain-01-B0jtXdrN.gltf        135.46 kB
+dist/assets/l2-part-metal-01-D5wyzxBu.gltf        146.68 kB
+dist/assets/l1-part-metal-02-v-pNUYTT.gltf        164.66 kB
+dist/assets/niche-construction-C-9lQ4QS.gltf      166.06 kB
+dist/assets/l1-part-metal-01-Bq5MoKNe.gltf        200.36 kB
+dist/assets/l2-part-roof-05-u7nPsw_p.gltf         220.82 kB
+dist/assets/part-wood-03-CUPvYZ-u.gltf            233.49 kB
+dist/assets/l1-part-wood-03-BGGvS-ho.gltf         233.56 kB
+dist/assets/l2-part-wood-03-D056KxIr.gltf         233.56 kB
+dist/assets/l1-part-roof-05-Cm5-58Lu.gltf         251.53 kB
+dist/assets/part-endgrain-CxXhSRQc.gltf           258.02 kB
+dist/assets/part-metal-02-BX7ZzbEY.gltf           286.90 kB
+dist/assets/part-metal-01-CQrrRdxL.gltf           301.19 kB
+dist/assets/part-roof-05-DOAfU5iU.gltf            328.66 kB
+dist/assets/part-guardian-04-D-VwWI1u.gltf        373.01 kB
+dist/assets/l2-part-roof-04-DhbQAGuq.gltf         375.28 kB
+dist/assets/l2-part-roof-02-CR7pi9ZX.gltf         411.34 kB
+dist/assets/part-guardian-03-RnDIldln.gltf        419.52 kB
+dist/assets/part-guardian-02-BJbwWjpK.gltf        419.59 kB
+dist/assets/part-guardian-01-BIRMwkz0.gltf        426.68 kB
+dist/assets/l2-part-roof-03-CuDVhyZS.gltf         445.11 kB
+dist/assets/l2-part-roof-01-DgCiTK01.gltf         457.68 kB
+dist/assets/l2-part-stone-01-BboIGXs4.gltf        465.84 kB
+dist/assets/l1-part-stone-01-CZECE-pl.gltf        465.84 kB
+dist/assets/l1-part-roof-02-BPS3FBDe.gltf         466.17 kB
+dist/assets/l2-part-wood-01-CaejgFdN.gltf         494.39 kB
+dist/assets/l1-part-roof-04-CyJ_PQTH.gltf         495.55 kB
+dist/assets/l1-part-wood-01-CWLIJtKm.gltf         514.57 kB
+dist/assets/l1-part-roof-03-DMWGJtFe.gltf         514.83 kB
+dist/assets/l1-part-roof-01-rxiuOZAC.gltf         536.64 kB
+dist/assets/part-roof-01-BvacyRye.gltf            561.90 kB
+dist/assets/part-roof-03-D8Qjc-it.gltf            566.77 kB
+dist/assets/l1-part-wood-02-BNN0KJxT.gltf         577.90 kB
+dist/assets/l2-part-wood-02-CsgBXgd5.gltf         577.90 kB
+dist/assets/part-wood-02-BKOeL5jc.gltf            578.65 kB
+dist/assets/part-wood-01-BDDAnj52.gltf            586.93 kB
+dist/assets/part-roof-02-B4AhqJZh.gltf            587.00 kB
+dist/assets/part-roof-04-CA0Xbs_X.gltf            604.47 kB
+dist/assets/recess-part-stone-01-B_14dCbo.gltf    644.76 kB
+dist/assets/part-stone-01-CcgYca9E.gltf           645.01 kB
+dist/assets/part-wood-a-n3Zh2g.gltf               703.02 kB
+dist/assets/part-stone-UgNw85ua.gltf              729.08 kB
+dist/assets/part-roof-CXK_opgx.gltf             1,453.01 kB
+dist/assets/original-gate-ISODlbSp.gltf         1,970.05 kB
+dist/assets/part-guardian-05-Lipm_mgE.js            0.39 kB │ gzip:   0.18 kB
+dist/assets/asset-report-CNbttiQg.js                0.75 kB │ gzip:   0.51 kB
+dist/assets/asset-report-yEE_zHNp.js                1.57 kB │ gzip:   0.93 kB
+dist/assets/camera-collision-BF6A5SNH.js            3.23 kB │ gzip:   1.51 kB
+dist/assets/gate-Bd7Jb05B.js                        3.37 kB │ gzip:   1.79 kB
+dist/assets/asset-report-BUc0J3x0.js                4.52 kB │ gzip:   2.05 kB
+dist/assets/BufferGeometryUtils-DLJdKt6f.js         4.86 kB │ gzip:   1.47 kB
+dist/assets/gateRefined-D-ddA68b.js                 5.20 kB │ gzip:   2.26 kB
+dist/assets/gateTower-C0IWtCZ1.js                   6.94 kB │ gzip:   2.79 kB
+dist/assets/guardian-BiDBk73m.js                    8.43 kB │ gzip:   4.13 kB
+dist/assets/guardianAssembly-Brm9zi1B.js           11.95 kB │ gzip:   4.98 kB
+dist/assets/legacy-BrKM6NNF.js                     17.32 kB │ gzip:   8.08 kB
+dist/assets/gateRuntime-dd47bbM_.js                19.52 kB │ gzip:   7.80 kB
+dist/assets/l01-C2txGQ59.js                        26.28 kB │ gzip:  10.14 kB
+dist/assets/RoomEnvironment-CEGwfCVG.js            64.98 kB │ gzip:  17.79 kB
+dist/assets/three.module-DdL5Zy7V.js              545.99 kB │ gzip: 139.30 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.06s

@@ -1,0 +1,154 @@
+{
+  "schema": "original-guardian-form-study-v1",
+  "sculptPass": "04-orbital-correction-material-source",
+  "date": "2026-10-06",
+  "status": "shape_study_not_final_sculpture_not_map_integrated",
+  "authoring": "Project original SDF smooth unions / actual eye-mouth-toe cavities / curve relief; no external mesh, no copied reference image",
+  "triangles": 69414,
+  "vertices": 40206,
+  "primitives": 15,
+  "materials": 2,
+  "textures": 0,
+  "bounds": [
+    -0.4579489529132843,
+    -2.3841858265427618e-8,
+    -0.4998908042907715,
+    0.5294084548950195,
+    1.6882327795028687,
+    0.5585521459579468
+  ],
+  "authoredShells": {
+    "body": 1,
+    "horns": 0,
+    "fangs": 0,
+    "tail": 0,
+    "eyes": 0,
+    "total": 1,
+    "removedSeparateManeBeardWhiskerRidges": 21
+  },
+  "rootedImplicitFeatures": {
+    "horns": 2,
+    "fangs": 2,
+    "tail": 1,
+    "eyes": 2
+  },
+  "topology": {
+    "positionWeldPrecisionMeters": 0.000001,
+    "vertices": 34709,
+    "faces": 69414,
+    "edges": 104121,
+    "components": 1,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentWindingEdges": 0,
+    "nonManifoldVertices": 0,
+    "degenerateIndexTriangles": 0,
+    "duplicateTriangles": 0,
+    "eulerCharacteristic": 2,
+    "signedVolumeM3": 0.6226894638063979
+  },
+  "orbitalCorrection": {
+    "iterations": 4,
+    "changedVertices": 326,
+    "maxDisplacementMeters": 0.00200003037516698,
+    "scope": "two local orbital transitions, geometry connectivity unchanged"
+  },
+  "microEdgeCollapses": 0,
+  "maxCollapsedEdgeMeters": 0,
+  "sliverEdgeFlips": 8,
+  "surfaceGrooves": 8,
+  "bodyConnectedComponents": 1,
+  "rawBodyTriangles": 420944,
+  "bodyResolution": 256,
+  "bodySimplifierErrorMeters": 0.00037892122054472566,
+  "simplificationErrorLimitMeters": 0.0015,
+  "degenerateDiscarded": 0,
+  "assembly": [
+    "part-guardian-01.gltf",
+    "part-guardian-02.gltf",
+    "part-guardian-03.gltf",
+    "part-guardian-04.gltf",
+    "part-guardian-05.gltf"
+  ],
+  "files": {
+    "part-guardian-01.gltf": {
+      "bytes": 423069,
+      "sha256": "4098b8dd10cecc9140838199d7a7eeff0b332abba4f45f039f4ef29e86dd8929"
+    },
+    "part-guardian-02.gltf": {
+      "bytes": 415937,
+      "sha256": "a1aa5deae766be07b9d338f458601eaa6cad07630c8907daa00dbf7ffe0f5a89"
+    },
+    "part-guardian-03.gltf": {
+      "bytes": 416101,
+      "sha256": "f291c9b642a880b859c1f99bc61ba27ab301e6fdb11e7b85dcdbff97b338948f"
+    },
+    "part-guardian-04.gltf": {
+      "bytes": 413364,
+      "sha256": "e0f038e41dde8e80a473e4b504a3478a1be0d8fce7dff3526a650905c9336cdd"
+    },
+    "part-guardian-05.gltf": {
+      "bytes": 199880,
+      "sha256": "ec3849c64a1b125b5e13dfeb8bd1d8f70d3fc90894ea18313533a31b5fff612c"
+    },
+    "guardian-study.glb": {
+      "bytes": 1393000,
+      "sha256": "c3190e1e38f093e560b09ffd02c3cf5dceabae2f161b6999e3f1e545bd9924e8"
+    }
+  },
+  "mountProposal": {
+    "baseWidth": 1.22,
+    "baseDepth": 1.22,
+    "baseTopY": 0.7,
+    "pairCenters": [
+      [
+        -7.6,
+        0.7,
+        4.24
+      ],
+      [
+        7.6,
+        0.7,
+        4.24
+      ]
+    ],
+    "status": "preview-only; evaluate fit, no host/map integration"
+  },
+  "limitations": [
+    "Untextured clay/stone form study, not cinematic sculpture",
+    "One fused implicit surface including horns, fangs, tail and rooted eyes; checked for edge/vertex manifold closure, with a separate scoped nonadjacent-intersection screen; no complete intersection/thickness certificate or final production retopology",
+    "This clay asset has no UV/textures; see separate material-report.json for current UV/basecolor/roughness/AO scope. No high-poly normal bake / LOD / collision / hardware acceptance",
+    "One displayed sculpt; paired placement is a proposal checked at both seats, not installed; original gate model not modified"
+  ],
+  "assemblyCheck": {
+    "status": "BLOCKED_at_original_reserved_seats",
+    "method": "AABB screen against explicit solid side-turret stone-body dimensions in original gate builder; not a whole-mesh boolean test",
+    "sideStoneBodies": [
+      {
+        "min": [
+          -9.875,
+          0.36,
+          -4.45
+        ],
+        "max": [
+          -6.525,
+          5.26,
+          4.45
+        ]
+      },
+      {
+        "min": [
+          6.525,
+          0.36,
+          -4.45
+        ],
+        "max": [
+          9.875,
+          5.26,
+          4.45
+        ]
+      }
+    ],
+    "reason": "At reserved seat centers the statue intersects the side-turret wall. Do not ship assembled. Recess/seat design must be revised and rechecked without assuming footprint expansion approved."
+  }
+}

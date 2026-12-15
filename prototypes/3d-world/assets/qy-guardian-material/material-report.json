@@ -1,0 +1,65 @@
+{
+  "status": "UV_STONE_VERTEX_RAY_AO_TRIAL_NOT_FINAL",
+  "date": "2026-10-06",
+  "sourceHashes": {
+    "part-guardian-01.gltf": "4098b8dd10cecc9140838199d7a7eeff0b332abba4f45f039f4ef29e86dd8929",
+    "part-guardian-02.gltf": "a1aa5deae766be07b9d338f458601eaa6cad07630c8907daa00dbf7ffe0f5a89",
+    "part-guardian-03.gltf": "f291c9b642a880b859c1f99bc61ba27ab301e6fdb11e7b85dcdbff97b338948f",
+    "part-guardian-04.gltf": "e0f038e41dde8e80a473e4b504a3478a1be0d8fce7dff3526a650905c9336cdd",
+    "part-guardian-05.gltf": "ec3849c64a1b125b5e13dfeb8bd1d8f70d3fc90894ea18313533a31b5fff612c"
+  },
+  "sourceSculptPass": "04-orbital-correction-material-source",
+  "triangles": 69414,
+  "vertices": 42882,
+  "materials": 1,
+  "textures": 2,
+  "atlas": {
+    "width": 1399,
+    "height": 1458,
+    "atlasCount": 1,
+    "padding": 8,
+    "microChartCorrection": {
+      "faces": 67,
+      "preDegenerateUV": 50,
+      "preTexelOverlap": 29,
+      "reservedStripHeight": 64
+    },
+    "coveredTexels": 819669,
+    "coverage": 0.4018493515356354,
+    "subpixelFaces": 1290,
+    "texelCenterOverlapHits": 0,
+    "degenerateUV": 0
+  },
+  "ao": {
+    "samples": 64,
+    "radiusMeters": 0.12,
+    "normalBiasMeters": 0.001,
+    "rayNearMeters": 0.0001,
+    "rays": 2221376,
+    "hits": 303725,
+    "distribution": "deterministic cosine-weighted Hammersley hemisphere",
+    "sides": "DoubleSide",
+    "vertices": 34709,
+    "min": 0.015625,
+    "max": 1,
+    "mean": 0.8632716838572129,
+    "occludedVertices": 21591,
+    "method": "Actual source-surface vertex rays, barycentrically interpolated into atlas R; not per-texel ray tracing",
+    "limits": [
+      "Finite 12cm radius and 1mm origin bias can miss fine occlusion.",
+      "64 rays per geometric vertex; vertex interpolation can soften narrow creases.",
+      "Statue self-occlusion only. No niche, floor, other statue, or high-poly geometry."
+    ]
+  },
+  "exactSourceTriangleCornerPositionIdentity": true,
+  "glb": {
+    "bytes": 4530420,
+    "sha256": "bc6e96af4a38678192a84f13636ba686694c2eee7f515d09b967f5411feb6d9e"
+  },
+  "limits": [
+    "Basecolor sRGB plus ORM data: R is real finite-radius vertex-ray AO interpolated into texels, G roughness, B metallic=0. No normal map, tangents or high-poly projection.",
+    "Overlap check samples texel centers, not an exact UV intersection certificate. Thin subpixel triangles remain a texture-resolution limitation.",
+    "No LOD/collision or device acceptance; original gate, niche construction and main map unchanged.",
+    "Generated offline in Arena; synchronization status is tracked separately in docs/3d-world-guardian-sync035.md."
+  ]
+}

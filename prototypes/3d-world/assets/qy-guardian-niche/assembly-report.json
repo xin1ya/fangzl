@@ -1,0 +1,414 @@
+{
+  "schema": "guardian-niche-construction-study-v1",
+  "date": "2026-10-06",
+  "status": "local_clearance_screen_pass_not_structural_or_map_acceptance",
+  "policy": "Original v0.3 and guardian untouched; replace two stone components only in isolated assembly; reuse all other original components",
+  "design": {
+    "openingWidth": 1.54,
+    "openingTop": 2.7,
+    "openingBackZ": 3.5,
+    "wallFrontZ": 4.45,
+    "seatTopY": 0.7001953125,
+    "seatZ": 4.24,
+    "seatX": 7.6,
+    "contactTolerance": 0.001,
+    "footprint": [
+      20,
+      10
+    ],
+    "portal": [
+      8,
+      5
+    ]
+  },
+  "sourceHashes": {
+    "qy-gate-v03/part-stone-01.gltf": "3a86ae35a132d2aa9b5d5de414b14bde43454b85f780522f247ae9d6e251d60a",
+    "qy-gate-v03/part-stone-02.gltf": "bf08d2a646fd6f0e8b4ad4f3e7cd706bddcba0168a60a5a7c5adfca7687bf13f",
+    "qy-gate-v03/part-wood-01.gltf": "fb41a06ebe84d70df18d71001919c4addac87db95c4d7766442e397ec9ae4572",
+    "qy-gate-v03/part-wood-02.gltf": "777812d3afd493db32acaafe9bac4fc175ce99bf6cd4e86d35d0814b1f3263e0",
+    "qy-gate-v03/part-wood-03.gltf": "537394627f763bbe9a623e5f7e36558ddec9da6e312bab99b77ec7e9a5927339",
+    "qy-gate-v03/part-roof-01.gltf": "c7ae3c6c1d63d7c25ecb920d52b2e2bf791c7437ac19d1616896e475844e8a0d",
+    "qy-gate-v03/part-roof-02.gltf": "3085c63549be080cf22754e321eabd2e51539d4f074518d21ebb9f7d97908cb6",
+    "qy-gate-v03/part-roof-03.gltf": "dd56aae7086dbab9e74d7cd5aeba30f75d38dbab43234310a3e6859f4dc65e65",
+    "qy-gate-v03/part-roof-04.gltf": "42cce01aaba3b30a1f58d7e2127aa8536e6a97458c3b5ec3c37fb49e465b0334",
+    "qy-gate-v03/part-roof-05.gltf": "320acdfcbf4441f1639e9bea5663f2112eee32ac679dca378f3b86ef26fefc67",
+    "qy-gate-v03/part-metal-01.gltf": "8ac98316706583f64d3ec3ce8aa09f8ee926f952bdb1c6e3fa489ee469f31a61",
+    "qy-gate-v03/part-metal-02.gltf": "b6a5eb430df4e3e42aa526725a563d1f05e969b70e526ff5c330281161045b1f",
+    "qy-gate-v03/part-endgrain-01.gltf": "df4cd96e4945ce71eb7df704d8be32a68eb576ec2974913b76c83a2e5f47d8e2",
+    "qy-gate-v03/part-jade-01.gltf": "36771f3fda8c32a65a00342e9ae9aea0b5675a005405ec879f5aa3c72af73d21",
+    "qy-guardian-study/part-guardian-01.gltf": "4098b8dd10cecc9140838199d7a7eeff0b332abba4f45f039f4ef29e86dd8929",
+    "qy-guardian-study/part-guardian-02.gltf": "a1aa5deae766be07b9d338f458601eaa6cad07630c8907daa00dbf7ffe0f5a89",
+    "qy-guardian-study/part-guardian-03.gltf": "f291c9b642a880b859c1f99bc61ba27ab301e6fdb11e7b85dcdbff97b338948f",
+    "qy-guardian-study/part-guardian-04.gltf": "e0f038e41dde8e80a473e4b504a3478a1be0d8fce7dff3526a650905c9336cdd",
+    "qy-guardian-study/part-guardian-05.gltf": "ec3849c64a1b125b5e13dfeb8bd1d8f70d3fc90894ea18313533a31b5fff612c"
+  },
+  "removedOriginalTriangles": {
+    "west": 44,
+    "east": 44
+  },
+  "addedTriangles": 352,
+  "gateTriangles": 95328,
+  "assemblyTriangles": 234156,
+  "assembly": [
+    {
+      "kind": "patch",
+      "file": "recess-part-stone-01.gltf"
+    },
+    {
+      "kind": "patch",
+      "file": "recess-part-stone-02.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-wood-01.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-wood-02.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-wood-03.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-roof-01.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-roof-02.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-roof-03.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-roof-04.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-roof-05.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-metal-01.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-metal-02.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-endgrain-01.gltf"
+    },
+    {
+      "kind": "original",
+      "file": "part-jade-01.gltf"
+    },
+    {
+      "kind": "patch",
+      "file": "niche-construction.gltf"
+    }
+  ],
+  "guardianAssembly": [
+    "part-guardian-01.gltf",
+    "part-guardian-02.gltf",
+    "part-guardian-03.gltf",
+    "part-guardian-04.gltf",
+    "part-guardian-05.gltf"
+  ],
+  "constructionCells": [
+    {
+      "id": "west-back",
+      "min": [
+        -9.875,
+        0.36,
+        -4.45
+      ],
+      "max": [
+        -6.5249999999999995,
+        5.26,
+        3.5
+      ]
+    },
+    {
+      "id": "west-left-jamb",
+      "min": [
+        -9.875,
+        0.36,
+        3.5
+      ],
+      "max": [
+        -8.37,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "west-right-jamb",
+      "min": [
+        -6.83,
+        0.36,
+        3.5
+      ],
+      "max": [
+        -6.5249999999999995,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "west-sill",
+      "min": [
+        -8.37,
+        0.36,
+        3.5
+      ],
+      "max": [
+        -6.83,
+        0.7001953125,
+        4.45
+      ]
+    },
+    {
+      "id": "west-lintel",
+      "min": [
+        -8.37,
+        2.7,
+        3.5
+      ],
+      "max": [
+        -6.83,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "west-reveal",
+      "min": [
+        -8.479999999999999,
+        0.7001953125,
+        4.425
+      ],
+      "max": [
+        -8.37,
+        2.7,
+        4.515
+      ]
+    },
+    {
+      "id": "west-reveal",
+      "min": [
+        -6.83,
+        0.7001953125,
+        4.425
+      ],
+      "max": [
+        -6.720000000000001,
+        2.7,
+        4.515
+      ]
+    },
+    {
+      "id": "west-brow",
+      "min": [
+        -8.48,
+        2.7,
+        4.425
+      ],
+      "max": [
+        -6.72,
+        2.84,
+        4.515
+      ]
+    },
+    {
+      "id": "east-back",
+      "min": [
+        6.5249999999999995,
+        0.36,
+        -4.45
+      ],
+      "max": [
+        9.875,
+        5.26,
+        3.5
+      ]
+    },
+    {
+      "id": "east-left-jamb",
+      "min": [
+        6.5249999999999995,
+        0.36,
+        3.5
+      ],
+      "max": [
+        6.83,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "east-right-jamb",
+      "min": [
+        8.37,
+        0.36,
+        3.5
+      ],
+      "max": [
+        9.875,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "east-sill",
+      "min": [
+        6.83,
+        0.36,
+        3.5
+      ],
+      "max": [
+        8.37,
+        0.7001953125,
+        4.45
+      ]
+    },
+    {
+      "id": "east-lintel",
+      "min": [
+        6.83,
+        2.7,
+        3.5
+      ],
+      "max": [
+        8.37,
+        5.26,
+        4.45
+      ]
+    },
+    {
+      "id": "east-reveal",
+      "min": [
+        6.720000000000001,
+        0.7001953125,
+        4.425
+      ],
+      "max": [
+        6.83,
+        2.7,
+        4.515
+      ]
+    },
+    {
+      "id": "east-reveal",
+      "min": [
+        8.37,
+        0.7001953125,
+        4.425
+      ],
+      "max": [
+        8.479999999999999,
+        2.7,
+        4.515
+      ]
+    },
+    {
+      "id": "east-brow",
+      "min": [
+        6.72,
+        2.7,
+        4.425
+      ],
+      "max": [
+        8.48,
+        2.84,
+        4.515
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "side": "west",
+      "position": [
+        -7.6,
+        0.7001953125,
+        4.24
+      ],
+      "scale": [
+        -1,
+        1,
+        1
+      ],
+      "guardianBounds": [
+        -8.12940845489502,
+        0.7001952886581417,
+        3.7401091957092287,
+        -7.142051047086715,
+        2.3884280920028687,
+        4.798552145957947
+      ],
+      "originalSurfaceHits": 1,
+      "variantSurfaceHits": 0,
+      "solidCellOverlaps": [],
+      "clearance": {
+        "sideMin": 0.24059154510498004,
+        "back": 0.24010919570922873,
+        "top": 0.3115719079971315
+      },
+      "seatContactTolerance": 0.001
+    },
+    {
+      "side": "east",
+      "position": [
+        7.6,
+        0.7001953125,
+        4.24
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "guardianBounds": [
+        7.142051047086715,
+        0.7001952886581417,
+        3.7401091957092287,
+        8.12940845489502,
+        2.3884280920028687,
+        4.798552145957947
+      ],
+      "originalSurfaceHits": 2,
+      "variantSurfaceHits": 0,
+      "solidCellOverlaps": [],
+      "clearance": {
+        "sideMin": 0.24059154510498004,
+        "back": 0.24010919570922873,
+        "top": 0.3115719079971315
+      },
+      "seatContactTolerance": 0.001
+    }
+  ],
+  "files": {
+    "recess-part-stone-01.gltf": {
+      "bytes": 644756,
+      "sha256": "3f0a01bb1c9722864ea9622d7e46c7bcdf03f68e4ae58e57de3f314fe752625f"
+    },
+    "recess-part-stone-02.gltf": {
+      "bytes": 121665,
+      "sha256": "57d7ddd84d6119cec56fa6f2212f11560d06a985f35282e569c56efc6492bcc5"
+    },
+    "niche-construction.gltf": {
+      "bytes": 166055,
+      "sha256": "c30b6118d5252d528d0468a6c6ead39d0ec69b6e94b39fdf5b3afa0f57d6acee"
+    }
+  },
+  "limitations": [
+    "Conservative guardian AABB against every referenced gate triangle, plus analytic solid-cell overlap. Not general-purpose mesh-boolean collision certification.",
+    "1mm tolerance only on seat contact; actual quantized cap top is 717/1024 metres, not nominal .70.",
+    "Back block and perforated wall ring are closed pieces with internal coincident faces, not merged production topology.",
+    "Existing stone textures reused without new baking. No physical structural/safety analysis, gallery/camera collision or device acceptance.",
+    "Original blocked arrangement retained. This alternative is not layout approval, main-map integration, or final sculpture."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "prototypes/3d-world/package.json": true,
+    "prototypes/3d-world/README.md": true,
+    "prototypes/3d-world/src/main.js": true,
+    "prototypes/3d-world/src/collision.js": true,
+    "prototypes/3d-world/test/collision.test.js": true,
+    "prototypes/3d-world/scripts/map-connectivity-smoke.cjs": true,
+    "prototypes/3d-world/scripts/keyboard-herb-smoke.cjs": true,
+    "prototypes/3d-world/index.html": true,
+    "prototypes/3d-world/package-lock.json": true
+  },
+  "remote_versions": {
+    "docs/3d-world-master.md": "sha256:13158b33304178879080a4326360bbee18c6f9f28dae6676afeb0cac016f819b",
+    "docs/3d-world-m3-smoke.md": "sha256:5298e5d6766622e59177d1bd11fc79aa5d4cdc268bf457085ebd9db2c03b186b",
+    "docs/3d-world-scene-breakdown.md": "sha256:5c357b26af7f7806c231963f46a5a105aa27185a649429b4fd3304dc6b194202",
+    "prototypes/3d-world/package.json": "sha256:f40a9f9f5e35d6db6a90aa6871ed57feab0e92048e99e3b45696744ec136240f",
+    "package.json": "sha256:0506f1000f8faaa9cecc1cb141dfe5e0a2bd38dc7e6269bd35fedb9732558a3d",
+    "docs/3d-world-design.md": "sha256:ce4488bdd32ce112d9a9699244015441c8af417d84e402c4a60e53ade8b0163e",
+    "docs/upgrade-roadmap.md": "sha256:7a4dbf5543afbec815d0763a577964741b5b2983e4a986b6e6f5064f341ea83b",
+    "prototypes/3d-world/README.md": "sha256:4c90f79a7cab90bd1050ca373782ed87e33d5fc16c0e30f2e8ab27435ea688dd",
+    "prototypes/3d-world/src/main.js": "sha256:805d792faf86cecb417ae01458cfa6600473a84ea00321e75e6a861d4e2d3232",
+    "prototypes/3d-world/src/collision.js": "sha256:c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/test/collision.test.js": "sha256:8701f96930c9b097693033d9b4739987514d80e52ace8b7285b826faf5d62c21",
+    "prototypes/3d-world/scripts/map-connectivity-smoke.cjs": "sha256:c76cfc765366dda72e9fff06d9439b3ae99851035a2f159ba666a71a668f7810",
+    "prototypes/3d-world/scripts/keyboard-herb-smoke.cjs": "sha256:0f0bf3c66d2bc8db7080b648e13adfd9d83f9daa2467ab6eb5670e728e5f7f51",
+    "prototypes/3d-world/index.html": "sha256:281e7c42413977ef7497fdf1d2d1710b3ccc5565d13e6efac6764598e6a0613e",
+    "prototypes/3d-world/package-lock.json": "sha256:6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703"
+  }
+}

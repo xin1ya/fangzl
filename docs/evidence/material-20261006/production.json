@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "scope": "two affected production entries, short smoke only; full eight-entry build, other six page smoke not repeated this pass",
+  "entries": [
+    {
+      "entry": "guardian-assembly.html",
+      "errors": [],
+      "resources": [
+        "guardian-assembly.html?qa",
+        "assets/guardianAssembly-BRcg07uj.js",
+        "assets/part-guardian-05-O2X-D5LO.js",
+        "assets/asset-report-BUc0J3x0.js",
+        "assets/BufferGeometryUtils-DLJdKt6f.js",
+        "assets/RoomEnvironment-CEGwfCVG.js",
+        "assets/three.module-DdL5Zy7V.js",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf",
+        "assets/recess-part-stone-01-B_14dCbo.gltf",
+        "assets/recess-part-stone-02-DKQiS5gC.gltf",
+        "assets/niche-construction-C-9lQ4QS.gltf",
+        "assets/part-guardian-01-BbbElg7g.gltf",
+        "assets/part-guardian-02-DhrGUZkk.gltf",
+        "assets/part-guardian-03-B-qA16Ly.gltf",
+        "assets/part-guardian-04-eCAjr0uB.gltf",
+        "assets/part-guardian-05-D-tXqN7_.gltf"
+      ]
+    },
+    {
+      "entry": "guardian-study.html",
+      "errors": [],
+      "resources": [
+        "guardian-study.html?qa",
+        "assets/guardian-DmjZBksG.js",
+        "assets/part-guardian-05-O2X-D5LO.js",
+        "assets/asset-report-BUc0J3x0.js",
+        "assets/BufferGeometryUtils-DLJdKt6f.js",
+        "assets/RoomEnvironment-CEGwfCVG.js",
+        "assets/three.module-DdL5Zy7V.js",
+        "assets/part-guardian-01-BbbElg7g.gltf",
+        "assets/part-guardian-02-DhrGUZkk.gltf",
+        "assets/part-guardian-03-B-qA16Ly.gltf",
+        "assets/part-guardian-04-eCAjr0uB.gltf",
+        "assets/part-guardian-05-D-tXqN7_.gltf",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf"
+      ]
+    }
+  ]
+}

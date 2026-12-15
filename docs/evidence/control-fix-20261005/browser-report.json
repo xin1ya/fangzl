@@ -1,0 +1,179 @@
+{
+  "scope": "Short control regression, actual DOM keyboard/mouse and CDP touch events; controlled clock, not device performance",
+  "entries": [
+    {
+      "entry": "l01.html",
+      "keys": [
+        {
+          "key": "d",
+          "yaw": 0,
+          "projection": 0.2112
+        },
+        {
+          "key": "a",
+          "yaw": 0,
+          "projection": -0.21120000000000003
+        },
+        {
+          "key": "ArrowRight",
+          "yaw": 0,
+          "projection": 0.21120000000000003
+        },
+        {
+          "key": "ArrowLeft",
+          "yaw": 0,
+          "projection": -0.21120000000000003
+        },
+        {
+          "key": "w",
+          "yaw": 0,
+          "projection": 0.21119999999999806
+        },
+        {
+          "key": "s",
+          "yaw": 0,
+          "projection": -0.21119999999999806
+        },
+        {
+          "key": "d",
+          "yaw": 1.52,
+          "projection": 0.21119999999999886
+        },
+        {
+          "key": "a",
+          "yaw": 1.52,
+          "projection": -0.21119999999999886
+        },
+        {
+          "key": "ArrowRight",
+          "yaw": 1.52,
+          "projection": 0.21119999999999886
+        },
+        {
+          "key": "ArrowLeft",
+          "yaw": 1.52,
+          "projection": -0.21119999999999886
+        },
+        {
+          "key": "w",
+          "yaw": 1.52,
+          "projection": 0.21120000000000008
+        },
+        {
+          "key": "s",
+          "yaw": 1.52,
+          "projection": -0.21120000000000008
+        }
+      ],
+      "hudPassesPointer": true,
+      "upPitch": 0.39999999999999997,
+      "upActualDirectionY": 0.3894183423086513,
+      "downActualDirectionY": -0.46177917554148384,
+      "pass": true
+    },
+    {
+      "entry": "index.html",
+      "keys": [
+        {
+          "key": "d",
+          "yaw": 0,
+          "projection": 0.21120000000000003
+        },
+        {
+          "key": "a",
+          "yaw": 0,
+          "projection": -0.21120000000000003
+        },
+        {
+          "key": "ArrowRight",
+          "yaw": 0,
+          "projection": 0.21120000000000003
+        },
+        {
+          "key": "ArrowLeft",
+          "yaw": 0,
+          "projection": -0.21120000000000003
+        },
+        {
+          "key": "w",
+          "yaw": 0,
+          "projection": 0.21119999999999803
+        },
+        {
+          "key": "s",
+          "yaw": 0,
+          "projection": -0.21119999999999803
+        },
+        {
+          "key": "d",
+          "yaw": 1.52,
+          "projection": 0.2111999999999989
+        },
+        {
+          "key": "a",
+          "yaw": 1.52,
+          "projection": -0.2111999999999989
+        },
+        {
+          "key": "ArrowRight",
+          "yaw": 1.52,
+          "projection": 0.2111999999999989
+        },
+        {
+          "key": "ArrowLeft",
+          "yaw": 1.52,
+          "projection": -0.2111999999999989
+        },
+        {
+          "key": "w",
+          "yaw": 1.52,
+          "projection": 0.21120000000000008
+        },
+        {
+          "key": "s",
+          "yaw": 1.52,
+          "projection": -0.21120000000000008
+        }
+      ],
+      "hudPassesPointer": true,
+      "upPitch": 0.16999999999999993,
+      "upActualDirectionY": 0.1691823490669959,
+      "downActualDirectionY": -0.6518337710215361,
+      "pass": true
+    }
+  ],
+  "mobile": [
+    {
+      "entry": "l01.html",
+      "stick": [
+        {
+          "sign": 1,
+          "projection": 0.18773333333333336
+        },
+        {
+          "sign": -1,
+          "projection": -0.18773333333333336
+        }
+      ],
+      "touchLookUpY": 0.7173560908995225,
+      "pass": true
+    },
+    {
+      "entry": "index.html",
+      "stick": [
+        {
+          "sign": 1,
+          "projection": 0.18773333333333334
+        },
+        {
+          "sign": -1,
+          "projection": -0.18773333333333336
+        }
+      ],
+      "touchLookUpY": 0.5396320487339692,
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

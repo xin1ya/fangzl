@@ -1,0 +1,31 @@
+{
+  "capture": "Actual Three.js/GLTFLoader rendering, Chromium/SwiftShader; not AI concept art",
+  "remote_binary_files_written": false,
+  "files": {
+    "hero.png": {
+      "sha256": "f9761aa5a2b054d93131c9f8b5621b0494d4f21e851f3495f0b04a61b6fd3687",
+      "bytes": 361467,
+      "location": "delivery-package-only/evidence/screenshots/hero.png"
+    },
+    "front.png": {
+      "sha256": "b2002ab22567863c3d3a105c3aedf7ce3fab01a4a5c50a48fe5f52ff04d32b22",
+      "bytes": 256850,
+      "location": "delivery-package-only/evidence/screenshots/front.png"
+    },
+    "eaves.png": {
+      "sha256": "59738a7018d9d988feb06333a384ed594fa113f85e2c382cd5745e9425370059",
+      "bytes": 956374,
+      "location": "delivery-package-only/evidence/screenshots/eaves.png"
+    },
+    "timber.png": {
+      "sha256": "b9914441fa5dc950780b3c6411c3ef7a342c9cbd9276f156b772a0ec3aea6079",
+      "bytes": 711880,
+      "location": "delivery-package-only/evidence/screenshots/timber.png"
+    },
+    "portal.png": {
+      "sha256": "360767e7fd63e73754e0108959233afc1d6398ff946c0bbcfe2a1801ee3afce0",
+      "bytes": 454356,
+      "location": "delivery-package-only/evidence/screenshots/portal.png"
+    }
+  }
+}

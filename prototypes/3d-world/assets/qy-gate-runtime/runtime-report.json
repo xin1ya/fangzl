@@ -1,0 +1,235 @@
+{
+  "schema": "gate-runtime-study-v1",
+  "sourceRevision": "original-gate-v0.3",
+  "sourceHashes": {
+    "part-stone-01.gltf": "3a86ae35a132d2aa9b5d5de414b14bde43454b85f780522f247ae9d6e251d60a",
+    "part-stone-02.gltf": "bf08d2a646fd6f0e8b4ad4f3e7cd706bddcba0168a60a5a7c5adfca7687bf13f",
+    "part-wood-01.gltf": "fb41a06ebe84d70df18d71001919c4addac87db95c4d7766442e397ec9ae4572",
+    "part-wood-02.gltf": "777812d3afd493db32acaafe9bac4fc175ce99bf6cd4e86d35d0814b1f3263e0",
+    "part-wood-03.gltf": "537394627f763bbe9a623e5f7e36558ddec9da6e312bab99b77ec7e9a5927339",
+    "part-roof-01.gltf": "c7ae3c6c1d63d7c25ecb920d52b2e2bf791c7437ac19d1616896e475844e8a0d",
+    "part-roof-02.gltf": "3085c63549be080cf22754e321eabd2e51539d4f074518d21ebb9f7d97908cb6",
+    "part-roof-03.gltf": "dd56aae7086dbab9e74d7cd5aeba30f75d38dbab43234310a3e6859f4dc65e65",
+    "part-roof-04.gltf": "42cce01aaba3b30a1f58d7e2127aa8536e6a97458c3b5ec3c37fb49e465b0334",
+    "part-roof-05.gltf": "320acdfcbf4441f1639e9bea5663f2112eee32ac679dca378f3b86ef26fefc67",
+    "part-metal-01.gltf": "8ac98316706583f64d3ec3ce8aa09f8ee926f952bdb1c6e3fa489ee469f31a61",
+    "part-metal-02.gltf": "b6a5eb430df4e3e42aa526725a563d1f05e969b70e526ff5c330281161045b1f",
+    "part-endgrain-01.gltf": "df4cd96e4945ce71eb7df704d8be32a68eb576ec2974913b76c83a2e5f47d8e2",
+    "part-jade-01.gltf": "36771f3fda8c32a65a00342e9ae9aea0b5675a005405ec879f5aa3c72af73d21"
+  },
+  "policy": "Keep original v0.3 unchanged; source vertices only, preserve attribute discontinuities and primitive extrema, no pruning of whole decorative components; no texture compression.",
+  "levels": {
+    "L1": {
+      "triangles": 66337,
+      "vertices": 84883,
+      "primitives": 33,
+      "requestedRatio": 0.55,
+      "actualTriangleRatio": 0.6978141041824455,
+      "errorLimitMeters": 0.02,
+      "maxSimplifierErrorMeters": 0.01997857727110386,
+      "primitiveFallbacks": 1,
+      "assembly": [
+        "l1-part-stone-01.gltf",
+        "l1-part-stone-02.gltf",
+        "l1-part-wood-01.gltf",
+        "l1-part-wood-02.gltf",
+        "l1-part-wood-03.gltf",
+        "l1-part-roof-01.gltf",
+        "l1-part-roof-02.gltf",
+        "l1-part-roof-03.gltf",
+        "l1-part-roof-04.gltf",
+        "l1-part-roof-05.gltf",
+        "l1-part-metal-01.gltf",
+        "l1-part-metal-02.gltf",
+        "l1-part-endgrain-01.gltf",
+        "l1-part-jade-01.gltf"
+      ],
+      "bytes": 4685118
+    },
+    "L2": {
+      "triangles": 50766,
+      "vertices": 73579,
+      "primitives": 33,
+      "requestedRatio": 0.25,
+      "actualTriangleRatio": 0.5340191870739712,
+      "errorLimitMeters": 0.065,
+      "maxSimplifierErrorMeters": 0.06488622725009918,
+      "primitiveFallbacks": 9,
+      "assembly": [
+        "l2-part-stone-01.gltf",
+        "l2-part-stone-02.gltf",
+        "l2-part-wood-01.gltf",
+        "l2-part-wood-02.gltf",
+        "l2-part-wood-03.gltf",
+        "l2-part-roof-01.gltf",
+        "l2-part-roof-02.gltf",
+        "l2-part-roof-03.gltf",
+        "l2-part-roof-04.gltf",
+        "l2-part-roof-05.gltf",
+        "l2-part-metal-01.gltf",
+        "l2-part-metal-02.gltf",
+        "l2-part-endgrain-01.gltf",
+        "l2-part-jade-01.gltf"
+      ],
+      "bytes": 4165775
+    },
+    "L0": {
+      "triangles": 95064,
+      "vertices": 103215,
+      "primitives": 33,
+      "assembly": [
+        "part-stone-01.gltf",
+        "part-stone-02.gltf",
+        "part-wood-01.gltf",
+        "part-wood-02.gltf",
+        "part-wood-03.gltf",
+        "part-roof-01.gltf",
+        "part-roof-02.gltf",
+        "part-roof-03.gltf",
+        "part-roof-04.gltf",
+        "part-roof-05.gltf",
+        "part-metal-01.gltf",
+        "part-metal-02.gltf",
+        "part-endgrain-01.gltf",
+        "part-jade-01.gltf"
+      ],
+      "bytes": 5549434
+    }
+  },
+  "bounds": [
+    -10.484375,
+    0,
+    -6.0234375,
+    10.484375,
+    19.740234375,
+    6.0234375
+  ],
+  "materials": 6,
+  "textureImages": 12,
+  "levelsAreProposals": true,
+  "files": {
+    "l1-part-stone-01.gltf": {
+      "bytes": 465844,
+      "sha256": "1a4eb73a1e8dba9a346f7edf6274b9732c65a268bbd5fe1a480f81e42a289481"
+    },
+    "l1-part-stone-02.gltf": {
+      "bytes": 121988,
+      "sha256": "312d9f66facac985860ea58c90e09aecfe3c9505ffcaa77d0d8840bf72d82a88"
+    },
+    "l1-part-wood-01.gltf": {
+      "bytes": 514565,
+      "sha256": "1512c11a1a148c696e05e4f73cbdda055d017140abbdefac3aefe4fb43fe525c"
+    },
+    "l1-part-wood-02.gltf": {
+      "bytes": 577901,
+      "sha256": "ffca6432d9c993e67c5d06f0b54eff5c111db91aab063e7d3d53cfe9b57d301c"
+    },
+    "l1-part-wood-03.gltf": {
+      "bytes": 233556,
+      "sha256": "19988e7cf3fa13a303f92699195db7efbcd481efa00fe008762b7e6e9d3fa58a"
+    },
+    "l1-part-roof-01.gltf": {
+      "bytes": 536637,
+      "sha256": "b60cffbf1fec27452d4628a1fd14a11168b50b2ab15566915ee818cffe875790"
+    },
+    "l1-part-roof-02.gltf": {
+      "bytes": 466166,
+      "sha256": "a76b90511007d6238c2c7d9f8eb9941deb8b1601d893d08f80edbe35dc01f706"
+    },
+    "l1-part-roof-03.gltf": {
+      "bytes": 514828,
+      "sha256": "5163ed6595194ab69f1b8e4f39815c2788843d4d7f0531315e4e4042cc947071"
+    },
+    "l1-part-roof-04.gltf": {
+      "bytes": 495551,
+      "sha256": "5bbaf9ae5ce1bd83e8b67e0d9e0b05a8e07468b5146ffc0a2b6ce64606d1578e"
+    },
+    "l1-part-roof-05.gltf": {
+      "bytes": 251534,
+      "sha256": "dab2985cae698847a11033fedf2deb768987c39b9a4680788a8038db52eb465a"
+    },
+    "l1-part-metal-01.gltf": {
+      "bytes": 200359,
+      "sha256": "69319c6c31024713be4b7cc1fce05b8ead698d60d7dcd0694be1d6593401e2be"
+    },
+    "l1-part-metal-02.gltf": {
+      "bytes": 164664,
+      "sha256": "51a320292cc1eb1d1ae03e023cccdb4bb67ba4b6f8c7da172b55aa31732a844f"
+    },
+    "l1-part-endgrain-01.gltf": {
+      "bytes": 132554,
+      "sha256": "e8166215f3fd14691cd799be17300484b9dd77efd35c9c6b57d20820c15bd613"
+    },
+    "l1-part-jade-01.gltf": {
+      "bytes": 8971,
+      "sha256": "c9445939f7c2fedfb093595e6c4baf8c7c37d6e3a1553c6e00f23bc1148c60cf"
+    },
+    "l2-part-stone-01.gltf": {
+      "bytes": 465844,
+      "sha256": "f86a593943ee4b5026d556b6fc90f132f8a124c00ed9302540b2c12fd7481273"
+    },
+    "l2-part-stone-02.gltf": {
+      "bytes": 121988,
+      "sha256": "b4ff404390a8c89cde2164fd82d0d1866da51449fcee2f946c19299a0799f835"
+    },
+    "l2-part-wood-01.gltf": {
+      "bytes": 494389,
+      "sha256": "09335dfe4190c008191cc7853027fdada5c6b1176a81e6156be40a9540dfb288"
+    },
+    "l2-part-wood-02.gltf": {
+      "bytes": 577901,
+      "sha256": "55e36b55fd45fe1b5e52547230517c9d041f4197dc19b20e22ce7cecfa665171"
+    },
+    "l2-part-wood-03.gltf": {
+      "bytes": 233556,
+      "sha256": "2cf401156ced26139b91e35436a8ae205126feb9224637ff01aa32591ce2e24f"
+    },
+    "l2-part-roof-01.gltf": {
+      "bytes": 457677,
+      "sha256": "a9e33cca4158cb05d87cfcbad642dfbe56155a0e86069c4906cec6800b8073dc"
+    },
+    "l2-part-roof-02.gltf": {
+      "bytes": 411340,
+      "sha256": "d5ec35ee29750f8de11fd6e7c2e7a6ab92395df19c3f2db54e6e4eeaa5a5f3c4"
+    },
+    "l2-part-roof-03.gltf": {
+      "bytes": 445108,
+      "sha256": "e1f7e8e96af5b81bdcaa94d606c175a7b5485db262bcb058c6cd2eccb03a8823"
+    },
+    "l2-part-roof-04.gltf": {
+      "bytes": 375284,
+      "sha256": "5d4123aa1ce03aac7f8e9a67fbf7f3d438b72f6193b687e38b979485067cb1e6"
+    },
+    "l2-part-roof-05.gltf": {
+      "bytes": 220824,
+      "sha256": "7ea65faabe9c8366f97c7f639789be31e921ba58e2bced6af7c3ea88185b0a97"
+    },
+    "l2-part-metal-01.gltf": {
+      "bytes": 146681,
+      "sha256": "05aac3866668354fd9c721413b5cd4699684bf20003c16292d681e5cdbb84a50"
+    },
+    "l2-part-metal-02.gltf": {
+      "bytes": 82914,
+      "sha256": "2c2f5a5c97b1ea576cc022039f93f232e0dfcccd72bfe6c504fae881f614a152"
+    },
+    "l2-part-endgrain-01.gltf": {
+      "bytes": 124058,
+      "sha256": "0d3ed205bb29bb3281351d28d13fc810f88668bc1c59c82fe28ac328eb66c505"
+    },
+    "l2-part-jade-01.gltf": {
+      "bytes": 8211,
+      "sha256": "8f2dc60366a6453cc84bbe5226190e03ecd5209d4d3c0876836ca93881ed6ac1"
+    },
+    "player-proxy.json": {
+      "bytes": 1504,
+      "sha256": "1a30f6034bcf35d439ff4b3dc1abb94f600e83dd9a5f0488b48ce8b68dcb69be"
+    }
+  },
+  "proxy": "player-proxy.json",
+  "limitations": [
+    "Not hardware/visual acceptance",
+    "Same texture maps and primitive count, no promise of lower draw calls or total resident memory",
+    "Simplifier error is algorithmic error, not measured Hausdorff distance",
+    "Ground player proxy only; camera/upper route integration not implemented"
+  ]
+}

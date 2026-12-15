@@ -1,0 +1,22 @@
+{
+  "policy": "one canonical working file per distinct reference; use path+SHA; no copying into replicas, evidence or new delivery packages",
+  "user_instruction": "工作空间的参考图保留一份就行，不要复制",
+  "date": "2026-10-05",
+  "gate": {
+    "path": "/home/user/山门重设/仙宗山门-造型方向.png",
+    "sha256": "46e592d1a4f7e1463370d43b33fbdffcdf0942f4fe7a72be7b66bd6081d3b50b",
+    "bytes": 3079980,
+    "location": "Arena workspace only; not a Windows project path",
+    "project_copy_created": false
+  },
+  "existing_project_references": [
+    "docs/concept-art/m1-r1/main-visual.png",
+    "docs/concept-art/m1-r1/topdown.png",
+    "docs/concept-art/m1-r1/player-view.png"
+  ],
+  "project_reference_inventory": "Three distinct M1 views, not duplicate versions. No gate concept PNG currently found in remote project. Existing files retained at original paths; no reference image transferred/deleted/renamed.",
+  "historical_archives": "Obsolete Arena release ZIPs and temporary replicas were removed after current remote text/model snapshot SHA verification and 80-test/build recovery check. One current recovery archive replaces them; no reference image binary is in that archive.",
+  "diagram": "Obsolete Arena v0.26 elevation proposal SVG removed during cleanup; its historical dimensions/constraints remain in project text. Current geometry report is authoritative for measured bounds.",
+  "maintenance_date": "2026-10-06",
+  "cleanup_record": "docs/workspace-cleanup.md"
+}

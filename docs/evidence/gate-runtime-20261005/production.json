@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "scope": "production short smoke; not performance, long route or device acceptance",
+  "entries": [
+    {
+      "entry": "gate-runtime.html",
+      "errors": [],
+      "resources": [
+        "gate-runtime.html?qa",
+        "assets/asset-report-B2C1Wedg.js",
+        "assets/gateRuntime-qdf5YpCO.js",
+        "assets/BufferGeometryUtils-DESR1t_a.js",
+        "assets/RoomEnvironment-DHL3vlkb.js",
+        "assets/three.module-BTpR9h-H.js",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf",
+        "assets/l2-part-stone-01-BboIGXs4.gltf",
+        "assets/l2-part-stone-02-BVGlGl9H.gltf",
+        "assets/l2-part-wood-01-CaejgFdN.gltf",
+        "assets/l2-part-wood-02-CsgBXgd5.gltf",
+        "assets/l2-part-wood-03-D056KxIr.gltf",
+        "assets/l2-part-roof-01-DgCiTK01.gltf",
+        "assets/l2-part-roof-02-CR7pi9ZX.gltf",
+        "assets/l2-part-roof-03-CuDVhyZS.gltf",
+        "assets/l2-part-roof-04-DhbQAGuq.gltf",
+        "assets/l2-part-roof-05-u7nPsw_p.gltf",
+        "assets/l2-part-metal-01-D5wyzxBu.gltf",
+        "assets/l2-part-metal-02-C1enxPU9.gltf",
+        "assets/l2-part-endgrain-01-CjewSKg4.gltf",
+        "assets/l2-part-jade-01-BgKdxboG.gltf",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf"
+      ]
+    },
+    {
+      "entry": "gate-tower.html",
+      "errors": [],
+      "resources": [
+        "gate-tower.html?qa",
+        "assets/asset-report-yEE_zHNp.js",
+        "assets/asset-report-B2C1Wedg.js",
+        "assets/gateTower-COZdBvyz.js",
+        "assets/BufferGeometryUtils-DESR1t_a.js",
+        "assets/RoomEnvironment-DHL3vlkb.js",
+        "assets/three.module-BTpR9h-H.js",
+        "assets/part-stone-01-CcgYca9E.gltf",
+        "assets/part-stone-02-CLv4TC7L.gltf",
+        "assets/part-wood-01-BDDAnj52.gltf",
+        "assets/part-wood-02-BKOeL5jc.gltf",
+        "assets/part-wood-03-CUPvYZ-u.gltf",
+        "assets/part-roof-01-BvacyRye.gltf",
+        "assets/part-roof-02-B4AhqJZh.gltf",
+        "assets/part-roof-03-D8Qjc-it.gltf",
+        "assets/part-roof-04-CA0Xbs_X.gltf",
+        "assets/part-roof-05-DOAfU5iU.gltf",
+        "assets/part-metal-01-CQrrRdxL.gltf",
+        "assets/part-metal-02-BX7ZzbEY.gltf",
+        "assets/part-endgrain-01-B0jtXdrN.gltf",
+        "assets/part-jade-01-BVIwLjsy.gltf"
+      ]
+    },
+    {
+      "entry": "gate-refined.html",
+      "errors": [],
+      "resources": [
+        "gate-refined.html?qa",
+        "assets/gateRefined-DYYcxJFu.js",
+        "assets/asset-report-yEE_zHNp.js",
+        "assets/asset-report-CNbttiQg.js",
+        "assets/BufferGeometryUtils-DESR1t_a.js",
+        "assets/RoomEnvironment-DHL3vlkb.js",
+        "assets/three.module-BTpR9h-H.js",
+        "assets/part-stone-UgNw85ua.gltf",
+        "assets/part-wood-a-n3Zh2g.gltf",
+        "assets/part-roof-CXK_opgx.gltf",
+        "assets/part-metal-Vw1a4yKP.gltf",
+        "assets/part-endgrain-CxXhSRQc.gltf"
+      ]
+    },
+    {
+      "entry": "gate-sample.html",
+      "errors": [],
+      "resources": [
+        "gate-sample.html?qa",
+        "assets/gate-DHlZRAcM.js",
+        "assets/BufferGeometryUtils-DESR1t_a.js",
+        "assets/RoomEnvironment-DHL3vlkb.js",
+        "assets/asset-report-CNbttiQg.js",
+        "assets/three.module-BTpR9h-H.js",
+        "assets/original-gate-ISODlbSp.gltf"
+      ]
+    },
+    {
+      "entry": "l01.html",
+      "errors": [],
+      "resources": [
+        "l01.html?qa",
+        "assets/l01-C817oCfD.js",
+        "assets/BufferGeometryUtils-DESR1t_a.js",
+        "assets/camera-collision-BJCaZAtp.js",
+        "assets/three.module-BTpR9h-H.js"
+      ]
+    },
+    {
+      "entry": "index.html",
+      "errors": [],
+      "resources": [
+        "index.html?qa",
+        "assets/legacy-B05hHtUV.js",
+        "assets/camera-collision-BJCaZAtp.js",
+        "assets/three.module-BTpR9h-H.js"
+      ]
+    }
+  ]
+}

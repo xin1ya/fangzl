@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Arena Chromium/SwiftShader AO-on/off rendering, not device acceptance",
+  "loadedAO": "production debug hook correctly absent",
+  "pixelComparison": {
+    "roi": [
+      500,
+      270,
+      1050,
+      700
+    ],
+    "changed": 124167,
+    "darkened": 124167,
+    "lighter": 0
+  },
+  "errors": [],
+  "resources": [
+    "http://127.0.0.1:5176/assets/guardian-material-D2KL1aZt.glb"
+  ]
+}

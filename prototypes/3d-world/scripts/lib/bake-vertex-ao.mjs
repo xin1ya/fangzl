@@ -1,0 +1,13 @@
+// Finite-radius, cosine-weighted hemisphere visibility sampled on the actual low-poly surface.
+// No high-poly input, no scene/floor bake. Deterministic directions, no texture-painted darkness.
+import * as T from 'three';import{MeshBVH,SAH}from'three-mesh-bvh';
+export function makeAOSampler(geometry,{samples=64,radius=.12,bias=.001}={}){
+ if(!Number.isInteger(samples)||samples<1||!Number.isFinite(radius)||!Number.isFinite(bias)||!(radius>bias&&bias>0))throw Error('Invalid AO parameters');
+ const bvh=new MeshBVH(geometry,{indirect:true,strategy:SAH,maxLeafSize:4}),ray=new T.Ray(),n=new T.Vector3(),u=new T.Vector3(),v=new T.Vector3(),axis=new T.Vector3(),dirs=[];
+ const radicalInverse=i=>{let x=0,f=.5;while(i){x+=(i&1)*f;i>>>=1;f*=.5;}return x;};
+ for(let i=0;i<samples;i++){const r=Math.sqrt((i+.5)/samples),phi=2*Math.PI*radicalInverse(i);dirs.push([r*Math.cos(phi),r*Math.sin(phi),Math.sqrt(1-r*r)]);}
+ let rays=0,hits=0;
+ const sample=(position,normal)=>{n.copy(normal).normalize();if(![n.x,n.y,n.z,position.x,position.y,position.z].every(Number.isFinite)||n.lengthSq()<.99)throw Error('AO requires a finite nonzero normal');axis.set(Math.abs(n.y)<.95?0:1,Math.abs(n.y)<.95?1:0,0);u.crossVectors(axis,n).normalize();v.crossVectors(n,u);ray.origin.copy(position).addScaledVector(n,bias);let blocked=0;for(const[x,y,z]of dirs){ray.direction.copy(u).multiplyScalar(x).addScaledVector(v,y).addScaledVector(n,z).normalize();const hit=bvh.raycastFirst(ray,T.DoubleSide,bias*.1,radius);rays++;if(hit){blocked++;hits++;}}return 1-blocked/samples;};
+ return{sample,stats:()=>({samples,radiusMeters:radius,normalBiasMeters:bias,rayNearMeters:bias*.1,rays,hits,distribution:'deterministic cosine-weighted Hammersley hemisphere',sides:'DoubleSide'})};
+}
+export function bakeVertexAO(geometry,options){const sampler=makeAOSampler(geometry,options),p=geometry.attributes.position,n=geometry.attributes.normal,values=new Float32Array(p.count),point=new T.Vector3(),normal=new T.Vector3();let sum=0,min=1,max=0,occludedVertices=0;for(let i=0;i<p.count;i++){const a=sampler.sample(point.fromBufferAttribute(p,i),normal.fromBufferAttribute(n,i));values[i]=a;sum+=a;min=Math.min(min,a);max=Math.max(max,a);if(a<1)occludedVertices++;}return{values,report:{...sampler.stats(),vertices:p.count,min,max,mean:sum/p.count,occludedVertices,method:'Actual source-surface vertex rays, barycentrically interpolated into atlas R; not per-texel ray tracing',limits:['Finite 12cm radius and 1mm origin bias can miss fine occlusion.','64 rays per geometric vertex; vertex interpolation can soften narrow creases.','Statue self-occlusion only. No niche, floor, other statue, or high-poly geometry.']}};}

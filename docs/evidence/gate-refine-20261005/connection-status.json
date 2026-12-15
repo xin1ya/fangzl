@@ -1,0 +1,7 @@
+{
+  "status": "missing_active_MCP_connection",
+  "remote_read_completed": false,
+  "remote_files_written": 0,
+  "project_host_commands": 0,
+  "required_before_sync": "User provides a working MCP endpoint, then fresh reads/diff/SHA guards; never replay earlier sync scripts"
+}

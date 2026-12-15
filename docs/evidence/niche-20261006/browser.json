@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "scope": "Arena Chromium/SwiftShader, no hardware FPS claim",
+  "actualImport": {
+    "originalGateTriangles": 95064,
+    "variantGateTriangles": 95328,
+    "pairTriangles": 129408,
+    "bounds": [
+      [
+        -8.128623282909393,
+        0.7001952886581417,
+        3.7400086426734926,
+        -7.142313635349273,
+        2.3867509365081787,
+        4.799157609939575
+      ],
+      [
+        7.142313635349273,
+        0.7001952886581417,
+        3.7400086426734926,
+        8.128623282909393,
+        2.3867509365081787,
+        4.799157609939575
+      ]
+    ],
+    "state": {
+      "mode": "niche",
+      "view": "east",
+      "originalVisible": false,
+      "variantVisible": true,
+      "transparent": false
+    },
+    "seatHeights": [
+      0.7001953125,
+      0.7001953125
+    ]
+  },
+  "views": 4,
+  "modes": 2,
+  "errors": []
+}

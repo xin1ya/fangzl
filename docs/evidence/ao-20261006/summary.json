@@ -1,0 +1,24 @@
+{
+  "revision": "0.35",
+  "status": "LOCAL_ONLY_NOT_REMOTE_SYNCED",
+  "tests": {
+    "passed": 107,
+    "failed": 0
+  },
+  "materialFormat": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "info": "NPOT dimensions"
+  },
+  "buildEntries": 8,
+  "productionSmokeEntries": [
+    "guardian-study.html",
+    "guardian-assembly.html"
+  ],
+  "aoToggleDevAndProduction": "PASS",
+  "sameGeometryAsLocal034": true,
+  "remoteOperations": 0,
+  "finalArtAcceptance": false,
+  "hardwareAcceptance": "DEFERRED"
+}

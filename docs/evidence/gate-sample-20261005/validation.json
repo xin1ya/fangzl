@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-05",
+  "status": "original_study_subchecks_pass_with_known_tangent_warnings_not_formal_asset_acceptance",
+  "environment": "Arena isolated Linux; Node20.20.2, Three0.180.0, Vite6.4.3, Playwright1.63.0/Chromium/SwiftShader, Python3.13.14/Pillow12.3.0/NumPy2.3.5; no host commands",
+  "unit_tests": {
+    "passed": 45,
+    "failed": 0,
+    "skipped": 0
+  },
+  "continuous_schema_audit": {
+    "field_names_match_canonical_layout": true,
+    "side_samples": 462,
+    "bridge_water_assertions": 18,
+    "closed_building_assertions": 16170
+  },
+  "import": {
+    "gltf": "PASS",
+    "glb": "PASS",
+    "portal_clear_rays_each": 798,
+    "ray_positive_controls": true,
+    "degenerate_triangles": 0,
+    "matching_geometry_attributes": true
+  },
+  "validator": {
+    "version": "2.0.0-dev.3.10",
+    "errors_each": 0,
+    "warnings_each": 23,
+    "infos_each": 1,
+    "unresolved": "Runtime-generated tangent space; no explicit TANGENT attribute"
+  },
+  "production_smoke": "PASS three entries; no debug probes; gate file not requested by legacy/l01",
+  "production_chunk_note": "New third input changes shared chunks; 544.03kB Three chunk warning retained; not byte-identical to v0.23",
+  "rebuild_repeat_sha_identical": true,
+  "unchanged_runtime_inputs": {
+    "prototypes/3d-world/src/main.js": "7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597",
+    "prototypes/3d-world/src/l01-main.js": "acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180",
+    "prototypes/3d-world/src/l01-model.js": "2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/l01-scene.js": "1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/camera-controls.js": "e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab",
+    "prototypes/3d-world/src/camera-collision.js": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/frame-metrics.js": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/index.html": "c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348",
+    "prototypes/3d-world/l01.html": "75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb",
+    "prototypes/3d-world/package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703",
+    "docs/m1-layout/layout.json": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00"
+  },
+  "production_artifacts": {
+    "l01.html": "8c257e09b87659d876d42c28f590dfefb8276fa633cb93a56abc942caadfeb52",
+    "gate-sample.html": "d57b7cfe5d7258afc99dbc4bb579025ab646bd40bc1fa10340eae68437fd1035",
+    "index.html": "8dadcead5cf1c0b97a80e9b49a4b040616ec9eadd9f76dff0257dc036f275903",
+    "assets/original-gate-ISODlbSp.gltf": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b",
+    "assets/legacy-Df0QUaA2.js": "d3fc3297bec5279f6cfe8bd9b19c57b321659217c24e2d009fd55c6a12d1bffb",
+    "assets/l01-utft56q1.js": "d329fe5b6cc550d533f983307df2310326df8ef9369fa9ace29d0cf954b32f07",
+    "assets/BufferGeometryUtils-vbZ9Amex.js": "30a1c9798aae9372111ba6cc14a9fc2e55c9f3df2d7220c2d5308db34e49ffaf",
+    "assets/camera-collision-B5wC7kZm.js": "f20db44192050ca0cec4a56db6eda931824effe3815093258223e56f9d3e142f",
+    "assets/three.module-BZGlLPOM.js": "2cdaa6eb756f090c6f9eb518a8f228eb5592b508060db44a74d534cd63661eac",
+    "assets/gate-Vdm9J2wb.js": "49a5c72913181400fede0a34fd1458329d776bfb9eda5e5cb51822ab6380965e"
+  },
+  "not_done": [
+    "main map replacement/player-camera collision integration",
+    "full browser journeys rerun this round",
+    "final cinematic art/LOD/compression/explicit tangents",
+    "device FPS/heat/memory/perceived feel",
+    "procurement or legal clearance certification"
+  ],
+  "screenshots": "Five original PNG captures in delivery package; hashes archived, not binary-written to remote host",
+  "source_and_asset_sha256": {
+    "prototypes/3d-world/gate-sample.html": "e51360f3687926f46711017450e845b3de09fbebab7d958dc721bea58fae675d",
+    "prototypes/3d-world/vite.config.js": "09637af76bedd6b566349c579e0d5f8358e0ed350be8fadfdda0a04dc83f8bc8",
+    "prototypes/3d-world/package.json": "5a00c78e22bc74a2f7eb1afdba54ea1a22c2d4aba0d7a8df255cf1fbda2c84a6",
+    "prototypes/3d-world/scripts/generate-gate-textures.py": "d2e0fa1530efbd4ec03e62c1a6bf66710b059cc014358512b2aeeca6f7691abd",
+    "prototypes/3d-world/scripts/build-gate-asset.mjs": "dc2b709b506876d6fb1698cbd331c9dd2a5fb27ea57e494aa7566353e7287c70",
+    "prototypes/3d-world/scripts/gate-sample-smoke.cjs": "4f014bd0183f95d0300989e2b22cadcba85a170ccd9a98bed4e750ce029f544a",
+    "prototypes/3d-world/scripts/validate-gate.cjs": "91adbb17e2116ae6d07833b6b7e799fdc225088ae58b6add7233f641fb22f5f4",
+    "prototypes/3d-world/src/gate-sample.js": "fa3f2952a221a4ad319a9db28fa2fbffad5663118e193a068867bc080750c274",
+    "prototypes/3d-world/test/gate-asset.test.js": "9c5e7d4541fa1a3e120760de4e0524b167ff52db5451510a47785bb30a30f220",
+    "prototypes/3d-world/test/l01-continuous.test.js": "21b1aefa7641e5aa8c59ecec1b84957dcef73b3965263c29a741fc48e58a30bf",
+    "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf": "71e7523fff0d4116a0c35dd211fdae1a3af59ab40f6296ca4a2e7f9b53b9685b",
+    "prototypes/3d-world/assets/qy-gate-v01/asset-report.json": "55f40af7bf11eb491de9320b58b8b31a8a1c240931e5e37d632ef3e4872596b6"
+  }
+}

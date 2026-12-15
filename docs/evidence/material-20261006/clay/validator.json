@@ -1,0 +1,470 @@
+{
+  "part-guardian-01.gltf": {
+    "uri": "part-guardian-01.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.343Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 34530
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 32082
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30732
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 9000,
+      "totalTriangleCount": 16224,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "part-guardian-02.gltf": {
+    "uri": "part-guardian-02.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.387Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30558
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30690
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30792
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 8999,
+      "totalTriangleCount": 15340,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "part-guardian-03.gltf": {
+    "uri": "part-guardian-03.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.409Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 31140
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30882
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 30144
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 8999,
+      "totalTriangleCount": 15361,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "part-guardian-04.gltf": {
+    "uri": "part-guardian-04.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.428Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 29238
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 29712
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 31188
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 35988
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 8999,
+      "totalTriangleCount": 15023,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "part-guardian-05.gltf": {
+    "uri": "part-guardian-05.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.439Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 32622
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 36000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 8616
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 10440
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 10440
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 3558
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4068
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4068
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 2,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 4209,
+      "totalTriangleCount": 7466,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  },
+  "guardian-study.glb": {
+    "uri": "guardian-study.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T18:07:33.488Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original guardian volume and relief form study; not final sculpture",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 1381444
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 2,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 15,
+      "totalVertexCount": 40206,
+      "totalTriangleCount": 69414,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

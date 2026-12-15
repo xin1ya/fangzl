@@ -1,0 +1,49 @@
+{
+  "location": "Arena current-work/evidence/fusion-20261006 (assembly views in assembly subfolder); actual renders, not reference copies; not copied to host or recovery ZIP",
+  "files": {
+    "hero.png": {
+      "bytes": 213490,
+      "sha256": "d0906b3fe0d407fe59ac10526255feab832c3fd4df5eb0859f8f31bcf46cf5e2"
+    },
+    "front.png": {
+      "bytes": 214086,
+      "sha256": "de7bd033ebdbc1a5f95323c8582c49aa3ea03ad92d2910fb9d254f7753191483"
+    },
+    "side.png": {
+      "bytes": 199523,
+      "sha256": "b14340b4a00327eb8e425248e50f11bb0d61bbbd010972cec1a045b40ebb1791"
+    },
+    "head.png": {
+      "bytes": 329461,
+      "sha256": "d0f112f93f382d6454e279f21971379f8d19f27c769befa6715691a3fa63fc0f"
+    },
+    "back.png": {
+      "bytes": 181918,
+      "sha256": "19e47d6c2bbd8b1e35c8381c47c4c6145c8a24d11c92bf3be399db7f933588c7"
+    },
+    "mount.png": {
+      "bytes": 866349,
+      "sha256": "eb5a35db60ed0eb295879ff6bc9ad5f9eff7b4a7192603401868a19d98f7ca9a"
+    },
+    "assembly/east.png": {
+      "bytes": 901298,
+      "sha256": "faa39cd74f6f20484362b3b43ecd12bc7d551f84ac0df741fe8a87add58027b9"
+    },
+    "assembly/west.png": {
+      "bytes": 872684,
+      "sha256": "3facf30adcc1f7766780c00895251014d61d167b65ae6af21a9fd99f737c2a64"
+    },
+    "assembly/pair.png": {
+      "bytes": 650109,
+      "sha256": "dc0b75be994e98d8ea1dcbb174d5a74c95927faf79b18f5090213bd80d0094a2"
+    },
+    "assembly/whole.png": {
+      "bytes": 550266,
+      "sha256": "f9d8931ba8f68cc366936c306ebbb41b8e97647bb2dc5dce66e97d37ba48e714"
+    },
+    "assembly/original-east.png": {
+      "bytes": 887347,
+      "sha256": "e376b36253a9c433762408739f752f63181d1b4ffead657b7f916192cbdc0f57"
+    }
+  }
+}

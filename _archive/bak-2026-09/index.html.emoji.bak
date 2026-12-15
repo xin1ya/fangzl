@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>凡人修仙录 · 放置修仙</title>
+<link rel="icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="bg"></div>
+<div id="bgMask"></div>
+<div id="floatLayer"></div>
+<div id="toastBox"></div>
+
+<!-- ============ 创建角色 ============ -->
+<div id="createScreen" class="screen">
+  <div class="create-box">
+    <div class="create-title">凡 人 修 仙 录</div>
+    <div class="create-sub">一介凡人，亦可问道长生</div>
+
+    <div class="create-row">
+      <label>道号</label>
+      <input id="inName" maxlength="8" placeholder="请输入道号" />
+      <button id="btnRerollName" class="btn small">随机</button>
+    </div>
+
+    <div class="create-group">
+      <div class="cg-title">灵根 <span class="hint">（决定修炼速度）</span>
+        <button id="btnRollRoot" class="btn tiny">免费重抽</button>
+      </div>
+      <div id="rootList" class="chip-list"></div>
+    </div>
+
+    <div class="create-group">
+      <div class="cg-title">体质 <span class="hint">（决定肉身与战斗天赋）</span>
+        <button id="btnRollBody" class="btn tiny">免费重抽</button>
+      </div>
+      <div id="bodyList" class="chip-list"></div>
+    </div>
+
+    <div class="create-group">
+      <div class="cg-title">出身 <span class="hint">（决定初始资源与气运）</span></div>
+      <div id="bgList" class="chip-list"></div>
+    </div>
+
+    <div class="create-btns">
+      <button id="btnStart" class="btn primary big">开 启 仙 途</button>
+      <button id="btnContinue" class="btn big" style="display:none">继 续 上 次 修 行</button>
+    </div>
+    <div class="create-tip">提示：全自动挂机修炼，离线也会继续积累修为与灵石。</div>
+  </div>
+</div>
+
+<!-- ============ 主界面 ============ -->
+<div id="app" style="display:none">
+  <header id="topbar">
+    <div class="tb-left">
+      <div class="hero-avatar"><img src="assets/hero.png" alt="" /></div>
+      <div class="tb-info">
+        <div class="tb-line1">
+          <span id="tbName">—</span>
+          <span id="tbRealm" class="realm-tag">炼气初期</span>
+          <span id="tbTitle" class="title-tag">初入仙途</span>
+        </div>
+        <div class="bar hp"><div id="barHp" class="bar-fill"></div><span id="txtHp">0/0</span></div>
+        <div class="bar mp"><div id="barMp" class="bar-fill"></div><span id="txtMp">0/0</span></div>
+        <div class="bar exp"><div id="barExp" class="bar-fill"></div><span id="txtExp">0/0</span></div>
+      </div>
+    </div>
+    <div class="tb-right">
+      <div class="res"><span class="ico">💠</span><span id="tbStone">0</span><i>灵石</i></div>
+      <div class="res"><span class="ico">⚔️</span><span id="tbPower">0</span><i>战力</i></div>
+      <div class="res"><span class="ico">🔮</span><span id="tbRate">0</span><i>修为/秒</i></div>
+      <div class="res"><span class="ico">📜</span><span id="tbContrib">0</span><i>贡献</i></div>
+      <div class="res"><span class="ico">☯️</span><span id="tbFate">0</span><i>天命</i></div>
+      <div class="res"><span class="ico">⏱</span><span id="tbTime">00:00</span><i>在线</i></div>
+    </div>
+  </header>
+
+  <div id="bodyWrap">
+    <aside id="sidebar">
+      <div class="side-block">
+        <div class="side-title">人物</div>
+        <div id="sideInfo" class="side-info"></div>
+      </div>
+      <div class="side-block">
+        <div class="side-title">装备</div>
+        <div id="sideEquip" class="equip-grid"></div>
+      </div>
+      <div class="side-block">
+        <div class="side-title">状态</div>
+        <div id="sideBuff" class="side-buff"></div>
+      </div>
+      <div class="side-block">
+        <div class="side-title">快捷</div>
+        <div class="quick">
+          <button class="btn tiny" data-a="powerdetail">战力明细</button>
+          <button class="btn tiny" data-a="meditate">打坐（20秒×1.5倍）</button>
+          <button class="btn tiny" data-a="sign">每日签到</button>
+          <button class="btn tiny" data-a="harvestAll">灵田一键收获</button>
+          <button class="btn tiny" data-a="sellJunk">一键清理材料</button>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <nav id="tabs"></nav>
+      <div id="panel"></div>
+    </main>
+  </div>
+
+  <footer id="logwrap">
+    <button id="btnClearLog" class="btn tiny">清空日志</button>
+    <div id="logFilter" class="log-filter">
+      <button class="btn tiny" data-a="logfilter" data-v="">全部</button>
+      <button class="btn tiny" data-a="logfilter" data-v="kill">战斗</button>
+      <button class="btn tiny" data-a="logfilter" data-v="good">突破</button>
+      <button class="btn tiny" data-a="logfilter" data-v="item">物品</button>
+      <button class="btn tiny" data-a="logfilter" data-v="gold">机缘</button>
+    </div>
+    <div id="logBox"></div>
+  </footer>
+</div>
+
+<div id="modalWrap" style="display:none">
+  <div id="modalBox"></div>
+</div>
+
+<script src="js/util.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/core.js"></script>
+<script src="js/items.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/world.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

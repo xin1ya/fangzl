@@ -1,0 +1,39 @@
+{
+  "source": "Eight native-RAF Chromium/SwiftShader screenshots from this round, including three freshly rendered v0.1 comparisons",
+  "location": "delivery-package-only/evidence/screenshots",
+  "remote_archived": false,
+  "files": {
+    "hero.png": {
+      "sha256": "6fa005cbe10b551c19dbce078815eb7e53d0014dd6e2d8105b78ba3ebc3b998f",
+      "bytes": 348916
+    },
+    "front.png": {
+      "sha256": "62adb65833aca990562f895fee7e826f501e97b6bc2df39669eeb75971228fbf",
+      "bytes": 264090
+    },
+    "eaves.png": {
+      "sha256": "f9ddf6c6ce1b3b1edc21a34354ff591dd366dab475073a20466da1af69d99808",
+      "bytes": 812664
+    },
+    "timber.png": {
+      "sha256": "e6128c1429db5841e58939e3c51451e4803790b3aecbbe23e8b86d3c30a1314e",
+      "bytes": 592258
+    },
+    "portal.png": {
+      "sha256": "1c59101e76b7a715afd041526e50e5e4f54f66be4ea459fc55413354fe5a7867",
+      "bytes": 437929
+    },
+    "before-hero.png": {
+      "sha256": "605d49de5372f5c3f98d9547abef836a60b36e7af5dc5004d2086f5d4bb9111f",
+      "bytes": 367649
+    },
+    "before-timber.png": {
+      "sha256": "4af36394f4a8548b5f7979e82d059a736227a80fb2d1cc9ab4b01c1e45609137",
+      "bytes": 718418
+    },
+    "before-eaves.png": {
+      "sha256": "41eb821132a308986a4d69c232409e3bcf7ef184cd70735ce4073f73696bec6f",
+      "bytes": 952129
+    }
+  }
+}

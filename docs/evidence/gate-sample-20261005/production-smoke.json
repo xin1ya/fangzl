@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "clock": "native RAF; short smoke only, no device/FPS acceptance",
+  "pages": [
+    {
+      "entry": "gate-sample.html",
+      "errors": [],
+      "resources": [
+        "gate-sample.html",
+        "assets/BufferGeometryUtils-vbZ9Amex.js",
+        "assets/gate-Vdm9J2wb.js",
+        "assets/three.module-BZGlLPOM.js",
+        "assets/original-gate-ISODlbSp.gltf"
+      ],
+      "loaded": "GLTF 实际导入完成 · 单位 m / Y向上"
+    },
+    {
+      "entry": "l01.html",
+      "errors": [],
+      "resources": [
+        "l01.html",
+        "assets/l01-utft56q1.js",
+        "assets/camera-collision-B5wC7kZm.js",
+        "assets/BufferGeometryUtils-vbZ9Amex.js",
+        "assets/three.module-BZGlLPOM.js"
+      ],
+      "before": "0.0, 23.36, -20.0",
+      "after": "-0.3, 23.36, -20.0"
+    },
+    {
+      "entry": "index.html",
+      "errors": [],
+      "resources": [
+        "index.html",
+        "assets/legacy-Df0QUaA2.js",
+        "assets/camera-collision-B5wC7kZm.js",
+        "assets/three.module-BZGlLPOM.js"
+      ]
+    }
+  ]
+}

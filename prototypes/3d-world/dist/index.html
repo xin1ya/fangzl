@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#102018" />
+  <title>凡人修仙录 · 3D 世界灰盒原型</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Microsoft YaHei", system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #101a18; }
+    #view { position: fixed; inset: 0; }
+    #view canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    .hud { position: fixed; z-index: 5; color: #f5f0dc; text-shadow: 0 2px 8px #06100dcc; pointer-events: none; }
+    .top-left { top: 16px; left: 16px; max-width: min(390px, calc(100vw - 32px)); }
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: .08em; color: #f4d58b; }
+    .sub { margin-top: 5px; font-size: 12px; color: #d0dccb; }
+    .glass { margin-top: 10px; padding: 11px 13px; border: 1px solid #d5c18b4f; border-radius: 12px; background: #07130f9c; backdrop-filter: blur(10px); }
+    .line { display: flex; justify-content: space-between; gap: 18px; margin: 4px 0; font-size: 12px; }
+    .line b { color: #f2d797; font-weight: 650; }
+    .top-right { top: 16px; right: 16px; display: flex; gap: 8px; }
+    .pill { padding: 8px 11px; border-radius: 999px; background: #07130f9c; border: 1px solid #d5c18b4f; font-size: 12px; }
+    .help { left: 50%; bottom: 16px; transform: translateX(-50%); padding: 9px 14px; border: 1px solid #d5c18b4f; border-radius: 999px; background: #07130f9c; font-size: 12px; white-space: nowrap; }
+    #toast { position: fixed; z-index: 9; left: 50%; top: 21%; transform: translate(-50%, -8px); opacity: 0; padding: 12px 18px; background: #102018ed; border: 1px solid #d4b86e; border-radius: 10px; color: #ffe4a6; transition: opacity .2s, transform .2s; pointer-events: none; }
+    #toast.show { opacity: 1; transform: translate(-50%, 0); }
+    #joystick { display: none; position: fixed; z-index: 8; left: 22px; bottom: 32px; width: 122px; height: 122px; border-radius: 50%; border: 1px solid #ffffff55; background: #08100c66; touch-action: none; }
+    #stick { position: absolute; left: 37px; top: 37px; width: 48px; height: 48px; border-radius: 50%; background: #e4d5a6aa; border: 1px solid #fff9; box-shadow: 0 3px 14px #0007; }
+    #interact { display: none; position: fixed; z-index: 8; right: 25px; bottom: 52px; width: 68px; height: 68px; border: 1px solid #f3dc9d99; border-radius: 50%; background: #273a2cdd; color: #ffe8af; font-size: 14px; font-weight: 700; touch-action: manipulation; }
+    .reticle { position: fixed; z-index: 3; left: 50%; top: 50%; width: 7px; height: 7px; transform: translate(-50%,-50%); border-radius: 50%; background: #fff9d8cc; box-shadow: 0 0 8px #fff; pointer-events: none; }
+    .badge { display: inline-block; padding: 2px 7px; margin-left: 5px; border-radius: 999px; background: #82a77a33; color: #bbd8a8; font-size: 10px; }
+    @media (max-width: 760px), (pointer: coarse) {
+      .top-left { top: 10px; left: 10px; max-width: calc(100vw - 20px); }
+      .top-right { top: auto; right: 10px; bottom: 118px; flex-direction: column; align-items: flex-end; }
+      .help { bottom: 10px; max-width: calc(100vw - 150px); white-space: normal; text-align: center; font-size: 11px; }
+      #joystick, #interact { display: block; }
+      .glass { padding: 8px 10px; }
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-DnrW1hb_.js"></script>
+</head>
+<body>
+  <main id="view" aria-label="3D 修仙世界灰盒场景"></main>
+  <div class="reticle"></div>
+  <section class="hud top-left">
+    <div class="brand">凡人修仙录 <span class="badge">3D 灰盒原型</span></div>
+    <div class="sub">青云宗外门 · 雾隐山谷</div>
+    <div class="glass">
+      <div class="line"><span>时辰</span><b id="clock">卯时 · 06:00</b></div>
+      <div class="line"><span>灵草采集</span><b id="herbs">0</b></div>
+      <div class="line"><span>行程</span><b id="journey">沿石阶出门</b></div>
+      <div class="line"><span>附近生灵</span><b id="wildlife">—</b></div>
+      <div class="line"><span>当前感知</span><b id="ai-state">巡山弟子：巡逻</b></div>
+      <div class="line"><span>帧率</span><b id="fps">—</b></div>
+    </div>
+  </section>
+  <div class="hud top-right">
+    <span class="pill">WebGL 3D · 本地单机</span>
+    <span class="pill" id="quality">质量：自动</span>
+  </div>
+  <div class="hud help">WASD 移动 · Shift 疾行 · 拖动鼠标转向 · E 采集/交互 · 溪流需走木桥 · 触屏左摇杆</div>
+  <div id="toast" role="status"></div>
+  <div id="joystick" aria-label="移动摇杆"><div id="stick"></div></div>
+  <button id="interact" type="button" aria-label="采集或交互">交互</button>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "source": "new actual Three.js imports in headless Chromium/SwiftShader, not AI renders",
+  "images": {
+    "hero.png": {
+      "sha256": "c286db62d96195760ccfa13af46ef1ecddcd972e4bc2ae6a5cf5c793cf8a878e",
+      "bytes": 310660
+    },
+    "front.png": {
+      "sha256": "eaf6c479fbcd1d696eaa33edf6badffa33baba900195dff7e814513225ebbbde",
+      "bytes": 257995
+    },
+    "eaves.png": {
+      "sha256": "92b02cf5707c0b5eda22477536cade16c3a58da760e771f83e171435c8d49e39",
+      "bytes": 591262
+    },
+    "timber.png": {
+      "sha256": "1eb819a12d86a7b0711cdd9f476b9514296873c2fe5627d3ef1a05cea629f9c3",
+      "bytes": 635789
+    },
+    "portal.png": {
+      "sha256": "4d50d949909ef1df4fbec90bc9bb5782f0dc6645b98cb6357e322fe8a9033e34",
+      "bytes": 503917
+    },
+    "player.png": {
+      "sha256": "63d4b9a0785e5798a002ef5ef80d2a677b5b4abc88239aff5357b1082e3a4c34",
+      "bytes": 329807
+    },
+    "back.png": {
+      "sha256": "48bc09e6c0400fb16a01167e558c7d074d05aee01e65de9be5443dfd8acdd984",
+      "bytes": 373025
+    },
+    "before-hero.png": {
+      "sha256": "90be735bb6c27aa903d77749475a8849b7884dc529e868fd9f14f8855eb6be52",
+      "bytes": 245433
+    },
+    "before-front.png": {
+      "sha256": "0af538801c1f81fd3c41a5c7ccee4add042eaf80ba19e312da9e58049131f516",
+      "bytes": 195638
+    }
+  },
+  "comparison": "before-hero/front use old v0.2, same camera/lighting; other old views not captured"
+}

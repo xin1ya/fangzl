@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "modelSHA256": "4fd268fca68a23a150f062cb8aa7fe0b0b29d589b1d5cfb20ee895a4db6e4db2",
+  "topology": {
+    "positionWeldPrecisionMeters": 1e-06,
+    "vertices": 34709,
+    "faces": 69414,
+    "edges": 104121,
+    "components": 1,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "inconsistentWindingEdges": 0,
+    "nonManifoldVertices": 0,
+    "degenerateIndexTriangles": 0,
+    "duplicateTriangles": 0,
+    "eulerCharacteristic": 2,
+    "signedVolumeM3": 0.6226868985566928
+  },
+  "independentExportCheck": "decoded from 5 exported glTF components and checked by guardian-study.test.js; test log and code included",
+  "sliverEdgeFlips": 8,
+  "microEdgeCollapses": 0,
+  "facesDeletedAtExport": 0,
+  "limitations": "position-welded checks, not self-intersection, production UV/edge-flow, printing or structural certification"
+}

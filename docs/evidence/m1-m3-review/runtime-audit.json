@@ -1,0 +1,45 @@
+{
+  "threeRevision": "180",
+  "stoneCount": 130,
+  "invalidPosition": 130,
+  "invalidWorldMatrix": 130,
+  "invalidMaterial": 130,
+  "firstStone": {
+    "position": [
+      "undefined",
+      "undefined",
+      "0"
+    ],
+    "material": [
+      -0.3578116872347891,
+      0.029593561123412396,
+      -39
+    ]
+  },
+  "animalStableIds": [
+    null,
+    null,
+    null
+  ],
+  "npcStableId": null,
+  "fpsReproduction": {
+    "rawFrameIntervalMs": 100,
+    "actualFPS": 10,
+    "hud": "20 FPS"
+  },
+  "cameraTest": {
+    "playerXZ": [
+      -11,
+      -63
+    ],
+    "playerBlocked": false,
+    "cameraPosition": [
+      -10.999999999998971,
+      6.155474589280364,
+      -71.49999999999933
+    ],
+    "insideBuildings": [
+      "wooden-hall"
+    ]
+  }
+}

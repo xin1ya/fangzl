@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "same Node/Three/Mikk environment",
+  "files": {
+    "recess-part-stone-01.gltf": "3f0a01bb1c9722864ea9622d7e46c7bcdf03f68e4ae58e57de3f314fe752625f",
+    "recess-part-stone-02.gltf": "57d7ddd84d6119cec56fa6f2212f11560d06a985f35282e569c56efc6492bcc5",
+    "niche-construction.gltf": "c30b6118d5252d528d0468a6c6ead39d0ec69b6e94b39fdf5b3afa0f57d6acee",
+    "assembly-report.json": "b5edd87ce70715cf456dee5fc5640c9adae4d3326c413c2076da1f9b6edfecd7"
+  }
+}

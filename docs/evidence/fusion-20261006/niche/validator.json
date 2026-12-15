@@ -1,0 +1,377 @@
+{
+  "recess-part-stone-01.gltf": {
+    "uri": "recess-part-stone-01.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T17:17:08.063Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Arena original parametric gate study v0.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 21030
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/5",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 22860
+        },
+        {
+          "pointer": "/buffers/6",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/7",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/8",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/9",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28000
+        },
+        {
+          "pointer": "/buffers/10",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 28530
+        },
+        {
+          "pointer": "/buffers/11",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 27984
+        },
+        {
+          "pointer": "/buffers/12",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 27984
+        },
+        {
+          "pointer": "/buffers/13",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 27984
+        },
+        {
+          "pointer": "/buffers/14",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 27984
+        },
+        {
+          "pointer": "/images/0",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/1",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/2",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 128,
+            "height": 128,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": true,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 10498,
+      "totalTriangleCount": 12070,
+      "maxUVs": 1,
+      "maxInfluences": 0,
+      "maxAttributes": 4
+    }
+  },
+  "recess-part-stone-02.gltf": {
+    "uri": "recess-part-stone-02.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T17:17:08.076Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Arena original parametric gate study v0.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 1260
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4448
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4448
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4448
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 4448
+        },
+        {
+          "pointer": "/images/0",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/1",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/2",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 128,
+            "height": 128,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": true,
+      "hasDefaultScene": true,
+      "drawCallCount": 1,
+      "totalVertexCount": 556,
+      "totalTriangleCount": 210,
+      "maxUVs": 1,
+      "maxInfluences": 0,
+      "maxAttributes": 4
+    }
+  },
+  "niche-construction.gltf": {
+    "uri": "niche-construction.gltf",
+    "mimeType": "model/gltf+json",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-10-05T17:17:08.086Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "Original niche ring/back/reveal construction, no original overwrite",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 12672
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 12672
+        },
+        {
+          "pointer": "/buffers/2",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 8448
+        },
+        {
+          "pointer": "/buffers/3",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 16896
+        },
+        {
+          "pointer": "/buffers/4",
+          "mimeType": "application/gltf-buffer",
+          "storage": "data-uri",
+          "byteLength": 2112
+        },
+        {
+          "pointer": "/images/0",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/1",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 256,
+            "height": 256,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        },
+        {
+          "pointer": "/images/2",
+          "mimeType": "image/png",
+          "storage": "data-uri",
+          "image": {
+            "width": 128,
+            "height": 128,
+            "format": "rgb",
+            "primaries": "srgb",
+            "transfer": "srgb",
+            "bits": 8
+          }
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 1,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": true,
+      "hasDefaultScene": true,
+      "drawCallCount": 1,
+      "totalVertexCount": 1056,
+      "totalTriangleCount": 352,
+      "maxUVs": 1,
+      "maxInfluences": 0,
+      "maxAttributes": 4
+    }
+  }
+}

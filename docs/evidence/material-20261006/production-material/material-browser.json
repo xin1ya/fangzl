@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "actual browser texture import/toggle, not device or final-art acceptance",
+  "errors": [],
+  "stoneViews": 3,
+  "materialSwitches": 2
+}

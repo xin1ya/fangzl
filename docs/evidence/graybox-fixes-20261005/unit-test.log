@@ -1,0 +1,95 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 test
+> node --test
+
+TAP version 13
+# Subtest: 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+ok 1 - 100ms raw frames report 10 FPS, not the clamped simulation floor of 20
+  ---
+  duration_ms: 1.750395
+  ...
+# Subtest: 60Hz, genuine foreground stalls and resets retain honest raw timing
+ok 2 - 60Hz, genuine foreground stalls and resets retain honest raw timing
+  ---
+  duration_ms: 0.422974
+  ...
+# Subtest: nonfinite or nonpositive frame intervals do not contaminate samples
+ok 3 - nonfinite or nonpositive frame intervals do not contaminate samples
+  ---
+  duration_ms: 0.207816
+  ...
+# Subtest: unobstructed camera boom preserves desired position and inputs
+ok 4 - unobstructed camera boom preserves desired position and inputs
+  ---
+  duration_ms: 1.003742
+  ...
+# Subtest: camera clips before expanded wall even if desired camera is inside it
+ok 5 - camera clips before expanded wall even if desired camera is inside it
+  ---
+  duration_ms: 0.278284
+  ...
+# Subtest: smoothing through a wall is clamped again at the resulting candidate
+ok 6 - smoothing through a wall is clamped again at the resulting candidate
+  ---
+  duration_ms: 1.081997
+  ...
+# Subtest: gate opening remains open between columns and under the lintel
+ok 7 - gate opening remains open between columns and under the lintel
+  ---
+  duration_ms: 0.235565
+  ...
+# Subtest: terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+ok 8 - terrain heightfield stops boom before a hill; enclosed anchor has safe overhead fallback
+  ---
+  duration_ms: 0.232564
+  ...
+# Subtest: obstacle collection ignores marked terrain and dynamic actor roots
+ok 9 - obstacle collection ignores marked terrain and dynamic actor roots
+  ---
+  duration_ms: 2.346365
+  ...
+# Subtest: open ground supports diagonal movement and keeps the player inside bounds
+ok 10 - open ground supports diagonal movement and keeps the player inside bounds
+  ---
+  duration_ms: 1.879231
+  ...
+# Subtest: building boxes stop movement and allow sliding along the footprint
+ok 11 - building boxes stop movement and allow sliding along the footprint
+  ---
+  duration_ms: 0.244032
+  ...
+# Subtest: tree and rock circles keep a player-sized clearance
+ok 12 - tree and rock circles keep a player-sized clearance
+  ---
+  duration_ms: 0.216352
+  ...
+# Subtest: the stream is impassable except within the bridge corridor
+ok 13 - the stream is impassable except within the bridge corridor
+  ---
+  duration_ms: 0.265742
+  ...
+# Subtest: real scene has 130 valid path meshes; every static mesh matrix is finite
+ok 14 - real scene has 130 valid path meshes; every static mesh matrix is finite
+  ---
+  duration_ms: 193.350657
+  ...
+# Subtest: spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+ok 15 - spawn camera starts near player, and historical hall target no longer puts it inside a static proxy
+  ---
+  duration_ms: 143.493185
+  ...
+# {"playerXZ":[-11,-63],"camera":[-11,2.9358970599177514,-66.25739291195745],"blocked":false}
+# Subtest: main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+ok 16 - main RAF measures raw 10 FPS but keeps simulation clamped; hidden time is excluded
+  ---
+  duration_ms: 93.321735
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 732.062079

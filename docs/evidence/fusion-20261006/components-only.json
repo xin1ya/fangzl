@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "Arena simulation without optional GLB; not host execution",
+  "passed": 97,
+  "skipped": 1,
+  "failed": 0,
+  "build": "eight entries PASS",
+  "GLBRestoredSHA256": "4fd268fca68a23a150f062cb8aa7fe0b0b29d589b1d5cfb20ee895a4db6e4db2"
+}

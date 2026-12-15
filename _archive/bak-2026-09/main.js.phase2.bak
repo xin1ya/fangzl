@@ -1,0 +1,281 @@
+/* ============================================================
+ *  main.js : 初始化 / 主循环 / 离线收益 / 事件绑定
+ * ============================================================ */
+(function () {
+  const G = (window.G = window.G || {});
+  const U = G.util, D = G.data, C = G.core, B = G.battle, W = G.world, UI = G.ui;
+  const M = (G.main = {});
+
+  let last = 0, saveAcc = 0;
+
+  /* ================= 创建角色界面 ================= */
+  const SURNAME = ['李', '王', '张', '刘', '陈', '杨', '赵', '周', '吴', '徐', '孙', '马', '朱', '胡', '林', '何', '高', '罗', '叶', '苏'];
+  const GIVEN = ['无尘', '长风', '青玄', '墨白', '云舟', '寒山', '知微', '问天', '玄机', '若虚', '归尘', '清羽', '子墨', '流云', '听雪', '沧溟', '星河', '忘川', '扶摇', '北辰'];
+  const pick = { root: null, body: null, bg: null };
+
+  function randName() {
+    return U.pick(SURNAME) + U.pick(GIVEN);
+  }
+  function rollRoot() {
+    pick.root = U.weighted(D.ROOTS);
+    renderPick();
+  }
+  function rollBody() {
+    pick.body = U.weighted(D.BODIES);
+    renderPick();
+  }
+  function renderPick() {
+    U.$('#rootList').innerHTML = D.ROOTS.map((r) =>
+      `<div class="chip ${pick.root && pick.root.id === r.id ? 'on' : ''} q${D.ROOTS.indexOf(r)}" data-pick="root" data-id="${r.id}">
+        <b>${r.name}</b><span>修炼×${r.qi} 攻击×${r.atk} 突破${r.break >= 0 ? '+' : ''}${(r.break * 100).toFixed(0)}%</span></div>`).join('');
+    U.$('#bodyList').innerHTML = D.BODIES.map((b) =>
+      `<div class="chip ${pick.body && pick.body.id === b.id ? 'on' : ''}" data-pick="body" data-id="${b.id}">
+        <b>${b.name}</b><span>生命×${b.hp} 攻击×${b.atk} 防御×${b.def}${b.crit ? ' 暴击+' + (b.crit * 100).toFixed(0) + '%' : ''}</span></div>`).join('');
+    U.$('#bgList').innerHTML = D.BACKGROUNDS.map((b) =>
+      `<div class="chip ${pick.bg && pick.bg.id === b.id ? 'on' : ''}" data-pick="bg" data-id="${b.id}">
+        <b>${b.name}</b><span>${b.desc}</span></div>`).join('');
+  }
+
+  M.initCreate = function () {
+    U.$('#inName').value = randName();
+    rollRoot(); rollBody(); pick.bg = D.BACKGROUNDS[0];
+    renderPick();
+    G.stateMod.loadSlot();
+    if (G.stateMod.has()) {
+      const info = G.stateMod.slotInfo(G.stateMod.slot);
+      U.$('#btnContinue').style.display = 'inline-block';
+      if (info) U.$('#btnContinue').textContent = `继续修行（${info.name}·${D.levelName(info.level)}·槽${G.stateMod.slot.slice(-1)}）`;
+    }
+
+    U.$('#btnRerollName').onclick = () => (U.$('#inName').value = randName());
+    U.$('#btnRollRoot').onclick = rollRoot;
+    U.$('#btnRollBody').onclick = rollBody;
+    U.$('#btnStart').onclick = () => {
+      const name = (U.$('#inName').value || '').trim() || randName();
+      G.stateMod.create(name, pick.root.id, pick.body.id, pick.bg.id);
+      M.enterGame();
+    };
+    U.$('#btnContinue').onclick = () => {
+      if (G.stateMod.load()) M.enterGame(true);
+      else U.toast('没有可用存档', 'bad');
+    };
+    document.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-pick]');
+      if (!t) return;
+      const k = t.getAttribute('data-pick'), id = t.getAttribute('data-id');
+      if (k === 'root') pick.root = D.ROOTS.find((x) => x.id === id);
+      if (k === 'body') pick.body = D.BODIES.find((x) => x.id === id);
+      if (k === 'bg') pick.bg = D.BACKGROUNDS.find((x) => x.id === id);
+      renderPick();
+    });
+  };
+
+  /* ================= 进入游戏 ================= */
+  M.enterGame = function (loaded) {
+    U.$('#createScreen').style.display = 'none';
+    U.$('#app').style.display = 'flex';
+    U.clearLog();
+    if (loaded) {
+      M.afterLoad();
+    } else {
+      U.log('大道三千，殊途同归。愿你道途坦荡。', 'sys');
+    }
+    B.maxArea();
+    if (G.state && G.state.flags && G.state.flags.theme) document.body.className = G.state.flags.theme;
+    UI.setTab('cultivate');
+    UI.render();
+    last = performance.now();
+    requestAnimationFrame(M.loop);
+  };
+
+  M.afterLoad = function () {
+    const st = G.state;
+    for (const l of st.log.slice(-60)) {
+      const box = U.$('#logBox');
+      if (!box) break;
+      const div = document.createElement('div');
+      div.className = 'log-line ' + (l.c || '');
+      div.innerHTML = l.m;
+      box.appendChild(div);
+    }
+    M.offline();
+    st.log = [];
+  };
+
+  /* ================= 离线收益 ================= */
+  M.offline = function () {
+    const st = G.state;
+    const now = U.now();
+    let dt = (now - (st.lastTick || now)) / 1000;
+    st.lastTick = now;
+    if (dt < 60) return;
+    const cap = 8 * 3600;
+    const raw = dt;
+    dt = Math.min(dt, cap);
+    const eff = 0.5;
+
+    const s = C.stats();
+    const expGain = C.qiRate() * dt * eff;
+    const stoneMine = W.stoneRate() * dt;
+
+    let kill = 0, fightExp = 0, fightStone = 0;
+    if (st.area.autoFight && st.battle && st.battle.e) {
+      const e = st.battle.e;
+      const pDps = s.atk * (1 - U.clamp(e.def / (e.def + e.defScale), 0, 0.85)) / 0.6;
+      const mDps = e.atk * (1 - U.clamp(s.def / (s.def + s.defScale), 0, 0.85)) / 0.6;
+      const ttk = e.hpMax / Math.max(1, pDps);
+      if (mDps * ttk < s.hpMax * 0.7) {
+        kill = Math.floor(dt / ttk);
+        fightExp = kill * e.exp * 0.5;
+        fightStone = kill * e.stone * 0.5;
+      }
+    }
+
+    C.addExp(expGain + fightExp);
+    C.addStone(stoneMine + fightStone);
+    if (kill > 0) {
+      st.stats.kill += kill;
+      W.taskProgress('kill', kill);
+      // 离线掉落（简化）
+      const n = Math.min(200, Math.floor(kill * 0.4));
+      if (n > 0) {
+        const gi = U.clamp(Math.floor(st.area.idx / 1.5), 0, 9);
+        G.items.add('grass' + U.clamp(gi + 1, 1, 10), n);
+        G.items.add(U.pick(['drop1', 'drop2', 'drop3', 'drop4']), Math.floor(n / 2));
+      }
+    }
+
+    const msg = `<div class="offline">
+      <div class="of-title">闭关归来</div>
+      <div class="dim">你神游太虚 ${U.fmtTime(raw)}${raw > cap ? '（离线收益最多结算 8 小时）' : ''}</div>
+      <div class="kv"><span>修为增长</span><b class="c-good">+${U.fmt(expGain + fightExp)}</b></div>
+      ${kill > 0 ? `<div class="kv"><span>挂机击杀</span><b>${U.fmt(kill)} 只</b></div>` : ''}
+      <div class="kv"><span>灵石收入</span><b class="c-gold">+${U.fmt(stoneMine + fightStone)}</b></div>
+      <button class="btn primary opt" data-a="closemodal">知道了</button>
+    </div>`;
+    setTimeout(() => UI.modal('离线结算', msg), 200);
+  };
+
+  /* ================= 打坐 ================= */
+  M.meditate = function () {
+    const st = G.state;
+    const now = U.now();
+    if (st.flags.meditateCd && st.flags.meditateCd > now) {
+      U.toast('心神未复，还需 ' + U.fmtTime((st.flags.meditateCd - now) / 1000), 'bad');
+      return;
+    }
+    st.flags.meditateCd = now + 60000;
+    // 不与更强的聚灵符/悟道丹叠加：取效果更强的一方，避免打坐把高级 buff 顶掉
+    const cur = st.buffs.qi;
+    if (!cur || cur.t <= 0 || cur.pct <= 0.5) st.buffs.qi = { pct: 0.5, t: 20 };
+    else U.toast('已有更强的修炼增益，打坐仅作静心', 'info');
+    const before = st.hero.xinmo || 0;
+    st.hero.xinmo = Math.max(0, before - 8);
+    st.hero.danshu = Math.max(0, (st.hero.danshu || 0) - 5);
+    U.log('你盘膝而坐，五心朝天，灵气如潮水般涌入体内（20 秒内修炼速度 +50%）。', 'good');
+    if (before > 0) U.log(`静心打坐，心魔 -${Math.min(8, before)}，丹毒 -5`, 'good');
+    U.toast('进入打坐状态，修炼速度 +50%', 'good');
+    UI.dirty('all');
+  };
+
+  /* ================= 主循环 ================= */
+  M.loop = function (ts) {
+    requestAnimationFrame(M.loop);
+    if (!G.state) return;
+    const st = G.state;
+    let dt = (ts - last) / 1000;
+    last = ts;
+    if (!isFinite(dt) || dt < 0) dt = 0;
+    dt = Math.min(dt, 1.0);
+
+    st.playTime += dt;
+    st.lastTick = U.now();
+
+    // 修为
+    C.addExp(C.qiRate() * dt);
+    // buff
+    C.tickBuffs(dt);
+    // 自动维持悟道 buff
+    if (st.flags.autoPill && !(st.buffs.qi && st.buffs.qi.t > 0)) {
+      const k = G.items.findPillKey('p_wudao', true);
+      if (k) G.items.usePill(k, true);
+    }
+    // 灵石矿
+    const sr = W.stoneRate();
+    if (sr > 0) C.addStone(sr * dt);
+    // 战斗
+    B.update(dt);
+    // 世界
+    W.update(dt);
+
+    // 生命/法力回复
+    const s = C.stats();
+    if (!st.area.autoFight || !st.battle) {
+      st.hero.hp = Math.min(s.hpMax, st.hero.hp + s.hpMax * (0.02 + s.regen) * dt);
+      st.hero.mp = Math.min(s.mpMax, st.hero.mp + s.mpMax * 0.05 * dt);
+    }
+
+    // 丹毒自然消解
+    if (st.hero.danshu > 0) st.hero.danshu = Math.max(0, st.hero.danshu - 0.02 * dt);
+
+    // 每日检查
+    G.stateMod.dailyCheck();
+
+    // 自动存档
+    saveAcc += dt;
+    if (saveAcc > 15) { saveAcc = 0; G.stateMod.save(); }
+
+    UI.tick(dt);
+  };
+
+  /* ================= 事件绑定 ================= */
+  function bind() {
+    document.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-a]');
+      if (!t) return;
+      if (t.tagName === 'INPUT') return;
+      e.preventDefault();
+      if (!G.state && t.getAttribute('data-a') !== 'closemodal') return;
+      UI.act(t.getAttribute('data-a'), t);
+    });
+    document.addEventListener('change', (e) => {
+      const t = e.target.closest('[data-a]');
+      if (!t) return;
+      const a = t.getAttribute('data-a');
+      if (a === 'flag' && G.state) {
+        G.state.flags[t.getAttribute('data-k')] = t.checked;
+        UI.dirty('all');
+      }
+      if (a === 'healAt' && G.state) { G.state.flags.healAt = +t.value; UI.dirty('all'); }
+      if (a === 'sellQuality' && G.state) { G.state.flags.sellQuality = +t.value; UI.dirty('all'); }
+      if (a === 'sound') G.fx.sound = t.checked;
+    });
+    document.addEventListener('click', (e) => {
+      if (e.target.id === 'modalWrap') UI.closeModal();
+    });
+    // 快捷键：空格=打坐 B=突破 F=历练开关 E=一键最佳装备
+    document.addEventListener('keydown', (e) => {
+      if (!G.state) return;
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
+      if (e.code === 'Space') { e.preventDefault(); M.meditate(); }
+      else if (e.key === 'b' || e.key === 'B') { C.doBreak(true); UI.dirty('all'); }
+      else if (e.key === 'f' || e.key === 'F') {
+        if (G.state.area.autoFight) B.stop(); else B.start(G.state.area.idx, G.state.area.mob, G.state.area.boss);
+        UI.dirty('all');
+      }
+      else if (e.key === 'e' || e.key === 'E') G.items.equipBest();
+    });
+    const cl = U.$('#btnClearLog');
+    if (cl) cl.onclick = U.clearLog;
+    window.addEventListener('beforeunload', () => { if (G.state) G.stateMod.save(); });
+    document.addEventListener('visibilitychange', () => { if (G.state) G.stateMod.save(); });
+  }
+
+  /* ================= 启动 ================= */
+  window.addEventListener('DOMContentLoaded', function () {
+    U.$('#bg').style.backgroundImage = 'url(assets/bg_main.png)';
+    M.initCreate();
+    bind();
+  });
+})();

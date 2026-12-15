@@ -1,0 +1,70 @@
+{
+  "sceneObjects": 967,
+  "stones": 130,
+  "invalidPositions": 130,
+  "invalidMatrices": 130,
+  "invalidMaterials": 130,
+  "canvasPresent": true,
+  "state": {
+    "player": {
+      "x": 0,
+      "z": -56
+    },
+    "journey": "沿石阶出门",
+    "herbsTotal": 0,
+    "herbsThisTrip": 0,
+    "elapsed": 0.05715399999944123,
+    "herbs": [
+      {
+        "id": "herb-1",
+        "x": -14,
+        "z": 28,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-2",
+        "x": 16,
+        "z": 39,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-3",
+        "x": 27,
+        "z": 23,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-4",
+        "x": -25,
+        "z": 49,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-5",
+        "x": 7,
+        "z": 55,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      },
+      {
+        "id": "herb-6",
+        "x": -36,
+        "z": 17,
+        "harvested": false,
+        "readyAt": 0,
+        "visible": true
+      }
+    ]
+  },
+  "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "runtimeErrors": []
+}

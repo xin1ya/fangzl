@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-05",
+  "decision_id": "D-016",
+  "user_statement": "接受",
+  "design_revision": "L0.1",
+  "status": "accepted_design_baseline_not_implemented",
+  "approved_scope": [
+    "400x360m planning boundary and 36 building placeholders with layered access",
+    "plaza as daily spawn/return hub; upper hall an optional scenic branch",
+    "approximately 410-490m harvest roundtrips as greybox trial scope",
+    "use the delivered L0.1 geometry and nodes as current design baseline"
+  ],
+  "not_approved_or_not_implied": [
+    "all interiors open",
+    "asset procurement budget or staffing and deadline",
+    "new map implemented",
+    "M2/M3 or real-device acceptance",
+    "new teleport/auto-navigation or reward changes"
+  ],
+  "geometry_changed": false
+}

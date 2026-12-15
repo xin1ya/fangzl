@@ -1,0 +1,4 @@
+// Optional QA dependency: gltf-validator@2.0.0-dev.3.10, not a game dependency.
+const fs=require('node:fs'),path=require('node:path'),v=require('gltf-validator');
+const dir=path.resolve(__dirname,'../assets/qy-gate-v02'),report=JSON.parse(fs.readFileSync(path.join(dir,'asset-report.json'))),output=process.env.TEST_OUTPUT||'artifacts/gate-refined-validation';fs.mkdirSync(output,{recursive:true});
+(async()=>{const results={};for(const file of ['original-gate.gltf','original-gate.glb',...report.assembly]){const r=await v.validateBytes(new Uint8Array(fs.readFileSync(path.join(dir,file))),{uri:file,maxIssues:1000});results[file]=r;console.log(file,JSON.stringify({errors:r.issues.numErrors,warnings:r.issues.numWarnings,infos:r.issues.numInfos}));if(r.issues.numErrors||r.issues.numWarnings)process.exitCode=1;}fs.writeFileSync(path.join(output,'validator-all.json'),JSON.stringify(results,null,2)+'\n');})().catch(e=>{console.error(e);process.exitCode=1;});

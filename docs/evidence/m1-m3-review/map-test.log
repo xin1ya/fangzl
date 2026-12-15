@@ -1,0 +1,68 @@
+[
+  {
+    "id": "herb-1",
+    "reachable": true,
+    "interactionDistance": 5,
+    "outboundCells": 91,
+    "outboundWaypoints": 4,
+    "returnCells": 87,
+    "returnWaypoints": 2,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  },
+  {
+    "id": "herb-2",
+    "reachable": true,
+    "interactionDistance": 5,
+    "outboundCells": 104,
+    "outboundWaypoints": 12,
+    "returnCells": 100,
+    "returnWaypoints": 2,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  },
+  {
+    "id": "herb-3",
+    "reachable": true,
+    "interactionDistance": 5,
+    "outboundCells": 99,
+    "outboundWaypoints": 3,
+    "returnCells": 95,
+    "returnWaypoints": 2,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  },
+  {
+    "id": "herb-4",
+    "reachable": true,
+    "interactionDistance": 5,
+    "outboundCells": 123,
+    "outboundWaypoints": 8,
+    "returnCells": 119,
+    "returnWaypoints": 2,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  },
+  {
+    "id": "herb-5",
+    "reachable": true,
+    "interactionDistance": 5,
+    "outboundCells": 111,
+    "outboundWaypoints": 4,
+    "returnCells": 107,
+    "returnWaypoints": 2,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  },
+  {
+    "id": "herb-6",
+    "reachable": true,
+    "interactionDistance": 4.47,
+    "outboundCells": 111,
+    "outboundWaypoints": 7,
+    "returnCells": 107,
+    "returnWaypoints": 6,
+    "crossesBridge": true,
+    "avoidsBlockedCells": true
+  }
+]

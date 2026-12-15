@@ -1,0 +1,51 @@
+
+> fanren-xiuxian-3d-spike@0.1.0 build
+> vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 46 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/gate-sample.html                            3.83 kB │ gzip:   2.05 kB
+dist/gate-refined.html                           4.24 kB │ gzip:   2.18 kB
+dist/l01.html                                    4.32 kB │ gzip:   2.31 kB
+dist/gate-tower.html                             4.34 kB │ gzip:   2.27 kB
+dist/index.html                                  5.20 kB │ gzip:   2.17 kB
+dist/assets/part-jade-01-BVIwLjsy.gltf          11.09 kB
+dist/assets/part-metal-Vw1a4yKP.gltf            12.06 kB
+dist/assets/part-stone-02-CLv4TC7L.gltf        121.92 kB
+dist/assets/part-endgrain-01-B0jtXdrN.gltf     135.46 kB
+dist/assets/part-wood-03-CUPvYZ-u.gltf         233.49 kB
+dist/assets/part-endgrain-CxXhSRQc.gltf        258.02 kB
+dist/assets/part-metal-02-BX7ZzbEY.gltf        286.90 kB
+dist/assets/part-metal-01-CQrrRdxL.gltf        301.19 kB
+dist/assets/part-roof-05-DOAfU5iU.gltf         328.66 kB
+dist/assets/part-roof-01-BvacyRye.gltf         561.90 kB
+dist/assets/part-roof-03-D8Qjc-it.gltf         566.77 kB
+dist/assets/part-wood-02-BKOeL5jc.gltf         578.65 kB
+dist/assets/part-wood-01-BDDAnj52.gltf         586.93 kB
+dist/assets/part-roof-02-B4AhqJZh.gltf         587.00 kB
+dist/assets/part-roof-04-CA0Xbs_X.gltf         604.47 kB
+dist/assets/part-stone-01-CcgYca9E.gltf        645.01 kB
+dist/assets/part-wood-a-n3Zh2g.gltf            703.02 kB
+dist/assets/part-stone-UgNw85ua.gltf           729.08 kB
+dist/assets/part-roof-CXK_opgx.gltf          1,453.01 kB
+dist/assets/original-gate-ISODlbSp.gltf      1,970.05 kB
+dist/assets/asset-report-CNbttiQg.js             0.75 kB │ gzip:   0.51 kB
+dist/assets/asset-report-yEE_zHNp.js             1.57 kB │ gzip:   0.93 kB
+dist/assets/camera-collision-CLl-pHq4.js         3.23 kB │ gzip:   1.51 kB
+dist/assets/gate-BetcXHxs.js                     3.37 kB │ gzip:   1.78 kB
+dist/assets/BufferGeometryUtils-A0ALBNFq.js      4.86 kB │ gzip:   1.47 kB
+dist/assets/gateRefined-BM5y4pZE.js              5.20 kB │ gzip:   2.26 kB
+dist/assets/gateTower-CywunLWH.js               11.24 kB │ gzip:   4.69 kB
+dist/assets/legacy-B3b_9jY_.js                  17.32 kB │ gzip:   8.08 kB
+dist/assets/l01-Bxx7t1_j.js                     26.28 kB │ gzip:  10.14 kB
+dist/assets/RoomEnvironment-B4SJlL_6.js         64.97 kB │ gzip:  17.78 kB
+dist/assets/three.module-hEbjlxqq.js           544.03 kB │ gzip: 138.59 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.58s

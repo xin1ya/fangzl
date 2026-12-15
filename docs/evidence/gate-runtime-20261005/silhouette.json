@@ -1,0 +1,14 @@
+{
+  "L1": {
+    "intersectionOverUnion": 0.9993962937687018,
+    "differentPixels": 115,
+    "baseForegroundPixels": 190417,
+    "scope": "1440x960 hero camera only; not near-view texture or all-angle visual acceptance"
+  },
+  "L2": {
+    "intersectionOverUnion": 0.9979109804744909,
+    "differentPixels": 398,
+    "baseForegroundPixels": 190417,
+    "scope": "1440x960 hero camera only; not near-view texture or all-angle visual acceptance"
+  }
+}

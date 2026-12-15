@@ -1,0 +1,24 @@
+{
+  "revision": "0.34",
+  "atlas": {
+    "width": 1399,
+    "height": 1650,
+    "atlasCount": 1,
+    "padding": 8,
+    "microChartCorrection": {
+      "faces": 67,
+      "preDegenerateUV": 50,
+      "preTexelOverlap": 29,
+      "reservedStripHeight": 256
+    },
+    "coveredTexels": 819562,
+    "coverage": 0.3550423462646479,
+    "subpixelFaces": 1294,
+    "texelCenterOverlapHits": 0,
+    "degenerateUV": 0
+  },
+  "glb": {
+    "bytes": 4317228,
+    "sha256": "64df098b743158b55432b1b5498d828ca3a4ffe3b410c2c2d55e86f5f8035f9d"
+  }
+}

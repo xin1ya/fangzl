@@ -1,0 +1,273 @@
+{
+  "schema": "fanren.asset-preparation.v1",
+  "date": "2026-10-05",
+  "status": "gate_v03_structure_study_synced_text_components_not_visual_accepted",
+  "search": {
+    "scope": "MCP-visible workspace excluding tool-generated/ignored directories; not external disks or all possible formats",
+    "extensions": [
+      "glb",
+      "gltf",
+      "fbx",
+      "blend",
+      "obj",
+      "mtl",
+      "hdr",
+      "exr",
+      "ktx2",
+      "basis"
+    ],
+    "matches": [],
+    "truncated": false,
+    "recorded_at_master_version": "0.23_historical_before_original_study"
+  },
+  "registered_formal_3d_deliverables": [],
+  "concept_references": [
+    "docs/concept-art/m1-r1/main-visual.png",
+    "docs/concept-art/m1-r1/topdown.png",
+    "docs/concept-art/m1-r1/player-view.png"
+  ],
+  "concept_limit": "AI concepts are design references, not playable models or asset license evidence",
+  "sample_candidates": [
+    {
+      "id": "qy_gate_outer",
+      "label": "外山门",
+      "status": "v03_structure_study_created_not_visual_accepted",
+      "boundary": "Keep 20x10m footprint, 8m opening and 5m target overhead clearance",
+      "source": "Project-authored parametric geometry and seeded PBR scripts; see SOURCE.md",
+      "author": "本项目在Arena辅助下编写的程序化制作脚本",
+      "license": "Original provenance recorded; not a third-party asset license or legal clearance certificate; release policy pending",
+      "redistribution_allowed": null,
+      "cost_approval": "Original/no-purchase selected; no paid procurement authorization",
+      "files": [
+        "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf",
+        "prototypes/3d-world/assets/qy-gate-v01/asset-report.json",
+        "prototypes/3d-world/assets/qy-gate-v01/SOURCE.md"
+      ],
+      "procurement_spend": 0,
+      "study_versions": [
+        "qy_gate_original_v01",
+        "qy_gate_original_v02",
+        "qy_gate_original_v03"
+      ],
+      "visual_feedback": "Too ordinary/simple for a cultivation sect; D-019 selects monumental central gate concept option2"
+    },
+    {
+      "id": "qy_stair_kit",
+      "label": "石阶模块",
+      "status": "planned_not_acquired",
+      "boundary": "0.16m riser/0.32m tread, 16 risers per flight; separate slope collision",
+      "source": null,
+      "author": null,
+      "license": null,
+      "redistribution_allowed": null,
+      "cost_approval": null,
+      "files": []
+    },
+    {
+      "id": "qy_bridge_01",
+      "label": "桥体与桥头",
+      "status": "planned_not_acquired",
+      "boundary": "24x6m deck at y8, 18m water span and two 8x8m landings",
+      "source": null,
+      "author": null,
+      "license": null,
+      "redistribution_allowed": null,
+      "cost_approval": null,
+      "files": []
+    },
+    {
+      "id": "hero_reference_01",
+      "label": "人形尺度参照",
+      "status": "planned_not_acquired",
+      "boundary": "1.78m reference height, 0.45m collision radius, rig and idle/turn/walk/run",
+      "source": null,
+      "author": null,
+      "license": null,
+      "redistribution_allowed": null,
+      "cost_approval": null,
+      "files": []
+    },
+    {
+      "id": "qy_material_sample",
+      "label": "石/旧木/屋瓦材料",
+      "status": "embedded_in_gate_study_not_independent_accepted_sample",
+      "boundary": "PBR maps with real-world scale, color-space and provenance records",
+      "source": "Same original procedural maps embedded in gate glTF",
+      "author": null,
+      "license": null,
+      "redistribution_allowed": null,
+      "cost_approval": null,
+      "files": [
+        "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf"
+      ]
+    }
+  ],
+  "unresolved": [
+    "source/license and redistribution terms",
+    "budget and staffing/schedule",
+    "target devices and measured resource budgets",
+    "v0.3 visual acceptance; guardian sculptures; LOD/collision proxy/device budgets; combined binaries not deployed"
+  ],
+  "not_performed": [
+    "external model purchase/download",
+    "full 2D/PBR reference/license audit",
+    "main-map formal model integration or visual acceptance",
+    "device budget/LOD/compression/explicit-tangent acceptance"
+  ],
+  "method_decision": "D-018 original first, no procurement",
+  "registered_study_deliverables": [
+    {
+      "id": "qy_gate_original_v01",
+      "status": "study_created_imported_not_visual_accepted",
+      "file": "prototypes/3d-world/assets/qy-gate-v01/original-gate.gltf",
+      "source_record": "prototypes/3d-world/assets/qy-gate-v01/SOURCE.md",
+      "report": "prototypes/3d-world/assets/qy-gate-v01/asset-report.json",
+      "glb_png_screenshots_location": "local delivery package; not binary-written to project host"
+    },
+    {
+      "id": "qy_gate_original_v02",
+      "status": "technical_study_preserved_visual_direction_rejected_text_components_synced",
+      "assembly": [
+        "prototypes/3d-world/assets/qy-gate-v02/part-stone.gltf",
+        "prototypes/3d-world/assets/qy-gate-v02/part-wood.gltf",
+        "prototypes/3d-world/assets/qy-gate-v02/part-roof.gltf",
+        "prototypes/3d-world/assets/qy-gate-v02/part-metal.gltf",
+        "prototypes/3d-world/assets/qy-gate-v02/part-endgrain.gltf"
+      ],
+      "source_record": "prototypes/3d-world/assets/qy-gate-v02/SOURCE.md",
+      "report": "prototypes/3d-world/assets/qy-gate-v02/asset-report.json",
+      "exchange_files": "combined glTF/GLB and original PNG in delivery package; not remotely written",
+      "remote_text_components_synced": true,
+      "exchange_files_remote": false
+    },
+    {
+      "id": "qy_gate_original_v03",
+      "status": "structure_study_created_validated_not_visual_or_layout_accepted_text_components_synced",
+      "assembly": [
+        "prototypes/3d-world/assets/qy-gate-v03/part-stone-01.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-stone-02.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-wood-01.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-wood-02.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-wood-03.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-roof-01.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-roof-02.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-roof-03.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-roof-04.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-roof-05.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-metal-01.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-metal-02.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-endgrain-01.gltf",
+        "prototypes/3d-world/assets/qy-gate-v03/part-jade-01.gltf"
+      ],
+      "source_record": "prototypes/3d-world/assets/qy-gate-v03/SOURCE.md",
+      "report": "prototypes/3d-world/assets/qy-gate-v03/asset-report.json",
+      "technical_record": "docs/3d-world-gate-tower.md",
+      "guardian_sculptures": "mounting bases only",
+      "bounds_proposal": [
+        -10.484375,
+        0,
+        -6.0234375,
+        10.484375,
+        19.740234375,
+        6.0234375
+      ],
+      "exchange_files": "combined glTF/GLB and original PNG in delivery extras; not remotely written",
+      "remote_text_components_synced": true,
+      "exchange_files_remote": false
+    }
+  ],
+  "remote_sync_status": "v028_text_components_readback_verified_no_reference_image_copy_no_host_execution",
+  "selected_gate_redesign_concept": "docs/concept-art/gate-redesign-r1/selection.json",
+  "latest_gate_study": "qy_gate_original_v03",
+  "reference_image_policy": "docs/reference-image-registry.json",
+  "current_validation": "v0.29 Arena: 80/80 tests, 28 new glTF files zero errors/warnings/infos, L0/L1/L2 imports and portal rays, six-entry production smoke; no host/device acceptance",
+  "gate_runtime_study": {
+    "status": "LOD_ground_proxy_study_synced_readback_verified_not_visual_or_device_accepted",
+    "report": "prototypes/3d-world/assets/qy-gate-runtime/runtime-report.json",
+    "proxy": "prototypes/3d-world/assets/qy-gate-runtime/player-proxy.json",
+    "entry": "prototypes/3d-world/gate-runtime.html",
+    "source_v03_unchanged": true,
+    "L1_triangles": 66337,
+    "L2_triangles": 50766,
+    "limits": [
+      "ground standing agent only; not camera/roof/upper interior",
+      "33 primitives and same textures per level; no FPS claim",
+      "reference images not copied",
+      "guardian sculptures still not created"
+    ]
+  },
+  "guardian_form_study": {
+    "status": "volume_fusion_03_synced_not_final",
+    "report": "prototypes/3d-world/assets/qy-guardian-study/asset-report.json",
+    "entry": "prototypes/3d-world/guardian-study.html",
+    "technical_record": "docs/3d-world-guardian-fusion.md",
+    "triangles": 69414,
+    "assembly": "BLOCKED_at_original_reserved_seats",
+    "reference_image_copies": 0,
+    "GLB_remote_written": false,
+    "vertices": 40207,
+    "sculpt_pass": "03-volume-fusion",
+    "position_welded_topology": {
+      "positionWeldPrecisionMeters": 1e-06,
+      "vertices": 34709,
+      "faces": 69414,
+      "edges": 104121,
+      "components": 1,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "inconsistentWindingEdges": 0,
+      "nonManifoldVertices": 0,
+      "degenerateIndexTriangles": 0,
+      "duplicateTriangles": 0,
+      "eulerCharacteristic": 2,
+      "signedVolumeM3": 0.6226868985566928
+    }
+  },
+  "guardian_niche_study": {
+    "status": "fusion_03_local_clearance_rechecked_synced_not_final_acceptance",
+    "entry": "prototypes/3d-world/guardian-assembly.html",
+    "report": "prototypes/3d-world/assets/qy-guardian-niche/assembly-report.json",
+    "record": "docs/3d-world-guardian-niche.md",
+    "main_map_modified": false,
+    "original_assembly_still_blocked": true,
+    "original_gate_modified": false,
+    "construction_glTF_modified": false,
+    "current_guardian_updated": true
+  },
+  "local_material_trial_v034": {
+    "date": "2026-10-06",
+    "status": "Arena_local_not_synced_not_final_art",
+    "last_remote_verified_revision": "0.33",
+    "document": "docs/3d-world-guardian-material.md",
+    "viewer": "prototypes/3d-world/guardian-study.html",
+    "glb": "prototypes/3d-world/assets/qy-guardian-material/guardian-material.glb",
+    "same_geometry_as_current_corrected_clay": true,
+    "normal_bake": false,
+    "ao_bake": false,
+    "formal_visual_acceptance": false
+  },
+  "local_ao_trial_v035": {
+    "date": "2026-10-06",
+    "status": "Arena_local_not_synced_not_final_art",
+    "document": "docs/3d-world-guardian-ao.md",
+    "geometry_unchanged_from_v034": true,
+    "ao": "64 finite-radius hemisphere rays per source vertex, interpolated into ORM.R",
+    "high_poly_normal_bake": false,
+    "device_acceptance": "deferred",
+    "last_remote_verified_revision": "0.33"
+  },
+  "synchronization_v035": {
+    "status": "synced_and_SHA_verified_not_windows_runtime_tested",
+    "date": "2026-10-06",
+    "document": "docs/3d-world-guardian-sync035.md",
+    "twoGLBsRestoredAndSHAReadback": true,
+    "windowsBuildOrTest": false,
+    "finalArtAcceptance": false,
+    "bodyTextFilesReadback": 49,
+    "protectedRemoteFilesUnchanged": 295,
+    "hostCommands": 1,
+    "temporaryFilesRemoved": 16,
+    "oldFilesDeleted": 0,
+    "referenceImageCopies": 0
+  }
+}

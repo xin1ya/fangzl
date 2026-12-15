@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-05",
+  "scope": "fix upward camera view and screen-relative strafing in BOTH entries, plus noninteractive HUD pointer pass-through",
+  "user_report": "继续，且现在是视角转换无法向上和移动左右方向",
+  "environment": "Arena isolated Linux / Node 20.20.2 / Three 0.180.0 / Vite 6.4.3 / headless Chromium SwiftShader / Playwright 1.63.0",
+  "source_sha256": {
+    "prototypes/3d-world/l01.html": "75edbdc8cd49a240aaf6170052f59238d1a652304ff1e5e79ad41e0aca37aedb",
+    "prototypes/3d-world/index.html": "c7498700672f30ce8a082241b520cd31da4da212588ba5d60932754addd3a348",
+    "prototypes/3d-world/src/camera-controls.js": "e7f109668bc996b5e28dd124cf9f0292880f3743d7648424c7320d90c8ef7eab",
+    "prototypes/3d-world/src/l01-main.js": "acb625441ece9e43e40785bc0ac0acaeaaa6d343885dab483b91cb31e81ef180",
+    "prototypes/3d-world/src/main.js": "7aa14939915d74b7f36477f59febd746896708f41cc57554e2893c03017af597",
+    "prototypes/3d-world/test/camera-controls.test.js": "472cd2114ab225c136180f9bca20f4cf27785edf0b473eea8cb9278e8dc5639c",
+    "prototypes/3d-world/test/l01.test.js": "39648206d7c2bf44c4109e51200528bf3cd13f26aff1d5557fa5cc8234241b54",
+    "prototypes/3d-world/test/scene-regression.test.js": "46f137a2ceddcc34dcbe45933dcc5caa9cfa3f62c938e31d8d92e5649b2a9150"
+  },
+  "results": {
+    "unit_tests": {
+      "pass": 35,
+      "fail": 0,
+      "skip": 0
+    },
+    "node_yaw_pitch_camera_samples": 3000,
+    "browser_desktop_entries_passed": [
+      "l01.html",
+      "index.html"
+    ],
+    "browser_touch_emulation_entries_passed": [
+      "l01.html",
+      "index.html"
+    ],
+    "browser_errors": 0,
+    "build_exit": 0,
+    "production_smoke": "PASS",
+    "production_debug_hooks": "absent",
+    "user_device_tests": "deferred_not_passed_D017",
+    "full_browser_harvest_routes": "not_rerun_this_round",
+    "upper_browser_long_route": "still_not_completed"
+  },
+  "unmodified_inputs": {
+    "docs/m1-layout/layout.json": "899af95bac1fdb5e41988e97864f4013a77a22006706052a475d4f9891e1af00",
+    "prototypes/3d-world/src/l01-model.js": "2ae8c680e21653581348e27c42f390763086ac893e4c21e1f4c8d51fb6119ec7",
+    "prototypes/3d-world/src/l01-scene.js": "1236729e44077b01f760697ec5a4d3f7ea608388cc434475d1888d6dcf2e68fa",
+    "prototypes/3d-world/src/camera-collision.js": "0ba930230444f060c34ca994a62821297834aaa47f9af8f870481ac5aa7926d3",
+    "prototypes/3d-world/src/collision.js": "c0b946cf7a5204541da8a6ccc2c483a2e1a2aacba87c2ba5dbb0aea186e36970",
+    "prototypes/3d-world/src/frame-metrics.js": "87e2bdab005976cb4c95718cf6b2d3cfa494b1efc596c7a66dfb8f7de18700a6",
+    "prototypes/3d-world/package.json": "f40a9f9f5e35d6db6a90aa6871ed57feab0e92048e99e3b45696744ec136240f",
+    "prototypes/3d-world/package-lock.json": "6ca92fd22396b8d021479182cbe2e4f2cea0e3579e076f792097ead48c57e703",
+    "prototypes/3d-world/vite.config.js": "ec1b2c3ae2bd8c35b2dbdcf0f78441d1f2dcfe13c30a872b160ca5301ce7558b",
+    "prototypes/3d-world/test/camera-metrics.test.js": "1726acc9236ad36aa88c3350d48f0d88ed0838d74aeaa1ceeac598272202cd99",
+    "prototypes/3d-world/test/collision.test.js": "8701f96930c9b097693033d9b4739987514d80e52ace8b7285b826faf5d62c21"
+  },
+  "limits": [
+    "Browser checks use controlled clocks, not FPS or wall-clock journey evidence",
+    "Synthetic touch does not replace physical-device controls",
+    "Historical v0.21 routes used W plus camera turns, not complete lateral/upward control coverage",
+    "Scene/geometry/collision/harvest logic and legacy main game/saves unchanged"
+  ]
+}
